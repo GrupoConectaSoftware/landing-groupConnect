@@ -1,46 +1,139 @@
-# Astro Starter Kit: Basics
+🚀 Grupo Conecta — Landing Page
 
-```sh
-npm create astro@latest -- --template basics
-```
+Este repositorio contiene la landing page oficial de Grupo Conecta, una empresa especializada en ingeniería de software, desarrollo de soluciones digitales y análisis de datos para organizaciones que piensan en grande.
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+La landing funciona como el punto central de presentación de la marca, comunicación de servicios y canal de contacto con clientes y aliados estratégicos.
 
-## 🚀 Project Structure
+🎯 Propósito del proyecto
 
-Inside of your Astro project, you'll see the following folders and files:
+Presentar de forma clara qué es Grupo Conecta
 
-```text
-/
-├── public/
-│   └── favicon.svg
-├── src
-│   ├── assets
-│   │   └── astro.svg
-│   ├── components
-│   │   └── Welcome.astro
-│   ├── layouts
-│   │   └── Layout.astro
-│   └── pages
-│       └── index.astro
-└── package.json
-```
+Comunicar los servicios tecnológicos ofrecidos
 
-To learn more about the folder structure of an Astro project, refer to [our guide on project structure](https://docs.astro.build/en/basics/project-structure/).
+Posicionar la marca como socio tecnológico
 
-## 🧞 Commands
+Servir como base escalable para futuras integraciones
 
-All commands are run from the root of the project, from a terminal:
+Mantener una identidad visual corporativa sólida
 
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
+🧠 ¿Quiénes somos?
 
-## 👀 Want to learn more?
+Grupo Conecta es una empresa 100% dedicada a la creación de software a medida, arquitectura de sistemas, análisis de datos y diseño digital.
 
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+Acompañamos a las empresas durante todo el ciclo de vida del producto digital:
+desde la estrategia y el diseño, hasta la implementación, análisis y evolución continua.
+
+No desarrollamos solo aplicaciones.
+Construimos sistemas digitales pensados para escalar, mantenerse y generar valor real.
+
+🧩 Servicios
+🔹 Ingeniería de Software
+
+Desarrollo de software a medida
+
+Arquitectura de sistemas
+
+Optimización de plataformas existentes
+
+Modelado de soluciones empresariales
+
+🔹 Desarrollo Web
+
+Aplicaciones web empresariales
+
+Landing pages corporativas
+
+Sitios institucionales
+
+Frontend moderno y optimizado
+
+🔹 Análisis y Gestión de Datos
+
+Limpieza y transformación de datos
+
+Modelos de análisis
+
+Dashboards con Power BI
+
+Automatización de reportes
+
+🔹 Diseño y Experiencia Digital
+
+Diseño UI/UX
+
+Prototipado en Figma
+
+Identidad visual aplicada a productos digitales
+
+🛠️ Tecnologías utilizadas
+
+Astro
+
+TypeScript
+
+Tailwind CSS
+
+JavaScript
+
+Laravel / PHP
+
+Vue.js
+
+Flutter
+
+SQL
+
+Power BI
+
+Python (Django)
+
+Figma / Canva
+
+🏗️ Estructura del proyecto
+
+La landing está organizada en secciones modulares y reutilizables, lo que facilita el mantenimiento y la escalabilidad:
+
+Header / Navegación
+
+Hero / Introducción
+
+Sobre Nosotros
+
+ADN / Diferencial
+
+Servicios
+
+Proyectos
+
+Contacto
+
+Footer
+
+Cada sección se construye como un componente independiente.
+
+⚙️ Arquitectura y flujo de trabajo
+
+Este repositorio es independiente
+
+Tiene su propio versionado y ramas
+
+Forma parte del ecosistema general mediante Git Submodules
+
+Se trabaja bajo la rama develop para desarrollo activo
+
+📌 Notas importantes
+
+Este repositorio contiene únicamente la landing page
+
+No mezcla código con otros proyectos
+
+Está preparado para crecer sin romper estructura
+
+Sirve como base para futuras versiones o micrositios
+
+🤝 Filosofía
+
+En Grupo Conecta creemos que:
+
+La tecnología no se improvisa.
+Se diseña, se estructura y se conecta con propósito.
