@@ -1,11 +1,127 @@
 ---
-import Welcome from '../components/Welcome.astro';
-import Layout from '../layouts/Layout.astro';
+/* ============================
+   IMPORTS DE LAYOUTS / SECTIONS
+   ============================ */
 
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+// MENU DE NAVGACIÓN DE LA LANDING PAGES
+import Navigation from "../layouts/layout-nav.astro";
+
+
+// GRUPO DE SECCIONES DIRECTAMENTE EN LA PÁGINA 
+
+// Sección de introducción (Hero + carrusel)
+import SectionIntroduction from "../layouts/Sections/layout-introduction.astro";
+
+// Sección Nosotros
+import SectionAbout from "../layouts/Sections/layout-about.astro";
+
+// Sección Servicios + Tecnologías
+import SectionServices from "../layouts/Sections/layout-services.astro";
+
+// Sección ¿Por qué nosotros?
+import SectionInvitation from "../layouts/Sections/layout-invitation.astro";
+
+// Sección Portafolio / Proyectos
+import SectionProjects from "../layouts/Sections/layout-projects.astro";
+
+// Sección Contacto
+import SectionContact from "../layouts/Sections/layout-contact.astro";
+
+// -----------------------------------------------------------------
+
+// PIE DE PAGINA DE LA LANDING PAGES
+import Footer from "../layouts/layout-footer.astro";
 ---
 
-<Layout>
-	<Welcome />
-</Layout>
+<!DOCTYPE html>
+<html lang="es">
+
+  <!-- Encabezado de meta datos de la landing pages (título, descripción, favicon, tipografías, etc) -->
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Conecta | Software & Systems</title>
+    <meta
+      name="description"
+      content="Grupo Conecta desarrolla soluciones de software a la medida, PaaS, SaaS, IaaS, análisis de datos, QA y diseño web para empresas que buscan escalar."
+    />
+
+	<!-- ============================
+     	FAVICON – GRUPO CONECTA
+    	============================ -->
+		<link
+		rel="icon"
+		type="image/png"
+		href="/asset/Icon/ConnectIconClear.png"
+		/>
+
+	<!-- ============================
+     	LINK – FONT AWESOME
+    	============================ -->
+		<link
+		rel="stylesheet"
+		href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+		/>
+
+	<!-- ============================
+     	LINK – TIPOGRAFIAS DIRECTAS DE GOOGLE FONTS
+    	============================ -->
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link
+		href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+		rel="stylesheet"
+		/>
+
+
+  </head>
+
+  <!-- Cuerpo de la landing pages (Navegacion, secciones y pie de pagina) -->
+  <body>
+
+    <!-- ============================
+    MENU DE NEVEGACION DE LA LANDING PAGES
+    ============================ --> <Navigation />
+
+	<!-- CONTENIDO DE LA LADING PAGES -->
+    <main>
+
+      <!-- ============================
+        SECCION DE INTRODUCCION (Txt - Carrusel)
+        ============================ --> <SectionIntroduction />
+
+
+      <!-- ============================
+        SECCION SOBRE NOSOTROS (Txt - Imagen)
+        ============================ --> <SectionAbout />
+
+
+      <!-- ============================
+        SECCION SOBRE SERVICIOS & TECNOLOGÍAS (Carrusel - Txt - Íconos)
+        ============================ --> <SectionServices />
+
+
+      <!-- ============================
+        SECCION DE POR QUÉ NOSOTROS (txt - imagen)
+        ============================ --> <SectionInvitation />
+
+
+      <!-- ============================
+        SECCION DE PORTAFOLIO / PROYECTOS (txt - Listado de proyectos)
+        ============================ --> <SectionProjects />
+
+
+      <!-- ============================
+        SECCION DE CONTACTO (Formulario de contacto)
+        ============================ --> <SectionContact />
+
+    </main>
+	<!-- ============================ -->
+
+    <!-- ============================
+        PIE DE PÁGINA DE LA LANDING PAGES
+        ============================ --> <Footer />
+
+  </body>
+
+</html>
