@@ -3,8 +3,6 @@
 @tailwind utilities;
 
 
-
-
 /* ========== VARIABLES CSS GLOBALES ========== */
 :root {
 
@@ -39,7 +37,7 @@
   /* ========== BORDER COLORS ========== */
   --border-primary: rgba(255,255,255,0.20);   /* borde-300: Borde fuerte */
   --border-secondary: rgba(255,255,255,0.45); /* borde-200: Borde medio */
-  --border-tertiary: rgba(255,255,255,0.75);  /* borde-100: Borde sutil */
+  --border-tertiary: rgba(255, 255, 255, 0.295);  /* borde-100: Borde sutil */
 
   /* ========== SHADOWS ========== */
   --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.25);   /* Sombra pequeña */
@@ -56,6 +54,82 @@
   --transicion-rapida: 150ms;   /* Transición rápida */
   --transicion-base: 300ms;     /* Transición base */
   --transicion-lenta: 600ms;    /* Transición lenta */
+}
+
+/* DEGRADIANTE PARA FONDO DE LA PRIMERA SECCION Y DEMAS SECCIONES */
+@layer utilities {
+
+  /* CON BOLA DE FONDO ANIMADA */
+  .gc-intro-bg {
+    position: relative;
+    overflow: hidden;
+    background-color: #0b1220;
+  }
+
+  .gc-intro-bg::before {
+    content: "";
+    position: absolute;
+    inset: -20%;
+    background-image:
+      radial-gradient(
+        circle,
+        rgba(255, 255, 255, 0.05) 1.4px,
+        transparent 1.4px
+      ),
+      radial-gradient(
+        3000px circle at 50% -45%,
+        rgba(59, 130, 246, 0.42),
+        transparent 28%
+      );
+    background-size: 10px 10px, cover;
+    background-position: center;
+    animation: gc-bg-float 18s linear infinite;
+    transform: translateZ(0);
+    will-change: transform;
+    pointer-events: none;
+  }
+
+   /* SIN BOLA DE FONDO ANIMADA */
+  .gi-intro-bg {
+    position: relative;
+    overflow: hidden;
+    background-color: #0b1220;
+  }
+
+  .gi-intro-bg::before {
+    content: "";
+    position: absolute;
+    inset: -20%;
+    background-image:
+      radial-gradient(
+        circle,
+        rgba(255, 255, 255, 0.08) 1.4px,
+        transparent 1.4px
+      ),
+      radial-gradient(
+        0px circle at 90% -90%,
+        rgba(59, 130, 246, 0.22),
+        transparent 55%
+      );
+    background-size: 10px 10px, cover;
+    background-position: center;
+    animation: gc-bg-float 18s linear infinite;
+    transform: translateZ(0);
+    will-change: transform;
+    pointer-events: none;
+  }
+
+  @keyframes gc-bg-float {
+    0% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(20px);
+    }
+    100% {
+      transform: translateY(0);
+    }
+  }
 }
 
 
