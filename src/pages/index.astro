@@ -1,6 +1,6 @@
 ---
 /* IMPORTACION DE TAILWIND V4 (Ultima version) */
-import "../styles/tailwind.css";
+import "../styles/global.css";
 
 
 /* ============================
@@ -71,17 +71,16 @@ import Footer from "../layouts/layout-footer.astro";
      	LINK – TIPOGRAFIAS DIRECTAS DE GOOGLE FONTS
     	============================ -->
 		<link rel="preconnect" href="https://fonts.googleapis.com">
-		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-		<link
-		href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
-		rel="stylesheet"
-		/>
-
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Inter+Tight:wght@600;700;800;900&family=IBM+Plex+Sans+Condensed:wght@500;700&family=Roboto+Condensed:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
 
   </head>
 
   <!-- Cuerpo de la landing pages (Navegacion, secciones y pie de pagina) -->
-  <body class="h-full w-full overflow-x-hidden">
+  <body class="box-border flex flex-col items-center w-full h-auto p-0 m-0 overflow-x-hidden">
 
     <!-- ============================
     MENU DE NEVEGACION DE LA LANDING PAGES

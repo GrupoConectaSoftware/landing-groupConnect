@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+
+
+/* ========== VARIABLES CSS GLOBALES ========== */
+:root {
+
+  /* ========== BRANDING COLORS ========== */
+  --branding-primary: #1e40af;    /* azul-700: Botones presionados / Branding */
+  --branding-secondary: #2563eb;  /* azul-600: Botones hover / Branding */
+  --branding-accent: #3b82f6;     /* azul-500: Botones principales / Branding */
+
+  /* ========== BACKGROUND BLUES ========== */
+  --blue-primary: #111c33;        /* azul-700: Fondo principal */
+  --blue-secondary: #0f1a2f;      /* azul-800: Fondo secundario */
+  --blue-tertiary: #0b1220;       /* azul-900: Fondo terciario */
+  --blue-quaternary: #020617;     /* azul-950: Fondo noche profundo */
+
+  /* ========== ACCENTS / HIGHLIGHTS ========== */
+  --accent-yellow: #f5b400;       /* amarillo-500: Acentos y elementos destacados */
+
+  /* ========== GRAYSCALE ========== */
+  --gray-primary: #1f2933;        /* gris-700: Fondos y bordes medianos */
+  --gray-secondary: #374151;      /* gris-600: Fondos secundarios */
+  --gray-tertiary: #111827;       /* gris-800: Fondos profesionales */
+  --gray-quaternary: #0b0f1a;     /* gris-900: Fondos oscuros elegantes */
+  --gray-quinary: #020617;        /* gris-950: Fondo más oscuro */
+
+  /* ========== TEXT COLORS ========== */
+  --text-primary: #6b7280;        /* texto-500: Texto principal */
+  --text-secondary: #9ca3af;      /* texto-400: Texto secundario */
+  --text-tertiary: #d1d5db;       /* texto-300: Texto claro */
+  --text-quaternary: #e5e7eb;     /* texto-200: Texto muy claro */
+  --text-quinary: #f9fafb;        /* texto-100: Texto blanco puro */
+
+  /* ========== BORDER COLORS ========== */
+  --border-primary: rgba(255,255,255,0.20);   /* borde-300: Borde fuerte */
+  --border-secondary: rgba(255,255,255,0.45); /* borde-200: Borde medio */
+  --border-tertiary: rgba(255,255,255,0.75);  /* borde-100: Borde sutil */
+
+  /* ========== SHADOWS ========== */
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.25);   /* Sombra pequeña */
+  --shadow-md: 0 10px 30px rgba(0, 0, 0, 0.35); /* Sombra media */
+  --shadow-lg: 0 20px 60px rgba(0, 0, 0, 0.45); /* Sombra grande */
+
+  /* ========== BORDER RADIUS ========== */
+  --rounded-sm: 6px;   /* Redondeado pequeño */
+  --rounded-md: 12px;  /* Redondeado medio */
+  --rounded-lg: 20px;  /* Redondeado grande */
+  --rounded-xl: 28px;  /* Redondeado extra grande */
+
+  /* ========== TRANSITIONS ========== */
+  --transicion-rapida: 150ms;   /* Transición rápida */
+  --transicion-base: 300ms;     /* Transición base */
+  --transicion-lenta: 600ms;    /* Transición lenta */
+}
+
+

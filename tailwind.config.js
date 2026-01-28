@@ -1,103 +1,63 @@
 /** @type {import('tailwindcss').Config} */
-export default {
-  content: [
-    "./src/**/*.{astro,html,js,jsx,ts,tsx}",
-  ],
-
+module.exports = {
+  content: ["./src/**/*.{astro,html,js,jsx,ts,tsx}"],
   theme: {
     extend: {
-
-      /* =================================================
-         COLOR SYSTEM – GRUPO CONECTA (PLANO Y CLARO)
-         ================================================= */
-
       colors: {
+        /* Branding colors */
+        'branding-primary': '#1e40af',    // azul-700: botones presionados / branding
+        'branding-secondary': '#2563eb',  // azul-600: botones hover / branding
+        'branding-accent': '#3b82f6',     // azul-500: botones principales / branding
 
-        /* =========================
-           BACKGROUNDS – BLUE
-           ========================= */
-        "bg-blue-950": "#020617",
-        "bg-blue-900": "#0b1220",
-        "bg-blue-800": "#0f1a2f",
-        "bg-blue-700": "#111c33",
+        /* Background blues */
+        'blue-primary': '#111c33',        // azul-700: fondo principal
+        'blue-secondary': '#0f1a2f',      // azul-800: fondo secundario
+        'blue-tertiary': '#0b1220',       // azul-900: fondo terciario
+        'blue-quaternary': '#020617',     // azul-950: fondo noche profundo
 
-        /* =========================
-           BRAND – BLUE
-           ========================= */
-        "brand-blue-700": "#1e40af",
-        "brand-blue-600": "#2563eb",
-        "brand-blue-500": "#3b82f6",
+        /* Accents / highlights */
+        'accent-yellow': '#f5b400',       // amarillo-500: acentos / elementos destacados
 
-        /* =========================
-           ACCENT – YELLOW
-           ========================= */
-        "bg-yellow-500": "#f5b400",
-        "text-yellow-500": "#f5b400",
+        /* Grayscale */
+        'gray-primary': '#1f2933',        // gris-700: gris medio / fondos y bordes
+        'gray-secondary': '#374151',      // gris-600: gris claro / fondos secundarios
+        'gray-tertiary': '#111827',       // gris-800: gris medio-profesional / fondos
+        'gray-quaternary': '#0b0f1a',     // gris-900: gris oscuro elegante / fondos
+        'gray-quinary': '#020617',        // gris-950: gris más oscuro / fondo principal
 
-        /* =========================
-           GRAYSCALE – UI / TEXTO
-           ========================= */
-        "bg-gray-950": "#020617",
-        "bg-gray-900": "#0b0f1a",
-        "bg-gray-800": "#111827",
-        "bg-gray-700": "#1f2933",
-        "bg-gray-600": "#374151",
+        /* Text colors */
+        'text-primary': '#6b7280',        // texto-500: texto principal
+        'text-secondary': '#9ca3af',      // texto-400: texto secundario
+        'text-tertiary': '#d1d5db',       // texto-300: texto claro
+        'text-quaternary': '#e5e7eb',     // texto-200: texto muy claro
+        'text-quinary': '#f9fafb',        // texto-100: texto blanco puro
 
-        "text-gray-100": "#f9fafb",
-        "text-gray-200": "#e5e7eb",
-        "text-gray-300": "#d1d5db",
-        "text-gray-400": "#9ca3af",
-        "text-gray-500": "#6b7280",
-
-        "border-gray-100": "rgba(255,255,255,0.06)",
-        "border-gray-200": "rgba(255,255,255,0.12)",
-        "border-gray-300": "rgba(255,255,255,0.20)",
+        /* Border colors */
+        'border-primary': 'rgba(255,255,255,0.20)',  // borde-300: borde fuerte
+        'border-secondary': 'rgba(255,255,255,0.45)',// borde-200: borde medio
+        'border-tertiary': 'rgba(255,255,255,0.75)', // borde-100: borde sutil
       },
-
-      /* =========================
-         TYPOGRAPHY
-         ========================= */
-      fontFamily: {
-        sans: [
-          "Inter",
-          "system-ui",
-          "-apple-system",
-          "BlinkMacSystemFont",
-          "Segoe UI",
-          "sans-serif",
-        ],
-      },
-
-      /* =========================
-         BORDER RADIUS
-         ========================= */
-      borderRadius: {
-        "radius-sm": "6px",
-        "radius-md": "12px",
-        "radius-lg": "20px",
-        "radius-xl": "28px",
-      },
-
-      /* =========================
-         SHADOWS
-         ========================= */
       boxShadow: {
-        "shadow-sm": "0 2px 8px rgba(0,0,0,0.25)",
-        "shadow-md": "0 10px 30px rgba(0,0,0,0.35)",
-        "shadow-lg": "0 20px 60px rgba(0,0,0,0.45)",
+        'shadow-sm': '0 2px 8px rgba(0, 0, 0, 0.25)',   // sombra-sm: pequeña
+        'shadow-md': '0 10px 30px rgba(0, 0, 0, 0.35)', // sombra-md: media
+        'shadow-lg': '0 20px 60px rgba(0, 0, 0, 0.45)', // sombra-lg: grande
       },
-
-      /* =========================
-         TRANSITIONS
-         ========================= */
+      borderRadius: {
+        'rounded-sm': '6px',   // redondeado-sm: pequeño
+        'rounded-md': '12px',  // redondeado-md: medio
+        'rounded-lg': '20px',  // redondeado-lg: grande
+        'rounded-xl': '28px',  // redondeado-xl: extra grande
+      },
       transitionDuration: {
-        fast: "150ms",
-        base: "300ms",
-        slow: "600ms",
+        'fast': '150ms',   // transicion-rapida
+        'base': '300ms',   // transicion-base
+        'slow': '600ms',   // transicion-lenta
       },
-
+      fontFamily: {
+        'inter': ['Inter', 'system-ui', 'sans-serif'], // fuente principal
+        'san': ['Inter Tight', 'IBM Plex Sans Condensed', 'Roboto Condensed', 'system-ui', 'sans-serif'], // fuente Titulo
+      },
     },
   },
-
   plugins: [],
 };
