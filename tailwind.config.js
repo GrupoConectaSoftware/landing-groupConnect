@@ -35,7 +35,7 @@ module.exports = {
         /* Border colors */
         'border-primary': 'rgba(255,255,255,0.20)',  // borde-300: borde fuerte
         'border-secondary': 'rgba(255,255,255,0.45)',// borde-200: borde medio
-        'border-tertiary': 'rgba(255,255,255,0.75)', // borde-100: borde sutil
+        'border-tertiary': 'rgba(255, 255, 255, 0.20)', // borde-100: borde sutil
       },
       boxShadow: {
         'shadow-sm': '0 2px 8px rgba(0, 0, 0, 0.25)',   // sombra-sm: pequeña

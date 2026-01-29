@@ -1,3 +1,97 @@
 <!-- LAYOUT DE LA SECCION CONTACTO -->
 
-<section class="">SECCION DE CONTACTO</section>
+<!-- Contenedo con el formulario de contacto y la informacion de la entidad -->
+<section class="w-full p-12 bg-text-quinary">
+  <!-- 
+    MOBILE / TABLET:
+    - 1 columna
+    DESKTOP (lg):
+    - 2 columnas (form + info)
+  -->
+  <div class=" max-w-screen mx-auto grid grid-cols-1 overflow-hidden           
+      lg:grid-cols-[1fr_420px]    /* DESKTOP */
+     
+    "
+  >
+
+    <!-- Formulario de contacto con la entidad desarrolladora de software -->
+    <form method="POST" class=" bg-text-quinary xl:p-10 animate-[fadeInUp_0.8s_ease-out]">
+      
+        <!-- Encabezado del formulario -->
+        <header class="pb-10 mb-8 xl:border-b border-text-tertiary xl:w-[75%]">
+            
+            <!-- Contenedor con el nombre de la seccion -->
+            <span class="flex gap-2">
+
+                <!-- Contactatanos -->
+                <h2 class=" font-san text-6xl text-gray-primary mb-[12px] ">
+                    Contact
+                </h2>
+
+                <!-- A nosotros -->
+                <h2 class="mb-8 text-6xl font-san text-branding-primary">
+                    Us
+                </h2>
+
+            </span>
+
+            <p class=" text-xl tracking-[-0.05em] text-text-primary max-w-[85%]">
+            Do you have a project in mind? Do you need technical advice or custom
+            development? Leave me your details and I’ll get in touch shortly.
+            </p>
+        </header>
+
+        <!-- Contenedor con los campos del formulario -->
+        <div class="flex flex-col gap-8 w-[100%]">
+            
+            
+            <!-- CAMPO DE DILIGENCIAR NOMBRE -->
+            <label class="flex flex-col gap-[6px]">
+            
+                <!-- Nombre del input -->
+                <span class="text-lg tracking-[0.2em] uppercase font-inter text-text-primary">
+                    Name
+                </span>
+            
+                <!-- Input del texto a diligenciar -->
+                <input type="text"
+                    class="h-14 bg-transparent uppercase text-text-secondary  border rounded-md border-gray-secondary px-[14px] text-[14px] focus:outline-none focus:border-branding-secondary transition duration-base"/>
+            </label>
+
+            <!-- CAMPO DE DILIGENCIAR EMAIL -->
+            <label class="flex flex-col gap-[6px]">
+            
+                <!-- Nombre del input -->
+                <span class="text-lg tracking-[0.2em] uppercase font-inter text-text-primary">
+                    Email
+                </span>
+            
+                <!-- Input del texto a diligenciar -->
+                <input type="email"
+                    class="h-14 bg-transparent border uppercase text-text-secondary rounded-md border-gray-secondary px-[14px] text-[14px] focus:outline-none focus:border-branding-secondary transition duration-base"/>
+                </span>
+            </label>
+
+
+            <!-- CAMPO DE DILIGENCIAR EMAIL -->
+            <label class="flex flex-col gap-[6px]">
+            
+                <!-- Nombre del input -->
+                <span class="text-lg tracking-[0.2em] uppercase font-inter text-text-primary">
+                    Email
+                </span>
+
+                
+            <textarea rows="5"
+                class="px-5 py-5 text-xl transition bg-transparent border rounded-md resize-none text-text-secondary border-gray-secondary focus:outline-none focus:border-accent-yellow duration-base"></textarea>
+            </label>
+
+            <!-- Boton de envio de la informacion directa -->
+            <button type="submit"
+                class=" mt-3 h-[48px] bg-gray-primary rounded-md text-text-quinary tracking-[0.1rem] text-lg hover:bg-gray-tertiary transition duration-base">
+                    Start a Conversation
+            </button>
+        </div>
+    </form>
+</section>
+

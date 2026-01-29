@@ -37,7 +37,7 @@
   /* ========== BORDER COLORS ========== */
   --border-primary: rgba(255,255,255,0.20);   /* borde-300: Borde fuerte */
   --border-secondary: rgba(255,255,255,0.45); /* borde-200: Borde medio */
-  --border-tertiary: rgba(255, 255, 255, 0.295);  /* borde-100: Borde sutil */
+  --border-tertiary: rgba(255, 255, 255, 0.90);  /* borde-100: Borde sutil */
 
   /* ========== SHADOWS ========== */
   --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.25);   /* Sombra pequeña */
