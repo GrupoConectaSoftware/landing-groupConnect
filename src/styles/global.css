@@ -131,5 +131,70 @@
     }
   }
 }
+/* =========================
+   APPEAR ANIMATIONS
+========================= */
+.appear {
+  opacity: 0;
+  transform: translateY(24px);
+  will-change: opacity, transform;
+}
+
+.appear.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.appear-delay-1.is-visible { transition-delay: 0.1s; }
+.appear-delay-2.is-visible { transition-delay: 0.25s; }
+.appear-delay-3.is-visible { transition-delay: 0.4s; }
 
 
+/* =========================
+   PROJECT CARD
+========================= */
+.project-card {
+  width: 22%;
+  height: 95%;
+  flex-shrink: 0;
+  border-radius: 5px;
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+  transition: transform 0.4s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-6px);
+}
+
+@media (min-width: 768px) {
+  .project-card { width: 320px; }
+}
+
+@media (min-width: 1280px) {
+  .project-card { width: 380px; }
+}
+
+.typewriter-line {
+  display: inline-flex;
+  align-items: flex-end;
+  padding-bottom: 0.35rem;
+}
+
+.typewriter-text {
+  display: inline-block;
+  white-space: nowrap;
+  border-right: 3px solid var(--branding-secondary);
+  padding-right: 6px;
+  min-height: 1em;
+}
+
+.typewriter-text.is-typing {
+  animation: blinkCursor 0.9s steps(1) infinite;
+}
+
+@keyframes blinkCursor {
+  0%, 50% { border-color: var(--branding-secondary); }
+  51%, 100% { border-color: transparent; }
+}
