@@ -268,3 +268,52 @@
   0%, 50% { border-color: var(--branding-secondary); }
   51%, 100% { border-color: transparent; }
 }
+
+/* =========================
+   SERVICES SEQUENTIAL ANIMATION
+========================= */
+.service-item {
+  opacity: 0;
+  transition: opacity 0.8s ease, transform 0.8s ease;
+  will-change: opacity, transform;
+}
+
+.service-left {
+  transform: translateX(-60px);
+}
+
+.service-right {
+  transform: translateX(60px);
+}
+
+.service-item.is-visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+
+/* =========================
+   ADN APPEAR ANIMATIONS
+========================= */
+
+.adn-image,
+.adn-badge,
+.adn-card {
+  opacity: 0;
+  transform: translateY(32px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.adn-card {
+  transition-delay: 0s;
+}
+
+.adn-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Micro hover elegante */
+.adn-card:hover {
+  transform: translateY(-6px);
+}

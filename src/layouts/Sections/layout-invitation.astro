@@ -1,31 +1,27 @@
 <!-- LAYOUT DE LA SECCION ¿POR QUÉ NOSOTROS? -->
 
-
 <!-- Contenedor de la seccion de invitacion de la entidad -->
-<section id="adn" class="w-screen min-h-screen grid grid-rows-[auto_1fr]">
-    
+<section id="adn" class="w-screen min-h-screen grid grid-rows-[auto_1fr] adn-section">
+
     <!-- Contenedor con la imagen de invitacion -->
-    <figure class="relative p-8 h-[60vh] w-full md:h-[70vh] lg:h-[80vh]">
+    <figure class="relative p-8 h-[60vh] w-full md:h-[70vh] lg:h-[80vh] adn-hero">
 
         <!-- Imagen de invitacion -->
-        <img class="relative object-cover w-full h-full rounded-md" src="../../../public/asset/Section/Invitation/ImagenInvitacion.png" alt="">
+        <img
+            class="relative object-cover w-full h-full rounded-md adn-image"
+            src="../../../public/asset/Section/Invitation/ImagenInvitacion.png"
+            alt=""
+        >
 
-        <article class="absolute bottom-2 md:w-[31vw] 2xl:w-[15vw] w-[60vw] md:h-[12%] 2xl:h-[12%] lg:h-[18%] h-[15%] flex items-center gap-[16px] bg-text-quinary border-accent-yellow rounded-lg px-[20px] shadow-shadow-md transition-all duration-base hover:border hover:border-accent-yellow hover:-translate-y-[2px]">
-            
-            <!-- Contenedor con los iconos y textos informativos -->
-            <figure
-                class="w-[40px] h-[35px] flex items-center justify-center rounded-md bg-accent-yellow flex-shrink-0"->
+        <article
+            class="absolute bottom-2 md:w-[31vw] 2xl:w-[15vw] w-[60vw] md:h-[12%] lg:h-[18%] h-[15%]
+                   flex items-center gap-[16px] bg-text-quinary rounded-lg px-[20px]
+                   shadow-shadow-md transition-all duration-base hover:-translate-y-[2px]
+                   adn-badge">
 
-                <!-- Icono directo -->
-                <svg
-                    width="24"
-                    height="24"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    class="text-blue-quaternary"
-                >
+            <!-- Icono -->
+            <figure class="w-[40px] h-[35px] flex items-center justify-center rounded-md bg-accent-yellow flex-shrink-0">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-blue-quaternary">
                     <circle cx="12" cy="12" r="9" />
                     <circle cx="12" cy="12" r="3" />
                 </svg>
@@ -33,116 +29,58 @@
 
             <!-- Texto -->
             <div class="flex flex-col leading-tight">
-                <span class="text-[20px] font-san text-gray-primary">
-                    100%
-                </span>
-                <span class="text-[12px] font-inter text-gray-secondary">
-                    Dedication to software
-                </span>
+                <span class="text-[20px] font-san text-gray-primary">100%</span>
+                <span class="text-[12px] font-inter text-gray-secondary">Dedication to software</span>
             </div>
         </article>
-
     </figure>
 
     <!-- Contenedor con la explicacion de por que nosotros -->
     <div class="grid w-full h-full grid-cols-1 gap-5 p-8 place-items-center md:grid-cols-3">
 
         <!-- Artículo 1 -->
-        <article class="transition-all duration-base hover:-translate-y-[4px] w-full lg:h-[100%] h-auto md:h-[95%] bg-text-quinary border border-accent-yellow rounded-lg shadow-shadow-sm p-[24px]">
-
-            <!-- Contenedor con el icono respectivo -->
-            <figure class="w-[48px] h-[48px] mb-[20px] flex items-center justify-center rounded-md bg-accent-yellow" aria-hidden="true">
-            
-                <!-- Icono directo -->
-                <svg
-                    width="22"
-                    height="22"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    class="text-blue-quaternary"
-                    >
+        <article class="adn-card adn-card-1 w-full md:h-[95%] bg-text-quinary border border-accent-yellow rounded-lg shadow-shadow-sm p-[24px]">
+            <figure class="w-[48px] h-[48px] mb-[20px] flex items-center justify-center rounded-md bg-accent-yellow">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-blue-quaternary">
                     <path d="M12 2l7 4v6c0 5-3.5 9-7 10-3.5-1-7-5-7-10V6l7-4z" />
                 </svg>
             </figure>
-
-            <!-- Titulo de la ventaja de trabajar con nosotros -->
-            <h3 class="font-san text-[18px] text-gray-quinary mb-[12px]">
-                Precise Strategy
-            </h3>
-
-            <!-- Descripcion de la ventaja de trabajar con nosotros -->
+            <h3 class="font-san text-[18px] text-gray-quinary mb-[12px]">Precise Strategy</h3>
             <p class="text-xl font-inter text-text-primary leading-[22px]">
-                Every project starts with a deep analysis of your business to create
-                solutions that generate real impact.
+                Every project starts with a deep analysis of your business.
             </p>
         </article>
 
         <!-- Artículo 2 -->
-        <article class="transition-all duration-base hover:-translate-y-[4px] w-full lg:h-[100%] h-auto md:h-[95%] bg-text-quinary border border-accent-yellow rounded-lg shadow-shadow-sm p-[24px]">
-        
-            <!-- Contenedor con el icono respectivo -->
-            <figure class="w-[48px] h-[48px] mb-[20px] flex items-center justify-center rounded-md bg-accent-yellow" aria-hidden="true" >
-               
-                <!-- Icono directo -->
-                <svg
-                    width="24"
-                    height="24"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    class="text-blue-quaternary"
-                >
+        <article class="adn-card adn-card-2 w-full md:h-[95%] bg-text-quinary border border-accent-yellow rounded-lg shadow-shadow-sm p-[24px]">
+            <figure class="w-[48px] h-[48px] mb-[20px] flex items-center justify-center rounded-md bg-accent-yellow">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-blue-quaternary">
                     <path d="M9 18h6" />
                     <path d="M10 22h4" />
                     <path d="M12 2a7 7 0 0 0-4 12c.6.5 1 1.5 1 2h6c0-.5.4-1.5 1-2a7 7 0 0 0-4-12z" />
                 </svg>
             </figure>
-
-            <!-- Titulo de la ventaja de trabajar con nosotros -->
-            <h3 class="font-san text-[18px] text-gray-quinary mb-[12px]">
-                Constant Innovation
-            </h3>
-
-            <!-- Descripcion de la ventaja de trabajar con nosotros -->
+            <h3 class="font-san text-[18px] text-gray-quinary mb-[12px]">Constant Innovation</h3>
             <p class="text-xl font-inter text-text-primary leading-[22px]">
-                We leverage cutting-edge technologies to build digital products that
-                stay ahead of the market.
+                We leverage cutting-edge technologies to stay ahead.
             </p>
         </article>
 
-        <!-- Artículo 3 --> 
-        <article class="transition-all duration-base hover:-translate-y-[4px] w-full lg:h-[100%] h-auto md:h-[95%] bg-text-quinary border border-accent-yellow rounded-lg shadow-shadow-sm p-[24px]"> 
-            
-            <!-- Contenedor con el icono respectivo -->
-            <figure class="w-[48px] h-[48px] mb-[20px] flex items-center justify-center rounded-md bg-accent-yellow" aria-hidden="true">
-            
-                <!-- Icono directo -->
-                <svg
-                    width="24"
-                    height="24"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    class="text-blue-quaternary"
-                >
+        <!-- Artículo 3 -->
+        <article class="adn-card adn-card-3 w-full md:h-[95%] bg-text-quinary border border-accent-yellow rounded-lg shadow-shadow-sm p-[24px]">
+            <figure class="w-[48px] h-[48px] mb-[20px] flex items-center justify-center rounded-md bg-accent-yellow">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-blue-quaternary">
                     <path d="M3 17l6-6 4 4 7-7" />
                     <path d="M14 7h7v7" />
                 </svg>
             </figure>
-
-            <!-- Titulo de la ventaja de trabajar con nosotros -->
-            <h3 class="font-san text-[18px] text-gray-quinary mb-[12px]">
-                Scalability
-            </h3>
-
-            <!-- Descripcion de la ventaja de trabajar con nosotros -->
+            <h3 class="font-san text-[18px] text-gray-quinary mb-[12px]">Scalability</h3>
             <p class="text-xl font-inter text-text-primary leading-[22px]">
-                Architectures designed to grow with you, from startup to enterprise.
+                Architectures designed to grow with you.
             </p>
         </article>
     </div>
 </section>
+
+<!-- Logica para animacion de aparicion de la seccion en general -->
+<script src="../../js/Invitation/logicAnimation_invitation.js"></script>

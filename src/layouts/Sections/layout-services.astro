@@ -126,125 +126,72 @@
         </figure>
 
         <!-- Contenedor con los servicios ofrecidos -->
-        <div class="lg:p-0 flex h-[100%] w-[100%] gap-12 flex-col xl:p-3 p-3 lg:flex-row justify-between absolute top-[50%] left-[50%] lg:w-[95%] xl:w-[85%] 2xl:w-[80%] md:h-[90%] lg:h-[85%] 2xl:h-[80%] xl:h-[75%] -translate-x-1/2 -translate-y-1/2">
+        <div class="services-animated-container lg:p-0 flex h-[100%] w-[100%] gap-12 flex-col xl:p-3 p-3 lg:flex-row justify-between absolute top-[50%] left-[50%] lg:w-[95%] xl:w-[85%] 2xl:w-[80%] md:h-[90%] lg:h-[85%] 2xl:h-[80%] xl:h-[75%] -translate-x-1/2 -translate-y-1/2">
 
             <!-- Contenedor con los servicios izqquierdos -->
             <article class="w-full lg:w-[50%] xl:w-[45%] 2xl:w-[35vw] flex-col h-full flex justify-between">
 
                 <!-- Contenedor con el servicio individual -->
                 <article
-                    class="
-                         lg:w-full hover:border-[#f5b400] lg:h-[30%] xl:h-[25%] 2xl:h-[30%] w-full h-[30%] bg-text-quinary rounded-md shadow-shadow-sm border border-border-primary flex items-center gap-[20px] px-[30px] transition-all duration-base hover:-translate-y-[4px] hover:shadow-shadow-md">
-                
-                    <!-- Contenedor con el icono directoen SVG del servicio -->
-                    <figure
-                        class="w-[56px] h-[56px] flex items-center justify-center rounded-md bg-accent-yellow flex-shrink-0" aria-hidden="true">
-                        
-                        <!-- ICONO DE LA CARD DIRECTA -->
-                        <svg
-                        width="26"
-                        height="26"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="currentColor"
-                        stroke-width="2"
-                        class="text-blue-quaternary"
-                        >
+                    class="service-item service-left lg:w-full hover:border-[#f5b400] lg:h-[30%] xl:h-[25%] 2xl:h-[30%] w-full h-[30%] bg-text-quinary rounded-md shadow-shadow-sm border border-border-primary flex items-center gap-[20px] px-[30px] transition-all duration-base hover:-translate-y-[4px] hover:shadow-shadow-md">
+
+                    <figure class="w-[56px] h-[56px] flex items-center justify-center rounded-md bg-accent-yellow flex-shrink-0">
+                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-blue-quaternary">
                         <path d="M9 18h6" />
                         <path d="M10 22h4" />
                         <path d="M12 2a7 7 0 0 0-4 12c.6.5 1 1.5 1 2h6c0-.5.4-1.5 1-2a7 7 0 0 0-4-12z" />
                         </svg>
                     </figure>
 
-                    <!-- Contenedor con el texto de la card del servicio -->
                     <div class="flex flex-col gap-1">
-                        <h3 class="text-2xl font-san md:text-3xl lg:text-2xl xl:text-2xl 2xl:text-3xl text-gray-primary">
-                            Software Consulting
-                        </h3>
-
+                        <h3 class="text-2xl font-san text-gray-primary">Software Consulting</h3>
                         <p class="text-[14px] font-inter text-text-primary leading-[20px] max-w-[420px]">
-                        Strategic advisory to optimize your digital processes and make
-                        informed technology decisions.
+                        Strategic advisory to optimize your digital processes and make informed technology decisions.
                         </p>
                     </div>
                 </article>
+
 
                 <!-- Contenedor con el servicio individual -->
                 <article
-                    class="
-                        lg:w-full 2xl:h-[30%] hover:border-[#3B82F6] lg:h-[35%] xl:h-[25%] w-full h-[30%]  bg-text-quinary rounded-md shadow-shadow-sm border border-border-primary flex items-center gap-[20px] px-[30px] transition-all duration-base hover:-translate-y-[4px] hover:shadow-shadow-md">
+                class="service-item service-left lg:w-full hover:border-[#8B5CF6] lg:h-[30%] xl:h-[25%] w-full h-[30%] bg-text-quinary rounded-md shadow-shadow-sm border border-border-primary flex items-center gap-[20px] px-[30px] transition-all duration-base hover:-translate-y-[4px] hover:shadow-shadow-md">
 
-                    <!-- Contenedor con el icono directo en SVG del servicio -->
-                    <figure
-                        class="w-[56px] h-[56px] flex items-center justify-center rounded-md bg-[#3B82F6] flex-shrink-0"
-                        aria-hidden="true">
+                <figure class="w-[56px] h-[56px] flex items-center justify-center rounded-md bg-[#8B5CF6] flex-shrink-0">
+                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                    <polyline points="16 18 22 12 16 6" />
+                    <polyline points="8 6 2 12 8 18" />
+                    <line x1="12" y1="2" x2="12" y2="22" />
+                    </svg>
+                </figure>
 
-                        <!-- ICONO DE LA CARD DIRECTA -->
-                        <svg
-                            width="26"
-                            height="26"
-                            viewBox="0 0 24 24"
-                            fill="none"
-                            stroke="white"
-                            stroke-width="2"
-                        >
-                            <rect x="3" y="3" width="18" height="14" rx="2" />
-                            <path d="M8 21h8" />
-                            <path d="M12 17v4" />
-                        </svg>
-                    </figure>
-
-                    <!-- Contenedor con el texto de la card del servicio -->
-                    <div class="flex flex-col gap-1">
-                        <h3 class="text-2xl md:text-3xl lg:text-2xl xl:text-2xl 2xl:text-3xl font-san text-[16px] text-gray-primary">
-                            Web Development
-                        </h3>
-
-                        <p class="text-[14px] font-inter text-text-primary leading-[20px] max-w-[420px]">
-                            High-performance websites and web applications built with modern
-                            technologies and scalable architectures.
-                        </p>
-                    </div>
+                <div class="flex flex-col gap-1">
+                    <h3 class="text-2xl font-san text-gray-primary">Custom Development</h3>
+                    <p class="text-[14px] font-inter text-text-primary leading-[20px] max-w-[420px]">
+                    Tailor-made software solutions designed to fit your business needs.
+                    </p>
+                </div>
                 </article>
+
 
                 <!-- Contenedor con el servicio individual -->
                 <article
-                    class="
-                        lg:w-full 2xl:h-[30%] hover:border-[#8B5CF6] xl:h-[25%] lg:h-[30%] w-full h-[30%] bg-text-quinary rounded-md shadow-shadow-sm border border-border-primary flex items-center gap-[20px] px-[30px] transition-all duration-base hover:-translate-y-[4px] hover:shadow-shadow-md">
+                class="service-item service-left lg:w-full hover:border-[#10B981] lg:h-[35%] xl:h-[25%] w-full h-[30%] bg-text-quinary rounded-md shadow-shadow-sm border border-border-primary flex items-center gap-[20px] px-[30px] transition-all duration-base hover:-translate-y-[4px] hover:shadow-shadow-md">
 
-                    <!-- Contenedor con el icono directo en SVG del servicio -->
-                    <figure
-                        class="w-[56px] h-[56px] flex items-center justify-center rounded-md bg-[#8B5CF6] flex-shrink-0"
-                        aria-hidden="true">
+                <figure class="w-[56px] h-[56px] flex items-center justify-center rounded-md bg-[#10B981] flex-shrink-0">
+                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                    <ellipse cx="12" cy="5" rx="9" ry="3" />
+                    <path d="M3 5v6c0 1.7 4 3 9 3s9-1.3 9-3V5" />
+                    <path d="M3 11v6c0 1.7 4 3 9 3s9-1.3 9-3v-6" />
+                    </svg>
+                </figure>
 
-                        <!-- ICONO DE LA CARD DIRECTA -->
-                        <svg
-                            width="26"
-                            height="26"
-                            viewBox="0 0 24 24"
-                            fill="none"
-                            stroke="white"
-                            stroke-width="2"
-                        >
-                            <polyline points="16 18 22 12 16 6" />
-                            <polyline points="8 6 2 12 8 18" />
-                            <line x1="12" y1="2" x2="12" y2="22" />
-                        </svg>
-                    </figure>
-
-                    <!-- Contenedor con el texto de la card del servicio -->
-                    <div class="flex flex-col gap-1">
-                        <h3 class="text-2xl md:text-3xl lg:text-2xl xl:text-2xl 2xl:text-3xl font-san text-[16px] text-gray-primary">
-                            Custom Development
-                        </h3>
-
-                        <p class="text-[14px] font-inter text-text-primary leading-[20px] max-w-[420px]">
-                            Tailor-made software solutions designed to fit your business needs,
-                            workflows, and long-term growth.
-                        </p>
-                    </div>
+                <div class="flex flex-col gap-1">
+                    <h3 class="text-2xl font-san text-gray-primary">Data & Analytics</h3>
+                    <p class="text-[14px] font-inter text-text-primary leading-[20px] max-w-[420px]">
+                    Data-driven insights and analytics dashboards to support decisions.
+                    </p>
+                </div>
                 </article>
-
             </article>
 
             <!-- Contenedor con los servicios derechos -->
@@ -252,144 +199,71 @@
 
                 <!-- Contenedor con el servicio individual -->
                 <article
-                    class="lg:w-full xl:justify-end 2xl:h-[30%]  hover:border-[#EC4899] lg:h-[30%] xl:h-[25%] w-full h-[30%] bg-text-quinary rounded-md shadow-shadow-sm border border-border-primary flex items-center gap-[20px] px-[30px] transition-all duration-base hover:-translate-y-[4px] hover:shadow-shadow-md">
+                class="service-item service-right lg:w-full hover:border-[#3B82F6] lg:h-[35%] xl:h-[25%] w-full h-[30%] bg-text-quinary rounded-md shadow-shadow-sm border border-border-primary flex items-center gap-[20px] px-[30px] transition-all duration-base hover:-translate-y-[4px] hover:shadow-shadow-md">
 
-                    <!-- ICONO -->
-                    <figure
-                        class="w-[56px] h-[56px] flex items-center justify-center rounded-md bg-[#EC4899] flex-shrink-0
-                            order-1        /* SM (mobile): icon first */
-                            md:order-2     /* MD+: icon second */
-                        "
-                    >
-                        <!-- ICONO UX/UI -->
-                        <svg
-                            width="26"
-                            height="26"
-                            viewBox="0 0 24 24"
-                            fill="none"
-                            stroke="white"
-                            stroke-width="2"
-                        >
-                            <rect x="3" y="3" width="7" height="7" rx="1" />
-                            <rect x="14" y="3" width="7" height="7" rx="1" />
-                            <rect x="3" y="14" width="7" height="7" rx="1" />
-                            <rect x="14" y="14" width="7" height="7" rx="1" />
-                        </svg>
-                    </figure>
+                <figure class="w-[56px] h-[56px] flex items-center justify-center rounded-md bg-[#3B82F6] flex-shrink-0">
+                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                    <rect x="3" y="3" width="18" height="14" rx="2" />
+                    <path d="M8 21h8" />
+                    <path d="M12 17v4" />
+                    </svg>
+                </figure>
 
-                    <!-- TEXTO -->
-                    <div
-                        class="flex flex-col gap-1
-                            order-2        /* SM (mobile): text second */
-                            lg:order-1     /* MD+: text first */
-                        "
-                    >
-                        <h3 class="text-2xl md:text-3xl lg:text-2xl xl:text-2xl 2xl:text-3xl font-san text-[16px] text-gray-primary">
-                            UX / UI Design
-                        </h3>
-
-                        <p class="text-[14px] font-inter text-text-primary leading-[20px] max-w-[420px]">
-                            User-centered interface design focused on usability, visual clarity,
-                            and seamless digital experiences.
-                        </p>
-                    </div>
-
+                <div class="flex flex-col gap-1">
+                    <h3 class="text-2xl font-san text-gray-primary">Web Development</h3>
+                    <p class="text-[14px] font-inter text-text-primary leading-[20px] max-w-[420px]">
+                    High-performance websites and web applications built with modern technologies.
+                    </p>
+                </div>
                 </article>
+
 
                 <!-- Contenedor con el servicio individual -->
                 <article
-                    class="lg:w-full 2xl:h-[30%] hover:border-[#10B981] lg:h-[35%] xl:h-[25%] w-full h-[30%] bg-text-quinary rounded-md shadow-shadow-sm border border-border-primary flex items-center xl:justify-end gap-[20px] px-[30px] transition-all duration-base hover:-translate-y-[4px] hover:shadow-shadow-md">
+                class="service-item service-right lg:w-full hover:border-[#EC4899] lg:h-[30%] xl:h-[25%] w-full h-[30%] bg-text-quinary rounded-md shadow-shadow-sm border border-border-primary flex items-center gap-[20px] px-[30px] transition-all duration-base hover:-translate-y-[4px] hover:shadow-shadow-md">
 
-                    <!-- ICONO -->
-                    <figure
-                        class="w-[56px] h-[56px] flex items-center justify-center rounded-md bg-[#10B981] flex-shrink-0
-                            order-1        /* SM (mobile): icon first */
-                            lg:order-2     /* MD+: icon second */
-                        "
-                        aria-hidden="true"
-                    >
-                        <!-- ICONO DATA -->
-                        <svg
-                            width="26"
-                            height="26"
-                            viewBox="0 0 24 24"
-                            fill="none"
-                            stroke="white"
-                            stroke-width="2"
-                        >
-                            <ellipse cx="12" cy="5" rx="9" ry="3" />
-                            <path d="M3 5v6c0 1.7 4 3 9 3s9-1.3 9-3V5" />
-                            <path d="M3 11v6c0 1.7 4 3 9 3s9-1.3 9-3v-6" />
-                        </svg>
-                    </figure>
+                <figure class="w-[56px] h-[56px] flex items-center justify-center rounded-md bg-[#EC4899] flex-shrink-0">
+                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                    <rect x="3" y="3" width="7" height="7" rx="1" />
+                    <rect x="14" y="3" width="7" height="7" rx="1" />
+                    <rect x="3" y="14" width="7" height="7" rx="1" />
+                    <rect x="14" y="14" width="7" height="7" rx="1" />
+                    </svg>
+                </figure>
 
-                    <!-- TEXTO -->
-                    <div class="flex flex-col gap-1
-                            order-2        /* SM (mobile): text second */
-                            md:order-1     /* MD+: text first */
-                        "
-                    >
-                        <h3 class="text-2xl md:text-3xl lg:text-2xl xl:text-2xl 2xl:text-3xl font-san text-[16px] text-gray-primary">
-                            Data & Analytics
-                        </h3>
-
-                        <p class="text-[14px] font-inter text-text-primary leading-[20px] max-w-[420px]">
-                            Data-driven insights, analytics dashboards, and reporting solutions
-                            to support smarter business decisions.
-                        </p>
-                    </div>
-
+                <div class="flex flex-col gap-1">
+                    <h3 class="text-2xl font-san text-gray-primary">UX / UI Design</h3>
+                    <p class="text-[14px] font-inter text-text-primary leading-[20px] max-w-[420px]">
+                    User-centered interface design focused on usability and clarity.
+                    </p>
+                </div>
                 </article>
+
 
                 <!-- Contenedor con el servicio individual -->
                 <article
-                    class="
-                        lg:w-full xl:justify-end 2xl:h-[30%] lg:h-[30%] xl:h-[25%] hover:border-[#F97316] w-full h-[30%] bg-text-quinary rounded-md shadow-shadow-sm border border-border-primary flex items-center gap-[20px] px-[30px] transition-all duration-base hover:-translate-y-[4px] hover:shadow-shadow-md">
+                class="service-item service-right lg:w-full hover:border-[#F97316] lg:h-[30%] xl:h-[25%] w-full h-[30%] bg-text-quinary rounded-md shadow-shadow-sm border border-border-primary flex items-center gap-[20px] px-[30px] transition-all duration-base hover:-translate-y-[4px] hover:shadow-shadow-md">
 
-                    <!-- ICONO -->
-                    <figure
-                        class="w-[56px] h-[56px] flex items-center justify-center rounded-md bg-[#F97316] flex-shrink-0
-                            order-1        /* SM (mobile): icon first */
-                            lg:order-2     /* MD+: icon second */
-                        "
-                        aria-hidden="true"
-                    >
-                        <!-- ICONO AUTOMATION -->
-                        <svg
-                            width="26"
-                            height="26"
-                            viewBox="0 0 24 24"
-                            fill="none"
-                            stroke="white"
-                            stroke-width="2"
-                        >
-                            <circle cx="12" cy="12" r="3" />
-                            <path d="M19.4 15a7.9 7.9 0 0 0 .1-6" />
-                            <path d="M4.6 9a7.9 7.9 0 0 0-.1 6" />
-                            <path d="M7.5 4.5l1.5 2.5" />
-                            <path d="M16.5 19.5l-1.5-2.5" />
-                            <path d="M16.5 4.5l-1.5 2.5" />
-                            <path d="M7.5 19.5l1.5-2.5" />
-                        </svg>
-                    </figure>
+                <figure class="w-[56px] h-[56px] flex items-center justify-center rounded-md bg-[#F97316] flex-shrink-0">
+                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                    <circle cx="12" cy="12" r="3" />
+                    <path d="M19.4 15a7.9 7.9 0 0 0 .1-6" />
+                    <path d="M4.6 9a7.9 7.9 0 0 0-.1 6" />
+                    <path d="M7.5 4.5l1.5 2.5" />
+                    <path d="M16.5 19.5l-1.5-2.5" />
+                    <path d="M16.5 4.5l-1.5 2.5" />
+                    <path d="M7.5 19.5l1.5-2.5" />
+                    </svg>
+                </figure>
 
-                    <!-- TEXTO -->
-                    <div class="flex flex-col gap-1
-                            order-2        /* SM (mobile): text second */
-                            md:order-1     /* MD+: text first */
-                        "
-                    >
-                        <h3 class="text-2xl md:text-3xl lg:text-2xl xl:text-2xl 2xl:text-3xl font-san text-[16px] text-gray-primary">
-                            Automation & Integrations
-                        </h3>
-
-                        <p class="text-[14px] font-inter text-text-primary leading-[20px] max-w-[420px]">
-                            Process automation and system integrations to improve efficiency,
-                            reduce manual work, and connect your digital ecosystem.
-                        </p>
-                    </div>
-
-                </article>   
+                <div class="flex flex-col gap-1">
+                    <h3 class="text-2xl font-san text-gray-primary">Automation & Integrations</h3>
+                    <p class="text-[14px] font-inter text-text-primary leading-[20px] max-w-[420px]">
+                    Process automation and system integrations to boost efficiency.
+                    </p>
+                </div>
+                </article>
+ 
             </article>
         </div>
     </main>
@@ -399,3 +273,6 @@
 
 <!-- Script donde se llama directamente la lógica del carrusel infinito -->
 <script src="../../js/Services/logicCarrusel_services.js"></script>
+
+<!-- Logica para animacion sobre el muestreo de contenido -->
+<script src="../../js/Services/logicAnimation_services.js"></script>
