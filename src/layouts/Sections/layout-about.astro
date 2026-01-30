@@ -1,77 +1,78 @@
 <!-- LAYOUT DE LA SECCION SOBRE NOSOTROS -->
 
-<!-- Contenedor Principal con la seccion sobre noosotros como entidad -->
+<!-- LAYOUT DE LA SECCION SOBRE NOSOTROS -->
+
 <section id="about" class="w-screen h-[95vh] md:h-[90vh] lg:h-[130vh] xl:h-[180vh] gi-intro-bg flex flex-col items-center justify-center">
 
-    <!-- Contenedor con el texto introductivo sobre nosotros  -->
-    <article class="h-[55%] w-screen grid grid-rows-[20%_20%_30%_1fr] xl:grid-rows-[10%_15%_45%_30%]">
+
+    <!-- Observador de la section -->
+    <span id="about-trigger" class="block w-full h-px"></span>
+
+    <!-- Contenedor con el texto introductivo sobre nosotros -->
+    <article class="about-hidden h-[55%] w-screen grid grid-rows-[20%_20%_30%_1fr] xl:grid-rows-[10%_15%_45%_30%]">
 
         <!-- Contenedor de introduccion a la seccion -->
-        <span class="flex items-end justify-center w-full h-full gap-2 mt-10 md:gap-0">
-
-            <h3 class="tracking-[-0.07rem] text-text-quinary font-san text-5xl xl:text-5xl">About</h3> <!-- Sobre -->
-            <h3 class="tracking-[-0.07rem] font-san text-5xl xl:text-5xl text-branding-secondary">Us</h3> <!-- Nosotros -->
+        <span class="flex items-end justify-center w-full h-full gap-2 mt-5 appear">
+            <h3 class="tracking-[-0.07rem] text-text-quinary font-san text-5xl xl:text-5xl">About</h3>
+            <h3 class="tracking-[-0.07rem] font-san text-5xl xl:text-5xl text-branding-secondary">Us</h3>
         </span>
 
-        <!-- Contenedor con mensaje invitacional -->
-        <span class="flex items-start justify-center w-full h-full mt-10 md:mt-0 xl:pt-14 md:items-center">
+        <!-- Contenedor con mensaje invitacional (TYPEWRITER) -->
+        <span class="flex items-end justify-center w-full h-full mt-10 md:mt-0 xl:pt-14 md:items-center appear">
 
-            <p class="text-lg text-center uppercase xl:mt-8 text-branding-secondary md:text-2xl font-san xl:text-4xl">
-                We build digital ecosystems that drive businesses 
-            </p> <!-- Texto invitacional -->
+            <p class="text-lg text-center uppercase md:text-2xl font-san xl:text-4xl text-branding-secondary">
+                <span
+                  class="about-typewriter"
+                  data-text="We build digital ecosystems that drive businesses">
+                </span>
+            </p>
+
         </span>
 
         <!-- Contenedor con Descripcion sobre nosotros -->
-        <span class="flex flex-col items-center justify-center">
-
+        <span class="flex flex-col items-center justify-center appear">
             <p class="leading-relaxed 2xl:text-3xl md:text-xl text-text-secondary font-inter tracking-[-0.09em] text-center w-[85%] xl:w-[70%] text-sm xl:text-2xl">
-                Grupo Conecta is a company specializing in the design, development, 
-                and implementation of customized technology solutions. We create software, 
-                digital systems, and data platforms designed to solve real-world problems 
-                and support the growth of organizations. 
-                    <br><br>
-                We guide our clients through the entire digital product lifecycle: 
-                from strategic definition and systems architecture to development, data analysis, 
-                UX/UI design, and digital identity. We act as a strategic technology partner for 
-                companies seeking robustness, scalability, and control in their software solutions.
+                Grupo Conecta is a company specializing in the design, development, and implementation of customized technology solutions. We create software, digital systems, and data platforms designed to solve real-world problems and support the growth of organizations.
+                <br><br>
+                We guide our clients through the entire digital product lifecycle: from strategic definition and systems architecture to development, data analysis, UX/UI design, and digital identity. We act as a strategic technology partner for companies seeking robustness, scalability, and control in their software solutions.
             </p>
         </span>
 
         <!-- Contenedor Estadistico -->
-        <span class="flex flex-row md:pt-8 xl:pt-0 lg:items-start xl:items-start items-center justify-center w-full h-full md:gap-14 mt-4 gap-8 xl:gap-[6%] md:flex-row">
+        <span class="flex flex-row items-center xl:items-start justify-center w-full h-full gap-8 xl:gap-[6%] appear">
 
-                <!-- Contenedor estadistico con los años de experiencia -->
-                <div class="flex flex-col items-start gap-2">
-                    <span class="text-3xl md:text-5xl xl:text-6xl text-text-quinary font-san">+5</span>
-                    <p class="text-xs border-b xl:text-xl text-text-quinary font-inter border-accent-yellow">Years of Experience</p>
-                </div>
+            <div class="flex flex-col items-start gap-2">
+                <span class="text-3xl md:text-5xl xl:text-6xl text-text-quinary font-san">+5</span>
+                <p class="text-xs border-b xl:text-xl text-text-quinary font-inter border-accent-yellow">Years of Experience</p>
+            </div>
 
-                <!-- Contenedor estadistico con los proyectos realizados -->
-                <div class="flex flex-col items-start gap-2">
-                    <span class="text-3xl md:text-5xl xl:text-6xl text-text-quinary font-san">+20</span>
-                    <p class="text-xs border-b xl:text-xl text-text-quinary font-inter border-accent-yellow">Projects Delivered</p>
-                </div>
+            <div class="flex flex-col items-start gap-2">
+                <span class="text-3xl md:text-5xl xl:text-6xl text-text-quinary font-san">+20</span>
+                <p class="text-xs border-b xl:text-xl text-text-quinary font-inter border-accent-yellow">Projects Delivered</p>
+            </div>
 
-                <!-- Contenedor con el conteo de los miembros del equipo -->
-                <div class="flex flex-col items-start gap-2">
-                    <span class="text-3xl xl:text-6xl md:text-5xl text-text-quinary font-san">+4</span>
-                    <p class="text-xs border-b xl:text-xl text-text-quinary font-inter border-accent-yellow">Team Members</p>
-                </div>
+            <div class="flex flex-col items-start gap-2">
+                <span class="text-3xl md:text-5xl xl:text-6xl text-text-quinary font-san">+4</span>
+                <p class="text-xs border-b xl:text-xl text-text-quinary font-inter border-accent-yellow">Team Members</p>
+            </div>
 
-                <!-- Contenedor con las tecnologias de manejo -->
-                <div class="flex-col items-start hidden gap-2 md:flex">
-                    <span class="text-3xl xl:text-6xl md:text-5xl text-text-quinary font-san">+20</span>
-                    <p class="text-xs border-b xl:text-xl text-text-quinary font-inter border-accent-yellow">Satisfied Clients</p>
-                </div>
+            <!-- Contenedor con las tecnologias de manejo --> 
+            <div class="flex-col items-start hidden gap-2 md:flex"> 
+                <span class="text-3xl xl:text-6xl md:text-5xl text-text-quinary font-san">+20</span> 
+                <p class="text-xs border-b xl:text-xl text-text-quinary font-inter border-accent-yellow">Satisfied Clients</p> 
+            </div>
 
         </span>
-
     </article>
 
-    <!-- Contenedor con la imagen de referencia sobre nosotros -->
-    <figure class="p-4 flex justify-center items-center h-[45%] w-screen">
-
-        <!-- Imagen de presentacion sobre nosotros -->
+    <!-- Contenedor con la imagen de referencia -->
+    <figure class="about-hidden about-image px-10 py-0 flex justify-center items-center h-[45%] w-screen appear appear-image">
         <img class="z-10 object-cover w-full h-full rounded-md" src="../../../public/asset/Section/About/ImagesAbout.png" alt="">
     </figure>
+
 </section>
+
+
+
+<!-- Llamado de funciones para interactividad de la seccion -->
+<script src="../../js/About/logicAnimation_about.js"></script>

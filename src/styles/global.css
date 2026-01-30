@@ -132,7 +132,7 @@
   }
 }
 /* =========================
-   APPEAR ANIMATIONS
+   APPEAR Introduction
 ========================= */
 .appear {
   opacity: 0;
@@ -168,8 +168,11 @@
   transform: translateY(-6px);
 }
 
-@media (min-width: 768px) {
-  .project-card { width: 320px; }
+@media (max-width: 768px) {
+  .project-card { 
+      width: 95vw !important;
+      height: 100%;
+   }
 }
 
 @media (min-width: 1280px) {
@@ -191,6 +194,73 @@
 }
 
 .typewriter-text.is-typing {
+  animation: blinkCursor 0.9s steps(1) infinite;
+}
+
+@keyframes blinkCursor {
+  0%, 50% { border-color: var(--branding-secondary); }
+  51%, 100% { border-color: transparent; }
+}
+
+/* ========== APPEAR ABOUT ========== */
+.appear {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.9s ease, transform 0.9s ease;
+}
+
+.appear.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* imagen un poquito más elegante */
+.appear-image.is-visible {
+  transform: translateY(0) scale(1);
+}
+
+/* ========== TYPEWRITER ABOUT ========== */
+.about-typewriter {
+  display: inline-block;
+  white-space: nowrap;
+  overflow: hidden;
+  border-right: 3px solid var(--accent-yellow);
+  padding-right: 6px;
+}
+
+.about-typewriter.is-typing {
+  animation: blinkCursor 0.9s steps(1) infinite;
+}
+
+@keyframes blinkCursor {
+  0%, 50% { border-color: var(--accent-yellow); }
+  51%, 100% { border-color: transparent; }
+}
+
+/* =========================
+   ABOUT ANIMATIONS
+========================= */
+.about-hidden {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.about-hidden.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* TYPEWRITER */
+.about-typewriter {
+  display: inline-block;
+  white-space: nowrap;
+  overflow: hidden;
+  border-right: 3px solid var(--branding-secondary);
+  padding-right: 6px;
+}
+
+.about-typewriter.is-typing {
   animation: blinkCursor 0.9s steps(1) infinite;
 }
 
