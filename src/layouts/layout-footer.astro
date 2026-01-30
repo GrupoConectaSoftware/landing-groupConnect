@@ -1,2 +1,98 @@
 <!-- LAYOUT DEL PIE DE PAGINA -->
 
+<footer
+  class="relative flex items-end w-full h-full xl:h-[100vh] bg-text-quinary"
+>
+  
+  <!-- Contenedor con la estrcutura general del footer -->
+  <div class="z-20 h-full p-14 2xl:h-[55%] md:h-[65%] w-full bg-gradient-to-b from-blue-tertiary to-blue-quaternary text-text-secondary">
+
+    <!-- Contenedor con la informacion descriptiva del pie de pagina -->
+    <section
+      class="grid grid-cols-1 gap-[48px] md:grid-cols-1 md:gap-[56px] lg:grid-cols-[1.2fr_0.8fr_1fr]">
+      
+      
+      <!-- Quien es GRUPO CONECTA -->
+      <article
+        class="flex flex-col items-center gap-5 text-center lg:items-start lg:justify-start lg:text-left">
+
+        <div class="flex flex-row lg:items-center lg:justify-start items-center justify-center gap-1 xl:w-[120%] w-[35vw] pb-4">
+            <img class="flex md:w-[35%] lg:w-[12%] w-[50%] 2xl:w-[8%] xl:w-[9%] sm:w-[7%] h-[85%]" src="../../public/asset/Icon/ConnectIconClear.png" alt=""> <!-- Logo de la entidad -->
+            <span class="hidden text-5xl lg:flex 2xl:text-6xl xl:text-4xl xl:flex font-san text-text-quinary">
+                Connect
+            <span class="hidden text-5xl xl:text-4xl 2xl:text-6xl md:flex text-branding-accent">
+                Group
+            </span>
+          </span>
+        </div>
+
+        <p class="text-lg leading-[22px] xl:text-xl w-full font-inter">
+            Grupo Conecta is a company specializing in software engineering, digital systems development,
+            and data solutions. We design and build scalable technology platforms that drive efficiency, 
+            control, and growth for organizations.
+        </p>
+      </article>
+
+      <!-- Menu de nevegacion en el pie de pagina -->
+      <nav
+        class="flex flex-col gap-6 text-center 2xl:pl-[30%] xl:pl-14 md:items-center md:text-center lg:items-start">
+        
+            <span class="font-sans text-2xl lg:text-md text-text-quinary">
+                Navegación
+            </span>
+
+        <!-- Opciones del menu de navegacion del pie de pagina -->
+        <div class="grid grid-cols-1 font-inter gap-x-[32px] gap-y-[12px] text-[14px] xl:text-[12px] lg:text-sm text-center md:text-left">
+          <a href="#" class="transition hover:text-accent-yellow">Home</a>
+          <a href="#" class="transition hover:text-accent-yellow">About</a>
+          <a href="#" class="transition hover:text-accent-yellow">ADN</a>
+          <a href="#" class="transition hover:text-accent-yellow">Projects</a>
+          <a href="#" class="transition hover:text-accent-yellow">Contact</a>
+        </div>
+      </nav>
+
+      <!-- Frase de identifica la entidad -->
+      <article
+        class="flex justify-center text-lg italic text-center font-san md:text-lg text-text-tertiary lg:justify-end lg:text-right lg:items-end">
+            “If you can imagine it, you can program it”
+      </article>
+    </section>
+
+    <!-- Elemento de diseño del footer -->
+    <div class="w-full h-[1px] bg-border-primary my-[48px]"></div>
+
+    <!-- Span de redes sociales y demas cosas del footer como los derechos de autor reservados -->
+    <section
+      class="flex flex-col gap-[24px] items-center text-center text-[13px]
+        md:flex-row md:justify-between md:text-left">
+      
+      <!-- Derechos de autor del sitio web -->
+      <span class="text-lg font-inter">
+        © 2025 Copyright reserved. Conect Group
+      </span>
+
+      <!-- SOCIAL -->
+      <div class="flex items-center gap-5">
+        <span class="hidden text-text-tertiary md:block">
+          Follow Us
+        </span>
+
+        <a href="#" class="text-5xl transition hover:text-accent-yellow">
+          <i class="fa-brands fa-whatsapp"></i> <!-- Red social WhatsApp -->
+        </a>
+
+        <a href="#" class="text-5xl transition hover:text-accent-yellow">
+          <i class="fa-brands fa-facebook-f"></i> <!-- Red social Facebook -->
+        </a>
+
+        <a href="#" class="text-5xl transition hover:text-accent-yellow">
+          <i class="fa-brands fa-instagram"></i> <!-- Red social Instagram -->
+        </a>
+      </div>
+    </section>
+  </div>
+
+  <!-- ELEMENTO DE DISEÑO DE LA LANDING PAGES -->
+  <figure class="xl:block absolute bottom-0 right-0 2xl:w-[19.75%] z-10 xl:w-[27.45vw] md:h-[100%] md:w-[15vw] 2xl:h-[100%] xl:h-[100%] bg-branding-primary"></figure>
+</footer>
+

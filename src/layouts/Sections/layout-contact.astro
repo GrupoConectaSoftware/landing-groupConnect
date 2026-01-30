@@ -1,21 +1,13 @@
 <!-- LAYOUT DE LA SECCION CONTACTO -->
 
 <!-- Contenedo con el formulario de contacto y la informacion de la entidad -->
-<section class="w-full p-12 bg-text-quinary">
-  <!-- 
-    MOBILE / TABLET:
-    - 1 columna
-    DESKTOP (lg):
-    - 2 columnas (form + info)
-  -->
-  <div class=" max-w-screen mx-auto grid grid-cols-1 overflow-hidden           
-      lg:grid-cols-[1fr_420px]    /* DESKTOP */
-     
-    "
-  >
+<section class=" relative w-full 2xl:h-[75vh] p-12 bg-text-quinary">
+ 
+  <!-- Contenedor con la caja del formulario -->
+  <div class=" max-w-screen mx-auto grid grid-cols-1 overflow-hidden lg:grid-cols-[1fr_420px]">
 
     <!-- Formulario de contacto con la entidad desarrolladora de software -->
-    <form method="POST" class=" bg-text-quinary xl:p-10 animate-[fadeInUp_0.8s_ease-out]">
+    <form method="POST" class="bg-text-quinary xl:p-10 md:w-[85%] 2xl:p-14 animate-[fadeInUp_0.8s_ease-out]">
       
         <!-- Encabezado del formulario -->
         <header class="pb-10 mb-8 xl:border-b border-text-tertiary xl:w-[75%]">
@@ -88,10 +80,14 @@
 
             <!-- Boton de envio de la informacion directa -->
             <button type="submit"
-                class=" mt-3 h-[48px] bg-gray-primary rounded-md text-text-quinary tracking-[0.1rem] text-lg hover:bg-gray-tertiary transition duration-base">
+                class=" mt-3 z-20 h-[48px] 2xl:h-[10vh] bg-gray-primary rounded-md text-text-quinary tracking-[0.1rem] 2xl:text-2xl text-lg hover:bg-gray-tertiary transition duration-base">
                     Start a Conversation
             </button>
         </div>
     </form>
+
+    <!-- ELEMENTO DE DISEÑO DE LA LANDING PAGES -->
+    <figure class="xl:block absolute bottom-0 right-0 2xl:w-[20%] z-10 xl:w-[28vw] md:h-[100%] md:w-[15vw] 2xl:h-[100%] xl:h-[100%] bg-branding-primary"></figure>
+
 </section>
 
