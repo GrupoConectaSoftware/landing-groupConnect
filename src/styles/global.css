@@ -317,3 +317,46 @@
 .adn-card:hover {
   transform: translateY(-6px);
 }
+
+/* =========================
+   PORTFOLIO ANIMATIONS
+========================= */
+
+.portfolio-anim {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.portfolio-anim.from-left {
+  transform: translateX(-40px);
+}
+
+.portfolio-anim.from-right {
+  transform: translateX(40px);
+}
+
+.portfolio-anim.from-bottom {
+  transform: translateY(40px);
+}
+
+.portfolio-anim.is-visible {
+  opacity: 1;
+  transform: translate(0, 0);
+}
+
+/* =========================
+   CONTACT FORM ANIMATION
+========================= */
+
+.contact-form-anim {
+  opacity: 0;
+  transform: translateX(-60px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.contact-form-anim.is-visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+

@@ -1,13 +1,13 @@
 <!-- LAYOUT DE LA SECCION CONTACTO -->
 
 <!-- Contenedo con el formulario de contacto y la informacion de la entidad -->
-<section id="contact" class="relative w-full 2xl:h-[75vh] p-12 bg-text-quinary">
+<section id="contact" class="overflow-hidden relative w-screen 2xl:h-[75vh] p-12 bg-text-quinary">
  
   <!-- Contenedor con la caja del formulario -->
   <div class=" max-w-screen mx-auto grid grid-cols-1 overflow-hidden lg:grid-cols-[1fr_420px]">
 
     <!-- Formulario de contacto con la entidad desarrolladora de software -->
-    <form method="POST" class="bg-text-quinary xl:p-10 md:w-[85%] 2xl:p-14 animate-[fadeInUp_0.8s_ease-out]">
+    <form method="POST" class="contact-form-anim bg-text-quinary xl:p-10 md:w-[85%] 2xl:p-14 animate-[fadeInUp_0.8s_ease-out]">
       
         <!-- Encabezado del formulario -->
         <header class="pb-10 mb-8 xl:border-b border-text-tertiary xl:w-[75%]">
@@ -90,4 +90,9 @@
     <figure class="xl:block absolute bottom-0 right-0 2xl:w-[20%] z-10 xl:w-[28vw] md:h-[100%] md:w-[15vw] 2xl:h-[100%] xl:h-[100%] bg-branding-primary"></figure>
 
 </section>
+
+
+<!-- Logica para animacion de aparicion de la seccion en general -->
+<script src="../../js/Contact/contactAnimation_contact.js"></script>
+
 
