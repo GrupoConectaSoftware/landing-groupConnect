@@ -5,13 +5,13 @@
 <section class="w-screen h-[110vh] gc-intro-bg flex items-end">
 
     <!-- Contenedor con la informacion introductoria y el carrusel de la bienvenida -->
-    <div class="h-[84%] w-screen grid grid-rows-[30%_70%] 2xl:grid-rows-[30%_70%]">
+    <div class="h-[84%] w-screen grid grid-rows-[35%_65%] xl:grid-rows-[35%_65%] 2xl:grid-rows-[30%_70%]">
 
         <!-- Contenedor con al bienvenida a la landing de la entidad -->
-        <span class="flex flex-col items-center justify-center">
+        <span class="flex flex-col items-center justify-start pt-5 xl:pt-6">
 
             <!-- Articulo con el texto de bienvenida -->
-            <article class="flex flex-col gap-2 text-center 2xl:gap-4">
+            <article class="flex flex-col gap-4 text-center 2xl:gap-4">
                 <h2 class="text-xl uppercase md:text-3xl font-san xl:text-5xl text-text-quinary">We build the future of your business with</h2> <!-- Texto en blanco -->
                 <h2 class="font-san text-xl md:text-3xl pb-6 border-b-2 xl:text-5xl w-[85vw] uppercase border-gray-primary text-branding-secondary">Intelligent Software Engineering</h2> <!-- Texto en azul claro -->
             </article>
@@ -28,13 +28,104 @@
         </span> 
 
         <!-- Contenedor con el carrusel de los proyectos de la web -->
-        <figure class="border border-black">
+        <figure class="relative flex items-center justify-center w-full h-full overflow-hidden">
 
-            <!-- PENDIENTE CARRUSEL DE IMAGENES -->
+            <!-- Fade izquierdo -->
+            <span class="pointer-events-none absolute left-0 top-0 z-10 h-full w-[18vw]
+                        bg-gradient-to-r from-blue-quaternary/90 via-blue-quaternary/60 to-transparent">
+            </span>
+
+            <!-- Fade derecho -->
+            <span class="pointer-events-none absolute right-0 top-0 z-10 h-full w-[18vw]
+                        bg-gradient-to-l from-blue-quaternary/90 via-blue-quaternary/60 to-transparent">
+            </span>
+
+            <!-- Contendor con el carrusel incluido -->
+            <div class="relative w-[95%] h-full overflow-hidden">
+
+                <!-- Contenedor con los poryectos de la empresa -->
+                <div id="templates-carousel" class="flex items-center h-full gap-8 w-max">
+
+                    <!-- 1 -->
+                    <figure class="w-[240px] sm:w-[280px] md:w-[320px] xl:w-[380px] h-[85%] flex-shrink-0 rounded-xl overflow-hidden shadow-shadow-md">
+                        <img src="/asset/Section/Introduction/projectCarrusel1.jpg" class="object-cover w-full h-full" alt="Project 1">
+                    </figure>
+
+                    <!-- 2 -->
+                    <figure class="w-[240px] sm:w-[280px] md:w-[320px] xl:w-[380px] h-[85%] flex-shrink-0 rounded-xl overflow-hidden shadow-shadow-md">
+                        <img src="/asset/Section/Introduction/projectCarrusel2.jpg" class="object-cover w-full h-full" alt="Project 2">
+                    </figure>
+
+                    <!-- 3 -->
+                    <figure class="w-[240px] sm:w-[280px] md:w-[320px] xl:w-[380px] h-[85%] flex-shrink-0 rounded-xl overflow-hidden shadow-shadow-md">
+                        <img src="/asset/Section/Introduction/projectCarrusel3.jpg" class="object-cover w-full h-full" alt="Project 3">
+                    </figure>
+
+                    <!-- 4 -->
+                    <figure class="w-[240px] sm:w-[280px] md:w-[320px] xl:w-[380px] h-[85%] flex-shrink-0 rounded-xl overflow-hidden shadow-shadow-md">
+                        <img src="/asset/Section/Introduction/projectCarrusel4.jpg" class="object-cover w-full h-full" alt="Project 4">
+                    </figure>
+
+                    <!-- 5 -->
+                    <figure class="w-[240px] sm:w-[280px] md:w-[320px] xl:w-[380px] h-[85%] flex-shrink-0 rounded-xl overflow-hidden shadow-shadow-md">
+                        <img src="/asset/Section/Introduction/projectCarrusel5.jpg" class="object-cover w-full h-full" alt="Project 5">
+                    </figure>
+
+                    <!-- 6 -->
+                    <figure class="w-[240px] sm:w-[280px] md:w-[320px] xl:w-[380px] h-[85%] flex-shrink-0 rounded-xl overflow-hidden shadow-shadow-md">
+                        <img src="/asset/Section/Introduction/projectCarrusel6.png" class="object-cover w-full h-full" alt="Project 6">
+                    </figure>
+
+                    <!-- 7 -->
+                    <figure class="w-[240px] sm:w-[280px] md:w-[320px] xl:w-[380px] h-[85%] flex-shrink-0 rounded-xl overflow-hidden shadow-shadow-md">
+                        <img src="/asset/Section/Introduction/projectCarrusel7.png" class="object-cover w-full h-full" alt="Project 7">
+                    </figure>
+
+                    <!-- 8 -->
+                    <figure class="w-[240px] sm:w-[280px] md:w-[320px] xl:w-[380px] h-[85%] flex-shrink-0 rounded-xl overflow-hidden shadow-shadow-md">
+                        <img src="/asset/Section/Introduction/projectCarrusel8.jpg" class="object-cover w-full h-full" alt="Project 8">
+                    </figure>
+
+                    <!-- 9 -->
+                    <figure class="w-[240px] sm:w-[280px] md:w-[320px] xl:w-[380px] h-[85%] flex-shrink-0 rounded-xl overflow-hidden shadow-shadow-md">
+                        <img src="/asset/Section/Introduction/projectCarrusel9.jpg" class="object-cover w-full h-full" alt="Project 9">
+                    </figure>
+
+                    <!-- 10 -->
+                    <figure class="w-[240px] sm:w-[280px] md:w-[320px] xl:w-[380px] h-[85%] flex-shrink-0 rounded-xl overflow-hidden shadow-shadow-md">
+                        <img src="/asset/Section/Introduction/projectCarrusel10.jpg" class="object-cover w-full h-full" alt="Project 10">
+                    </figure>
+
+                    <!-- 11 -->
+                    <figure class="w-[240px] sm:w-[280px] md:w-[320px] xl:w-[380px] h-[85%] flex-shrink-0 rounded-xl overflow-hidden shadow-shadow-md">
+                        <img src="/asset/Section/Introduction/projectCarrusel11.jpg" class="object-cover w-full h-full" alt="Project 11">
+                    </figure>
+
+                    <!-- 12 -->
+                    <figure class="w-[240px] sm:w-[280px] md:w-[320px] xl:w-[380px] h-[85%] flex-shrink-0 rounded-xl overflow-hidden shadow-shadow-md">
+                        <img src="/asset/Section/Introduction/projectCarrusel12.jpg" class="object-cover w-full h-full" alt="Project 12">
+                    </figure>
+
+                    <!-- 13 -->
+                    <figure class="w-[240px] sm:w-[280px] md:w-[320px] xl:w-[380px] h-[85%] flex-shrink-0 rounded-xl overflow-hidden shadow-shadow-md">
+                        <img src="/asset/Section/Introduction/projectCarrusel13.jpg" class="object-cover w-full h-full" alt="Project 13">
+                    </figure>
+
+                    <!-- 14 -->
+                    <figure class="w-[240px] sm:w-[280px] md:w-[320px] xl:w-[380px] h-[85%] flex-shrink-0 rounded-xl overflow-hidden shadow-shadow-md">
+                        <img src="/asset/Section/Introduction/projectCarrusel14.jpg" class="object-cover w-full h-full" alt="Project 14">
+                    </figure>
+
+                    <!-- 15 -->
+                    <figure class="w-[240px] sm:w-[280px] md:w-[320px] xl:w-[380px] h-[85%] flex-shrink-0 rounded-xl overflow-hidden shadow-shadow-md">
+                        <img src="/asset/Section/Introduction/projectCarrusel15.jpg" class="object-cover w-full h-full" alt="Project 15">
+                    </figure>
+
+                </div>
+            </div>
         </figure>
     </div>
-
- 
-
 </section>
 
+
+<script src="../../js/Introduction/logicCarrusel_introduction.js"></script>
