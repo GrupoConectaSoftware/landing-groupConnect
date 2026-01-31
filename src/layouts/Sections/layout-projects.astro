@@ -1,76 +1,59 @@
-<!-- LAYOUT DE LA SECCION PROYECTOS -->
-
- 
-<!-- Contenedor con los proyectos realizados por la empresa -->
 <section id="portfolio"
-  class="block w-full bg-text-quinary min-h-[200vh] md:min-h-[200vh] lg:min-h-screen overflow-y-auto scrollbar-hide px-6 py-24">
+  class="block w-full min-h-screen px-6 py-24 bg-text-quinary">
 
   <div class="w-full h-full max-w-full p-8 mx-auto">
 
     <!-- Encabezado de la seccion -->
     <header class="w-full max-w-[760px] mb-16 portfolio-anim from-left">
 
-      <h2 id="portfolio-title" class="mb-5 text-5xl font-san text-branding-secondary">
+      <h2 id="portfolio-title" class="mb-5 text-4xl md:text-5xl font-san text-branding-secondary">
         Our Portfolio
       </h2>
 
-      <p class="text-xl leading-6 text-text-primary">
+      <p class="text-base leading-6 md:text-xl text-text-primary">
         A curated selection of software projects designed and developed to solve real business challenges through scalable architectures and modern technologies.
       </p>
     </header>
 
     <!-- Grid de proyectos -->
-    <section class="grid w-full h-full grid-cols-1 gap-8 grid-rows-auto md:grid-cols-2 lg:grid-cols-3">
+    <section class="grid w-full h-full grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
 
+      <!-- Card 1 -->
       <a href="/projects/ecommerce-platform" class="block portfolio-anim from-bottom">
-
-        <article
-          class="hover:border-[#3B82F6] transition-all duration-300 ease-out hover:-translate-y-3 hover:shadow-shadow-lg hover:scale-[1.02] hover:[transform:perspective(1000px)_rotateX(3deg)]
-                 w-full h-[60vh] md:h-[50vh] xl:min-h-[90vh] bg-white rounded-md border border-border-primary shadow-shadow-sm overflow-hidden">
-
-          <figure class="w-full h-[60%]">
-            <img src="asset/Section/Project/ImagesServiceOne.png"
-                 alt="E-commerce platform dashboard"
-                 class="object-cover w-full h-full">
+        <article class="hover:border-[#3B82F6] transition-all duration-300 ease-out hover:-translate-y-1 hover:shadow-shadow-lg hover:scale-[1.02] hover:[transform:perspective(1000px)_rotateX(3deg)] w-full h-auto md:h-[50vh] xl:min-h-[90vh] bg-white rounded-md border border-border-primary shadow-shadow-sm overflow-hidden">
+          <figure class="w-full h-auto md:h-[60%]">
+            <img src="asset/Section/Project/ImagesServiceOne.png" alt="E-commerce platform dashboard" class="object-cover w-full h-full">
           </figure>
-
-          <div class="w-full h-[40%] p-5 flex flex-col justify-between">
+          <div class="flex flex-col justify-between w-full p-5">
             <div>
               <h3 class="mb-2 text-lg font-san text-gray-primary">E-commerce Platform</h3>
               <p class="leading-5 font-inter text-md text-text-primary">
                 A modern e-commerce fashion platform built to showcase clothing collections with style and efficiency.
               </p>
             </div>
-
             <ul class="flex flex-wrap gap-2 mt-3">
               <li class="px-3 py-1 text-xs border rounded-full border-accent-yellow text-accent-yellow">Laravel</li>
               <li class="px-3 py-1 text-xs border rounded-full border-accent-yellow text-accent-yellow">CSS</li>
               <li class="px-3 py-1 text-xs border rounded-full border-accent-yellow text-accent-yellow">SQL</li>
-              <li class="px-3 py-1 text-xs border rounded-full border-accent-yellow text-accent-yellow">JavaSript</li>
+              <li class="px-3 py-1 text-xs border rounded-full border-accent-yellow text-accent-yellow">JavaScript</li>
             </ul>
           </div>
         </article>
       </a>
 
+      <!-- Card 2 -->
       <a href="/projects/ecommerce-platform" class="block portfolio-anim from-bottom">
-
-        <article
-          class="hover:border-[#3B82F6] transition-all duration-300 ease-out hover:-translate-y-3 hover:shadow-shadow-lg hover:scale-[1.02] hover:[transform:perspective(1000px)_rotateX(3deg)]
-                 w-full h-[60vh] md:h-[50vh] xl:min-h-[90vh] bg-white rounded-md border border-border-primary shadow-shadow-sm overflow-hidden">
-
-          <figure class="w-full h-[60%]">
-            <img src="asset/Section/Project/ImagesServiceTwo.png"
-                 alt="E-commerce platform dashboard"
-                 class="object-cover w-full h-full">
+        <article class="hover:border-[#3B82F6] transition-all duration-300 ease-out hover:-translate-y-1 hover:shadow-shadow-lg hover:scale-[1.02] hover:[transform:perspective(1000px)_rotateX(3deg)] w-full h-auto md:h-[50vh] xl:min-h-[90vh] bg-white rounded-md border border-border-primary shadow-shadow-sm overflow-hidden">
+          <figure class="w-full h-auto md:h-[60%]">
+            <img src="asset/Section/Project/ImagesServiceTwo.png" alt="Scheduling System" class="object-cover w-full h-full">
           </figure>
-
-          <div class="w-full h-[40%] p-5 flex flex-col justify-between">
+          <div class="flex flex-col justify-between w-full p-5">
             <div>
               <h3 class="mb-2 text-lg font-san text-gray-primary">Scheduling System</h3>
               <p class="leading-5 font-inter text-md text-text-primary">
-                Wax It is a modern waxing studio built around comfort, trust, and professional care, providing tailored hair removal services designed to support every client’s needs and experience.              </p>
+                Wax It is a modern waxing studio built around comfort, trust, and professional care, providing tailored hair removal services designed to support every client’s needs and experience.
+              </p>
             </div>
-
             <ul class="flex flex-wrap gap-2 mt-3">
               <li class="px-3 py-1 text-xs border rounded-full border-accent-yellow text-accent-yellow">Wix</li>
               <li class="px-3 py-1 text-xs border rounded-full border-accent-yellow text-accent-yellow">Figma</li>
@@ -80,26 +63,19 @@
         </article>
       </a>
 
+      <!-- Card 3 -->
       <a href="/projects/ecommerce-platform" class="block portfolio-anim from-bottom">
-
-        <article
-          class="hover:border-[#3B82F6] transition-all duration-300 ease-out hover:-translate-y-3 hover:shadow-shadow-lg hover:scale-[1.02] hover:[transform:perspective(1000px)_rotateX(3deg)]
-                 w-full h-[60vh] md:h-[50vh] xl:min-h-[90vh] bg-white rounded-md border border-border-primary shadow-shadow-sm overflow-hidden">
-
-          <figure class="w-full h-[60%]">
-            <img src="asset/Section/Project/ImagesServiceThree.png"
-                 alt="E-commerce platform dashboard"
-                 class="object-cover w-full h-full">
+        <article class="hover:border-[#3B82F6] transition-all duration-300 ease-out hover:-translate-y-1 hover:shadow-shadow-lg hover:scale-[1.02] hover:[transform:perspective(1000px)_rotateX(3deg)] w-full h-auto md:h-[50vh] xl:min-h-[90vh] bg-white rounded-md border border-border-primary shadow-shadow-sm overflow-hidden">
+          <figure class="w-full h-auto md:h-[60%]">
+            <img src="asset/Section/Project/ImagesServiceThree.png" alt="Landing Pages" class="object-cover w-full h-full">
           </figure>
-
-          <div class="w-full h-[40%] p-5 flex flex-col justify-between">
+          <div class="flex flex-col justify-between w-full p-5">
             <div>
               <h3 class="mb-2 text-lg font-san text-gray-primary">Landing Pages</h3>
               <p class="leading-5 font-inter text-md text-text-primary">
-                This project focuses on creating a professional, corporate website for Marble Complete, showcasing its restoration, maintenance, and surface finishing services through a modern, image-driven design that emphasizes quality, expertise, and trust.            
+                Professional, corporate website showcasing restoration, maintenance, and surface finishing services with modern, image-driven design emphasizing quality and trust.
               </p>
             </div>
-
             <ul class="flex flex-wrap gap-2 mt-3">
               <li class="px-3 py-1 text-xs border rounded-full border-accent-yellow text-accent-yellow">Wix</li>
               <li class="px-3 py-1 text-xs border rounded-full border-accent-yellow text-accent-yellow">Figma</li>
@@ -109,112 +85,89 @@
         </article>
       </a>
 
+      <!-- Card 4 -->
       <a href="/projects/ecommerce-platform" class="block portfolio-anim from-bottom">
-
-        <article
-          class="hover:border-[#3B82F6] transition-all duration-300 ease-out hover:-translate-y-3 hover:shadow-shadow-lg hover:scale-[1.02] hover:[transform:perspective(1000px)_rotateX(3deg)]
-                 w-full h-[60vh] md:h-[50vh] xl:min-h-[90vh] bg-white rounded-md border border-border-primary shadow-shadow-sm overflow-hidden">
-
-          <figure class="w-full h-[60%]">
-            <img src="asset/Section/Project/ImagesServiceFour.png"
-                 alt="E-commerce platform dashboard"
-                 class="object-cover w-full h-full">
+        <article class="hover:border-[#3B82F6] transition-all duration-300 ease-out hover:-translate-y-1 hover:shadow-shadow-lg hover:scale-[1.02] hover:[transform:perspective(1000px)_rotateX(3deg)] w-full h-auto md:h-[50vh] xl:min-h-[90vh] bg-white rounded-md border border-border-primary shadow-shadow-sm overflow-hidden">
+          <figure class="w-full h-auto md:h-[60%]">
+            <img src="asset/Section/Project/ImagesServiceFour.png" alt="Scheduling System" class="object-cover w-full h-full">
           </figure>
-
-          <div class="w-full h-[40%] p-5 flex flex-col justify-between">
+          <div class="flex flex-col justify-between w-full p-5">
             <div>
               <h3 class="mb-2 text-lg font-san text-gray-primary">Scheduling System</h3>
               <p class="leading-5 font-inter text-md text-text-primary">
-                Is a premium platform for managing beauty businesses, combining appointment scheduling, services, staff, and products into a seamless and elegant digital experience.              
+                Premium platform for managing beauty businesses: appointments, services, staff, and products in a seamless digital experience.
               </p>
             </div>
-
             <ul class="flex flex-wrap gap-2 mt-3">
               <li class="px-3 py-1 text-xs border rounded-full border-accent-yellow text-accent-yellow">Laravel</li>
               <li class="px-3 py-1 text-xs border rounded-full border-accent-yellow text-accent-yellow">Sql</li>
               <li class="px-3 py-1 text-xs border rounded-full border-accent-yellow text-accent-yellow">Css</li>
-              <li class="px-3 py-1 text-xs border rounded-full border-accent-yellow text-accent-yellow">JavaSript</li>
+              <li class="px-3 py-1 text-xs border rounded-full border-accent-yellow text-accent-yellow">JavaScript</li>
             </ul>
           </div>
         </article>
       </a>
 
+      <!-- Card 5 -->
       <a href="/projects/ecommerce-platform" class="block portfolio-anim from-bottom">
-
-        <article
-          class="hover:border-[#3B82F6] transition-all duration-300 ease-out hover:-translate-y-3 hover:shadow-shadow-lg hover:scale-[1.02] hover:[transform:perspective(1000px)_rotateX(3deg)]
-                 w-full h-[60vh] md:h-[50vh] xl:min-h-[90vh] bg-white rounded-md border border-border-primary shadow-shadow-sm overflow-hidden">
-
-          <figure class="w-full h-[60%]">
-            <img src="asset/Section/Project/ImagesServiceFive.png"
-                 alt="E-commerce platform dashboard"
-                 class="object-cover w-full h-full">
+        <article class="hover:border-[#3B82F6] transition-all duration-300 ease-out hover:-translate-y-1 hover:shadow-shadow-lg hover:scale-[1.02] hover:[transform:perspective(1000px)_rotateX(3deg)] w-full h-auto md:h-[50vh] xl:min-h-[90vh] bg-white rounded-md border border-border-primary shadow-shadow-sm overflow-hidden">
+          <figure class="w-full h-auto md:h-[60%]">
+            <img src="asset/Section/Project/ImagesServiceFive.png" alt="Scheduling System" class="object-cover w-full h-full">
           </figure>
-
-          <div class="w-full h-[40%] p-5 flex flex-col justify-between">
+          <div class="flex flex-col justify-between w-full p-5">
             <div>
               <h3 class="mb-2 text-lg font-san text-gray-primary">Scheduling System</h3>
               <p class="leading-5 font-inter text-md text-text-primary">
-                Is a digital platform that connects people who need to transport cargo with available trucks and verified drivers. It simplifies logistics by enabling fast booking, real-time coordination, and transparent service, all in one place.              
+                Digital platform connecting cargo transport with trucks and verified drivers, simplifying logistics with fast booking and real-time coordination.
+              </p>
             </div>
-
             <ul class="flex flex-wrap gap-2 mt-3">
               <li class="px-3 py-1 text-xs border rounded-full border-accent-yellow text-accent-yellow">Laravel</li>
               <li class="px-3 py-1 text-xs border rounded-full border-accent-yellow text-accent-yellow">Sql</li>
               <li class="px-3 py-1 text-xs border rounded-full border-accent-yellow text-accent-yellow">Sass</li>
-              <li class="px-3 py-1 text-xs border rounded-full border-accent-yellow text-accent-yellow">JavaSript</li>
+              <li class="px-3 py-1 text-xs border rounded-full border-accent-yellow text-accent-yellow">JavaScript</li>
             </ul>
           </div>
         </article>
       </a>
 
+      <!-- Card 6 -->
       <a href="/projects/ecommerce-platform" class="block portfolio-anim from-bottom">
-
-        <article
-          class="hover:border-[#3B82F6] transition-all duration-300 ease-out hover:-translate-y-3 hover:shadow-shadow-lg hover:scale-[1.02] hover:[transform:perspective(1000px)_rotateX(3deg)]
-                 w-full h-[60vh] md:h-[50vh] xl:min-h-[90vh] bg-white rounded-md border border-border-primary shadow-shadow-sm overflow-hidden">
-
-          <figure class="w-full h-[60%]">
-            <img src="asset/Section/Project/ImagesServiceSix.png"
-                 alt="E-commerce platform dashboard"
-                 class="object-cover w-full h-full">
+        <article class="hover:border-[#3B82F6] transition-all duration-300 ease-out hover:-translate-y-1 hover:shadow-shadow-lg hover:scale-[1.02] hover:[transform:perspective(1000px)_rotateX(3deg)] w-full h-auto md:h-[50vh] xl:min-h-[90vh] bg-white rounded-md border border-border-primary shadow-shadow-sm overflow-hidden">
+          <figure class="w-full h-auto md:h-[60%]">
+            <img src="asset/Section/Project/ImagesServiceSix.png" alt="Data Analysis Module" class="object-cover w-full h-full">
           </figure>
-
-          <div class="w-full h-[40%] p-5 flex flex-col justify-between">
+          <div class="flex flex-col justify-between w-full p-5">
             <div>
               <h3 class="mb-2 text-lg font-san text-gray-primary">Data Analysis Module</h3>
               <p class="leading-5 font-inter text-md text-text-primary">
-                This project focuses on collecting, cleaning, and analyzing operational and safety data to generate key performance indicators, detect patterns, and support informed decision-making.            </div>
-
+                Project for collecting, cleaning, and analyzing operational and safety data to generate KPIs, detect patterns, and support informed decision-making.
+              </p>
+            </div>
             <ul class="flex flex-wrap gap-2 mt-3">
               <li class="px-3 py-1 text-xs border rounded-full border-accent-yellow text-accent-yellow">Laravel</li>
               <li class="px-3 py-1 text-xs border rounded-full border-accent-yellow text-accent-yellow">Spyder</li>
               <li class="px-3 py-1 text-xs border rounded-full border-accent-yellow text-accent-yellow">Power Bi</li>
               <li class="px-3 py-1 text-xs border rounded-full border-accent-yellow text-accent-yellow">Css</li>
-              <li class="px-3 py-1 text-xs border rounded-full border-accent-yellow text-accent-yellow">JavaSript</li>
+              <li class="px-3 py-1 text-xs border rounded-full border-accent-yellow text-accent-yellow">JavaScript</li>
             </ul>
           </div>
         </article>
       </a>
 
+      <!-- Card 7 -->
       <a href="/projects/ecommerce-platform" class="block portfolio-anim from-bottom">
-
-        <article
-          class="hover:border-[#3B82F6] transition-all duration-300 ease-out hover:-translate-y-3 hover:shadow-shadow-lg hover:scale-[1.02] hover:[transform:perspective(1000px)_rotateX(3deg)]
-                 w-full h-[60vh] md:h-[50vh] xl:min-h-[90vh] bg-white rounded-md border border-border-primary shadow-shadow-sm overflow-hidden">
-
-          <figure class="w-full h-[60%]">
-            <img src="asset/Section/Project/ImagesServiceEigth.png"
-                 alt="E-commerce platform dashboard"
-                 class="object-cover w-full h-full">
+        <article class="hover:border-[#3B82F6] transition-all duration-300 ease-out hover:-translate-y-1 hover:shadow-shadow-lg hover:scale-[1.02] hover:[transform:perspective(1000px)_rotateX(3deg)] w-full h-auto md:h-[50vh] xl:min-h-[90vh] bg-white rounded-md border border-border-primary shadow-shadow-sm overflow-hidden">
+          <figure class="w-full h-auto md:h-[60%]">
+            <img src="asset/Section/Project/ImagesServiceEigth.png" alt="Developer Portfolio" class="object-cover w-full h-full">
           </figure>
-
-          <div class="w-full h-[40%] p-5 flex flex-col justify-between">
+          <div class="flex flex-col justify-between w-full p-5">
             <div>
               <h3 class="mb-2 text-lg font-san text-gray-primary">Developer Portfolio</h3>
               <p class="leading-5 font-inter text-md text-text-primary">
                 Developer portfolio showcasing skills, experience, studies, personal projects, and hobbies.
               </p>
+            </div>
             <ul class="flex flex-wrap gap-2 mt-3">
               <li class="px-3 py-1 text-xs border rounded-full border-accent-yellow text-accent-yellow">Astro</li>
               <li class="px-3 py-1 text-xs border rounded-full border-accent-yellow text-accent-yellow">JavaScript</li>
@@ -225,54 +178,44 @@
         </article>
       </a>
 
-       <a href="/projects/ecommerce-platform" class="block portfolio-anim from-bottom">
-
-        <article
-          class="hover:border-[#3B82F6] transition-all duration-300 ease-out hover:-translate-y-3 hover:shadow-shadow-lg hover:scale-[1.02] hover:[transform:perspective(1000px)_rotateX(3deg)]
-                 w-full h-[60vh] md:h-[50vh] xl:min-h-[90vh] bg-white rounded-md border border-border-primary shadow-shadow-sm overflow-hidden">
-
-          <figure class="w-full h-[60%]">
-            <img src="asset/Section/Project/ImagesServiceSeven.png"
-                 alt="E-commerce platform dashboard"
-                 class="object-cover w-full h-full">
+      <!-- Card 8 -->
+      <a href="/projects/ecommerce-platform" class="block portfolio-anim from-bottom">
+        <article class="hover:border-[#3B82F6] transition-all duration-300 ease-out hover:-translate-y-1 hover:shadow-shadow-lg hover:scale-[1.02] hover:[transform:perspective(1000px)_rotateX(3deg)] w-full h-auto md:h-[50vh] xl:min-h-[90vh] bg-white rounded-md border border-border-primary shadow-shadow-sm overflow-hidden">
+          <figure class="w-full h-auto md:h-[60%]">
+            <img src="asset/Section/Project/ImagesServiceSeven.png" alt="Landing Pages" class="object-cover w-full h-full">
           </figure>
-
-          <div class="w-full h-[40%] p-5 flex flex-col justify-between">
+          <div class="flex flex-col justify-between w-full p-5">
             <div>
               <h3 class="mb-2 text-lg font-san text-gray-primary">Landing Pages</h3>
               <p class="leading-5 font-inter text-md text-text-primary">
-                A modern, responsive landing page for a software engineering company, focused on showcasing services, projects, and value through clean design and smooth animations.            
+                Modern, responsive landing page for software engineering company, showcasing services, projects, and value through clean design and smooth animations.
               </p>
+            </div>
             <ul class="flex flex-wrap gap-2 mt-3">
-                <li class="px-3 py-1 text-xs border rounded-full border-accent-yellow text-accent-yellow">Astro</li>
-                <li class="px-3 py-1 text-xs border rounded-full border-accent-yellow text-accent-yellow">JavaScript</li>
-                <li class="px-3 py-1 text-xs border rounded-full border-accent-yellow text-accent-yellow">Tailwind</li>
+              <li class="px-3 py-1 text-xs border rounded-full border-accent-yellow text-accent-yellow">Astro</li>
+              <li class="px-3 py-1 text-xs border rounded-full border-accent-yellow text-accent-yellow">JavaScript</li>
+              <li class="px-3 py-1 text-xs border rounded-full border-accent-yellow text-accent-yellow">Tailwind</li>
             </ul>
           </div>
         </article>
       </a>
 
+      <!-- Card 9 -->
       <a href="/projects/ecommerce-platform" class="block portfolio-anim from-bottom">
-
-        <article
-          class="hover:border-[#3B82F6] transition-all duration-300 ease-out hover:-translate-y-3 hover:shadow-shadow-lg hover:scale-[1.02] hover:[transform:perspective(1000px)_rotateX(3deg)]
-                 w-full h-[60vh] md:h-[50vh] xl:min-h-[90vh] bg-white rounded-md border border-border-primary shadow-shadow-sm overflow-hidden">
-
-          <figure class="w-full h-[60%]">
-            <img src="asset/Section/Project/ImagesServiceNine.png"
-                 alt="E-commerce platform dashboard"
-                 class="object-cover w-full h-full">
+        <article class="hover:border-[#3B82F6] transition-all duration-300 ease-out hover:-translate-y-1 hover:shadow-shadow-lg hover:scale-[1.02] hover:[transform:perspective(1000px)_rotateX(3deg)] w-full h-auto md:h-[50vh] xl:min-h-[90vh] bg-white rounded-md border border-border-primary shadow-shadow-sm overflow-hidden">
+          <figure class="w-full h-auto md:h-[60%]">
+            <img src="asset/Section/Project/ImagesServiceNine.png" alt="Scheduling System" class="object-cover w-full h-full">
           </figure>
-
-          <div class="w-full h-[40%] p-5 flex flex-col justify-between">
+          <div class="flex flex-col justify-between w-full p-5">
             <div>
               <h3 class="mb-2 text-lg font-san text-gray-primary">Scheduling System</h3>
               <p class="leading-5 font-inter text-md text-text-primary">
-                This project focuses on creating a professional, corporate website for Marble Complete, showcasing its restoration, maintenance, and surface finishing services through a modern, image-driven design that emphasizes quality, expertise, and trust.            
+                Professional, corporate website for Marble Complete, showcasing restoration, maintenance, and surface finishing services with modern, image-driven design emphasizing quality, expertise, and trust.
               </p>
+            </div>
             <ul class="flex flex-wrap gap-2 mt-3">
-                <li class="px-3 py-1 text-xs border rounded-full border-accent-yellow text-accent-yellow">Wordpress</li>
-                <li class="px-3 py-1 text-xs border rounded-full border-accent-yellow text-accent-yellow">Php</li>
+              <li class="px-3 py-1 text-xs border rounded-full border-accent-yellow text-accent-yellow">Wordpress</li>
+              <li class="px-3 py-1 text-xs border rounded-full border-accent-yellow text-accent-yellow">Php</li>
             </ul>
           </div>
         </article>
@@ -282,7 +225,4 @@
   </div>
 </section>
 
-
-<!-- Logica para animacion de aparicion de la seccion en general -->
 <script src="/js/Portfolio/logicAnimation_portfolio.js" defer></script>
-
