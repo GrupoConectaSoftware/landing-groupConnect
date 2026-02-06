@@ -1,98 +1,139 @@
-<!-- LAYOUT DE LA SECCION CONTACTO -->
+<!-- ================= SECCION CONTACTO ================= -->
 
-<!-- Contenedor con el formulario de contacto y la informacion de la entidad -->
-<section id="contact" class="overflow-hidden relative w-screen 2xl:h-[75vh] p-12 bg-text-quinary">
- 
-  <!-- Contenedor con la caja del formulario -->
-  <div class=" max-w-screen mx-auto grid grid-cols-1 overflow-hidden lg:grid-cols-[1fr_420px]">
+<section
+id="contact"
+class="overflow-hidden relative w-screen
+       min-h-screen 
+       2xl:min-h-[75vh]
+       px-4 sm:px-6 md:px-10 xl:px-12
+       py-12
+       bg-text-quinary">
 
-    <!-- Formulario de contacto con la entidad desarrolladora de software -->
-    <form method="POST" class="contact-form-anim bg-text-quinary xl:p-10 md:w-[85%] 2xl:p-14 animate-[fadeInUp_0.8s_ease-out]">
-      
-        <!-- Encabezado del formulario -->
-        <header class="pb-10 mb-8 xl:border-b border-text-tertiary xl:w-[75%]">
-            
-            <!-- Contenedor con el nombre de la seccion -->
-            <span class="flex gap-2">
+  <!-- Contenedor principal -->
+  <div
+    class="max-w-screen-2xl mx-auto
+           grid grid-cols-1
+           lg:grid-cols-[1fr_420px]
+           gap-10
+           relative">
 
-                <!-- Contactatanos -->
-                <h2 class=" font-san text-6xl text-gray-primary mb-[12px] ">
+    <!-- ================= FORMULARIO ================= -->
+    <form
+      method="POST"
+      class="contact-form-anim
+             bg-text-quinary
+             w-full
+             md:w-[90%]
+             lg:w-full
+             xl:p-10
+             2xl:p-14
+             animate-[fadeInUp_0.8s_ease-out]">
+
+        <!-- Encabezado -->
+        <header
+          class="pb-8 mb-8
+                 xl:border-b
+                 border-text-tertiary
+                 max-w-full xl:max-w-[75%]">
+
+            <span class="flex flex-wrap gap-2">
+                <h2 class="text-4xl font-san sm:text-5xl xl:text-6xl text-gray-primary">
                     Contact
                 </h2>
 
-                <!-- A nosotros -->
-                <h2 class="mb-8 text-6xl font-san text-branding-primary">
+                <h2 class="text-4xl font-san sm:text-5xl xl:text-6xl text-branding-primary">
                     Us
                 </h2>
-
             </span>
 
-            <p class=" text-xl tracking-[-0.05em] text-text-primary max-w-[85%]">
-            Do you have a project in mind? Do you need technical advice or custom
-            development? Leave me your details and I’ll get in touch shortly.
+            <p
+              class="mt-4
+                     text-base sm:text-lg xl:text-xl
+                     tracking-[-0.05em]
+                     text-text-primary
+                     max-w-full xl:max-w-[85%]">
+              Do you have a project in mind? Do you need technical advice or custom
+              development? Leave me your details and I’ll get in touch shortly.
             </p>
         </header>
 
-        <!-- Contenedor con los campos del formulario -->
-        <div class="flex flex-col gap-8 w-[100%]">
-            
-            
-            <!-- CAMPO DE DILIGENCIAR NOMBRE -->
+        <!-- ================= CAMPOS ================= -->
+        <div class="flex flex-col w-full gap-6">
+
+            <!-- Nombre -->
             <label class="flex flex-col gap-[6px]">
-            
-                <!-- Nombre del input -->
-                <span class="text-lg tracking-[0.2em] uppercase font-inter text-text-primary">
+                <span class="text-sm sm:text-lg tracking-[0.2em] uppercase font-inter text-text-primary">
                     Name
                 </span>
-            
-                <!-- Input del texto a diligenciar -->
-                <input type="text"
-                    class="h-14 bg-transparent uppercase text-text-secondary  border rounded-md border-gray-secondary px-[14px] text-[14px] focus:outline-none focus:border-branding-secondary transition duration-base"/>
+
+                <input
+                  type="text"
+                  class="h-12 sm:h-14
+                         bg-transparent
+                         uppercase
+                         text-text-secondary
+                         border rounded-md
+                         border-gray-secondary
+                         px-[14px]
+                         text-[14px]
+                         focus:outline-none
+                         focus:border-branding-secondary
+                         transition duration-base"/>
             </label>
 
-            <!-- CAMPO DE DILIGENCIAR EMAIL -->
+            <!-- Email -->
             <label class="flex flex-col gap-[6px]">
-            
-                <!-- Nombre del input -->
-                <span class="text-lg tracking-[0.2em] uppercase font-inter text-text-primary">
-                    Email
-                </span>
-            
-                <!-- Input del texto a diligenciar -->
-                <input type="email"
-                    class="h-14 bg-transparent border uppercase text-text-secondary rounded-md border-gray-secondary px-[14px] text-[14px] focus:outline-none focus:border-branding-secondary transition duration-base"/>
-                </span>
-            </label>
-
-
-            <!-- CAMPO DE DILIGENCIAR EMAIL -->
-            <label class="flex flex-col gap-[6px]">
-            
-                <!-- Nombre del input -->
-                <span class="text-lg tracking-[0.2em] uppercase font-inter text-text-primary">
+                <span class="text-sm sm:text-lg tracking-[0.2em] uppercase font-inter text-text-primary">
                     Email
                 </span>
 
-                
-            <textarea rows="5"
-                class="px-5 py-5 text-xl transition bg-transparent border rounded-md resize-none text-text-secondary border-gray-secondary focus:outline-none focus:border-accent-yellow duration-base"></textarea>
+                <input
+                  type="email"
+                  class="h-12 sm:h-14
+                         bg-transparent
+                         uppercase
+                         text-text-secondary
+                         border rounded-md
+                         border-gray-secondary
+                         px-[14px]
+                         text-[14px]
+                         focus:outline-none
+                         focus:border-branding-secondary
+                         transition duration-base"/>
             </label>
 
-            <!-- Boton de envio de la informacion directa -->
-            <button type="submit"
-                class=" mt-3 z-20 h-[48px] 2xl:h-[10vh] bg-gray-primary rounded-md text-text-quinary tracking-[0.1rem] 2xl:text-2xl text-lg hover:bg-gray-tertiary transition duration-base">
-                    Start a Conversation
+            <!-- Mensaje -->
+            <label class="flex flex-col gap-[6px]">
+                <span class="text-sm sm:text-lg tracking-[0.2em] uppercase font-inter text-text-primary">
+                    Message
+                </span>
+
+                <textarea
+                  rows="5"
+                  class="px-5 py-4 text-base transition bg-transparent border rounded-md resize-none sm:text-xl text-text-secondary border-gray-secondary focus:outline-none focus:border-accent-yellow duration-base"></textarea>
+            </label>
+
+            <!-- Botón -->
+            <button
+              type="submit"
+              class="mt-4
+                     h-[48px]
+                     sm:h-[52px]
+                     2xl:h-[10vh]
+                     bg-gray-primary
+                     rounded-md
+                     text-text-quinary
+                     tracking-[0.1rem]
+                     text-base sm:text-lg 2xl:text-2xl
+                     hover:bg-gray-tertiary
+                     transition duration-base">
+                Start a Conversation
             </button>
         </div>
     </form>
 
-    <!-- ELEMENTO DE DISEÑO DE LA LANDING PAGES -->
-    <figure class="xl:block absolute bottom-0 right-0 2xl:w-[20%] z-10 xl:w-[28vw] md:h-[100%] md:w-[15vw] 2xl:h-[100%] xl:h-[100%] bg-branding-primary"></figure>
-
+  </div>
 </section>
 
-
-<!-- Logica para animacion de aparicion de la seccion en general -->
+<!-- ================= LOGICA ANIMACION ================= -->
 <script src="/js/Contact/logicAnimation_contact.js" defer></script>
-
-

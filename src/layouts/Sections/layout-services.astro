@@ -1,7 +1,7 @@
 <!-- LAYOUT DE LA SECCION SERVICIOS -->
 
 <!-- Contenedor con la seccion de servicios y tecnologías ofrecidas -->
-<section id="services" class="overflow-hidden relative lg:h-[170vh] 2xl:h-[140vh] grid xl:grid-rows-[15%_1fr] grid-rows-[15%_1fr] h-[190vh] xl:h-[210vh] w-screen">
+<section id="services" class="overflow-hidden relative lg:h-[170vh] 2xl:h-[140vh] grid xl:grid-rows-[15%_1fr] grid-rows-[20%_1fr] h-[190vh] xl:h-[210vh] w-screen">
 
     <!-- Contenedor con el carrusel de tecnologías -->
     <span class="flex items-end justify-center w-[100vw] h-full p-5 mt-10">
@@ -126,151 +126,237 @@
         </figure>
 
         <!-- Contenedor con los servicios ofrecidos -->
-        <div class="services-animated-container lg:p-0 flex h-[100%] w-[100%] gap-12 flex-col xl:p-3 p-3 lg:flex-row justify-between absolute top-[50%] left-[50%] lg:w-[95%] xl:w-[85%] 2xl:w-[80%] md:h-[90%] lg:h-[85%] 2xl:h-[80%] xl:h-[75%] -translate-x-1/2 -translate-y-1/2">
+        <div
+        class="services-animated-container
+                flex flex-col justify-center lg:flex-row
+                gap-8 lg:gap-12 lg:h-auto h-full
+                p-4 md:p-6 xl:p-3
+                absolute top-1/2 left-1/2
+                w-full lg:w-[95%] xl:w-[85%] 2xl:w-[80%]
+                -translate-x-1/2 -translate-y-1/2">
 
-            <!-- Contenedor con los servicios izqquierdos -->
-            <article class="w-full lg:w-[50%] xl:w-[45%] 2xl:w-[35vw] flex-col h-full flex justify-between">
+        <!-- Contenedor con los servicios izquierdos -->
+        <article class="w-full lg:w-1/2 xl:w-[45%] 2xl:w-[35vw] flex flex-col gap-6">
 
-                <!-- Contenedor con el servicio individual -->
-                <article
-                    class="service-item service-left lg:w-full hover:border-[#f5b400] lg:h-[30%] xl:h-[25%] 2xl:h-[30%] w-full h-[30%] bg-text-quinary rounded-md shadow-shadow-sm border border-border-primary flex items-center gap-[20px] px-[30px] transition-all duration-base hover:-translate-y-[4px] hover:shadow-shadow-md">
+            <!-- Servicio -->
+            <article
+            class="service-item service-left
+                    w-full
+                    bg-text-quinary
+                    rounded-md
+                    shadow-shadow-sm
+                    border border-border-primary
+                    flex items-center gap-5
+                    px-6 py-6
+                    min-h-[140px] sm:min-h-[150px] lg:min-h-[160px]
+                    transition-all duration-base
+                    hover:-translate-y-[4px]
+                    hover:shadow-shadow-md
+                    hover:border-[#f5b400]">
 
-                    <figure class="w-[56px] h-[56px] flex items-center justify-center rounded-md bg-accent-yellow flex-shrink-0">
-                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-blue-quaternary">
-                        <path d="M9 18h6" />
-                        <path d="M10 22h4" />
-                        <path d="M12 2a7 7 0 0 0-4 12c.6.5 1 1.5 1 2h6c0-.5.4-1.5 1-2a7 7 0 0 0-4-12z" />
-                        </svg>
-                    </figure>
+            <figure class="w-[56px] h-[56px] flex items-center justify-center rounded-md bg-accent-yellow flex-shrink-0">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-blue-quaternary">
+                <path d="M9 18h6" />
+                <path d="M10 22h4" />
+                <path d="M12 2a7 7 0 0 0-4 12c.6.5 1 1.5 1 2h6c0-.5.4-1.5 1-2a7 7 0 0 0-4-12z" />
+                </svg>
+            </figure>
 
-                    <div class="flex flex-col gap-1">
-                        <h3 class="text-2xl font-san text-gray-primary">Software Consulting</h3>
-                        <p class="text-[14px] font-inter text-text-primary leading-[20px] max-w-[420px]">
-                        Strategic advisory to optimize your digital processes and make informed technology decisions.
-                        </p>
-                    </div>
-                </article>
-
-
-                <!-- Contenedor con el servicio individual -->
-                <article
-                class="service-item service-left lg:w-full hover:border-[#8B5CF6] lg:h-[30%] xl:h-[25%] w-full h-[30%] bg-text-quinary rounded-md shadow-shadow-sm border border-border-primary flex items-center gap-[20px] px-[30px] transition-all duration-base hover:-translate-y-[4px] hover:shadow-shadow-md">
-
-                <figure class="w-[56px] h-[56px] flex items-center justify-center rounded-md bg-[#8B5CF6] flex-shrink-0">
-                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
-                    <polyline points="16 18 22 12 16 6" />
-                    <polyline points="8 6 2 12 8 18" />
-                    <line x1="12" y1="2" x2="12" y2="22" />
-                    </svg>
-                </figure>
-
-                <div class="flex flex-col gap-1">
-                    <h3 class="text-2xl font-san text-gray-primary">Custom Development</h3>
-                    <p class="text-[14px] font-inter text-text-primary leading-[20px] max-w-[420px]">
-                    Tailor-made software solutions designed to fit your business needs.
-                    </p>
-                </div>
-                </article>
-
-
-                <!-- Contenedor con el servicio individual -->
-                <article
-                class="service-item service-left lg:w-full hover:border-[#10B981] lg:h-[35%] xl:h-[25%] w-full h-[30%] bg-text-quinary rounded-md shadow-shadow-sm border border-border-primary flex items-center gap-[20px] px-[30px] transition-all duration-base hover:-translate-y-[4px] hover:shadow-shadow-md">
-
-                <figure class="w-[56px] h-[56px] flex items-center justify-center rounded-md bg-[#10B981] flex-shrink-0">
-                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
-                    <ellipse cx="12" cy="5" rx="9" ry="3" />
-                    <path d="M3 5v6c0 1.7 4 3 9 3s9-1.3 9-3V5" />
-                    <path d="M3 11v6c0 1.7 4 3 9 3s9-1.3 9-3v-6" />
-                    </svg>
-                </figure>
-
-                <div class="flex flex-col gap-1">
-                    <h3 class="text-2xl font-san text-gray-primary">Data & Analytics</h3>
-                    <p class="text-[14px] font-inter text-text-primary leading-[20px] max-w-[420px]">
-                    Data-driven insights and analytics dashboards to support decisions.
-                    </p>
-                </div>
-                </article>
+            <div class="flex flex-col gap-1">
+                <h3 class="text-xl lg:text-2xl font-san text-gray-primary">
+                Software Consulting
+                </h3>
+                <p class="text-sm lg:text-[14px] font-inter text-text-primary leading-[20px] max-w-[420px]">
+                Strategic advisory to optimize your digital processes and make informed technology decisions.
+                </p>
+            </div>
             </article>
 
-            <!-- Contenedor con los servicios derechos -->
-            <article class="w-full 2xl:w-[35vw] lg:w-[50%] xl:w-[45%] flex-col h-full flex justify-between">
+            <!-- Servicio -->
+            <article
+            class="service-item service-left
+                    w-full
+                    bg-text-quinary
+                    rounded-md
+                    shadow-shadow-sm
+                    border border-border-primary
+                    flex items-center gap-5
+                    px-6 py-6
+                    min-h-[140px] sm:min-h-[150px] lg:min-h-[160px]
+                    transition-all duration-base
+                    hover:-translate-y-[4px]
+                    hover:shadow-shadow-md
+                    hover:border-[#8B5CF6]">
 
-                <!-- Contenedor con el servicio individual -->
-                <article
-                class="service-item service-right lg:w-full hover:border-[#3B82F6] lg:h-[35%] xl:h-[25%] w-full h-[30%] bg-text-quinary rounded-md shadow-shadow-sm border border-border-primary flex items-center gap-[20px] px-[30px] transition-all duration-base hover:-translate-y-[4px] hover:shadow-shadow-md">
+            <figure class="w-[56px] h-[56px] flex items-center justify-center rounded-md bg-[#8B5CF6] flex-shrink-0">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                <polyline points="16 18 22 12 16 6" />
+                <polyline points="8 6 2 12 8 18" />
+                <line x1="12" y1="2" x2="12" y2="22" />
+                </svg>
+            </figure>
 
-                <figure class="w-[56px] h-[56px] flex items-center justify-center rounded-md bg-[#3B82F6] flex-shrink-0">
-                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
-                    <rect x="3" y="3" width="18" height="14" rx="2" />
-                    <path d="M8 21h8" />
-                    <path d="M12 17v4" />
-                    </svg>
-                </figure>
-
-                <div class="flex flex-col gap-1">
-                    <h3 class="text-2xl font-san text-gray-primary">Web Development</h3>
-                    <p class="text-[14px] font-inter text-text-primary leading-[20px] max-w-[420px]">
-                    High-performance websites and web applications built with modern technologies.
-                    </p>
-                </div>
-                </article>
-
-
-                <!-- Contenedor con el servicio individual -->
-                <article
-                class="service-item service-right lg:w-full hover:border-[#EC4899] lg:h-[30%] xl:h-[25%] w-full h-[30%] bg-text-quinary rounded-md shadow-shadow-sm border border-border-primary flex items-center gap-[20px] px-[30px] transition-all duration-base hover:-translate-y-[4px] hover:shadow-shadow-md">
-
-                <figure class="w-[56px] h-[56px] flex items-center justify-center rounded-md bg-[#EC4899] flex-shrink-0">
-                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
-                    <rect x="3" y="3" width="7" height="7" rx="1" />
-                    <rect x="14" y="3" width="7" height="7" rx="1" />
-                    <rect x="3" y="14" width="7" height="7" rx="1" />
-                    <rect x="14" y="14" width="7" height="7" rx="1" />
-                    </svg>
-                </figure>
-
-                <div class="flex flex-col gap-1">
-                    <h3 class="text-2xl font-san text-gray-primary">UX / UI Design</h3>
-                    <p class="text-[14px] font-inter text-text-primary leading-[20px] max-w-[420px]">
-                    User-centered interface design focused on usability and clarity.
-                    </p>
-                </div>
-                </article>
-
-
-                <!-- Contenedor con el servicio individual -->
-                <article
-                class="service-item service-right lg:w-full hover:border-[#F97316] lg:h-[30%] xl:h-[25%] w-full h-[30%] bg-text-quinary rounded-md shadow-shadow-sm border border-border-primary flex items-center gap-[20px] px-[30px] transition-all duration-base hover:-translate-y-[4px] hover:shadow-shadow-md">
-
-                <figure class="w-[56px] h-[56px] flex items-center justify-center rounded-md bg-[#F97316] flex-shrink-0">
-                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
-                    <circle cx="12" cy="12" r="3" />
-                    <path d="M19.4 15a7.9 7.9 0 0 0 .1-6" />
-                    <path d="M4.6 9a7.9 7.9 0 0 0-.1 6" />
-                    <path d="M7.5 4.5l1.5 2.5" />
-                    <path d="M16.5 19.5l-1.5-2.5" />
-                    <path d="M16.5 4.5l-1.5 2.5" />
-                    <path d="M7.5 19.5l1.5-2.5" />
-                    </svg>
-                </figure>
-
-                <div class="flex flex-col gap-1">
-                    <h3 class="text-2xl font-san text-gray-primary">Automation & Integrations</h3>
-                    <p class="text-[14px] font-inter text-text-primary leading-[20px] max-w-[420px]">
-                    Process automation and system integrations to boost efficiency.
-                    </p>
-                </div>
-                </article>
- 
+            <div class="flex flex-col gap-1">
+                <h3 class="text-xl lg:text-2xl font-san text-gray-primary">
+                Custom Development
+                </h3>
+                <p class="text-sm lg:text-[14px] font-inter text-text-primary leading-[20px] max-w-[420px]">
+                Tailor-made software solutions designed to fit your business needs.
+                </p>
+            </div>
             </article>
+
+            <!-- Servicio -->
+            <article
+            class="service-item service-left
+                    w-full
+                    bg-text-quinary
+                    rounded-md
+                    shadow-shadow-sm
+                    border border-border-primary
+                    flex items-center gap-5
+                    px-6 py-6
+                    min-h-[140px] sm:min-h-[150px] lg:min-h-[160px]
+                    transition-all duration-base
+                    hover:-translate-y-[4px]
+                    hover:shadow-shadow-md
+                    hover:border-[#10B981]">
+
+            <figure class="w-[56px] h-[56px] flex items-center justify-center rounded-md bg-[#10B981] flex-shrink-0">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                <ellipse cx="12" cy="5" rx="9" ry="3" />
+                <path d="M3 5v6c0 1.7 4 3 9 3s9-1.3 9-3V5" />
+                <path d="M3 11v6c0 1.7 4 3 9 3s9-1.3 9-3v-6" />
+                </svg>
+            </figure>
+
+            <div class="flex flex-col gap-1">
+                <h3 class="text-xl lg:text-2xl font-san text-gray-primary">
+                Data & Analytics
+                </h3>
+                <p class="text-sm lg:text-[14px] font-inter text-text-primary leading-[20px] max-w-[420px]">
+                Data-driven insights and analytics dashboards to support decisions.
+                </p>
+            </div>
+            </article>
+        </article>
+
+        <!-- Contenedor con los servicios derechos -->
+        <article class="w-full lg:w-1/2 xl:w-[45%] 2xl:w-[35vw] h-[50%] flex flex-col gap-6">
+
+            <!-- Servicio -->
+            <article
+            class="service-item service-right
+                    w-full 
+                    bg-text-quinary
+                    rounded-md
+                    shadow-shadow-sm
+                    border border-border-primary
+                    flex items-center gap-5
+                    px-6 py-6
+                    min-h-[140px] sm:min-h-[150px] lg:min-h-[160px]
+                    transition-all duration-base
+                    hover:-translate-y-[4px]
+                    hover:shadow-shadow-md
+                    hover:border-[#3B82F6]">
+
+            <figure class="lg:order-1 w-[56px] h-[56px] flex items-center justify-center rounded-md bg-[#3B82F6] flex-shrink-0">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                <rect x="3" y="3" width="18" height="14" rx="2" />
+                <path d="M8 21h8" />
+                <path d="M12 17v4" />
+                </svg>
+            </figure>
+
+            <div class="flex flex-col gap-1">
+                <h3 class="text-xl lg:text-2xl font-san text-gray-primary">
+                Web Development
+                </h3>
+                <p class="text-sm lg:text-[14px] font-inter text-text-primary leading-[20px] max-w-[420px]">
+                High-performance websites and web applications built with modern technologies.
+                </p>
+            </div>
+            </article>
+
+            <!-- Servicio -->
+            <article
+            class="service-item service-right
+                    w-full
+                    bg-text-quinary
+                    rounded-md
+                    shadow-shadow-sm
+                    border border-border-primary
+                    flex items-center gap-5
+                    px-6 py-6
+                    min-h-[140px] sm:min-h-[150px] lg:min-h-[160px]
+                    transition-all duration-base
+                    hover:-translate-y-[4px]
+                    hover:shadow-shadow-md
+                    hover:border-[#EC4899]">
+
+            <figure class="lg:order-1 w-[56px] h-[56px] flex items-center justify-center rounded-md bg-[#EC4899] flex-shrink-0">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                <rect x="3" y="3" width="7" height="7" rx="1" />
+                <rect x="14" y="3" width="7" height="7" rx="1" />
+                <rect x="3" y="14" width="7" height="7" rx="1" />
+                <rect x="14" y="14" width="7" height="7" rx="1" />
+                </svg>
+            </figure>
+
+            <div class="flex flex-col gap-1">
+                <h3 class="text-xl lg:text-2xl font-san text-gray-primary">
+                UX / UI Design
+                </h3>
+                <p class="text-sm lg:text-[14px] font-inter text-text-primary leading-[20px] max-w-[420px]">
+                User-centered interface design focused on usability and clarity.
+                </p>
+            </div>
+            </article>
+
+            <!-- Servicio -->
+            <article
+            class="service-item service-right
+                    w-full
+                    bg-text-quinary
+                    rounded-md
+                    shadow-shadow-sm
+                    border border-border-primary
+                    flex items-center gap-5
+                    px-6 py-6
+                    min-h-[140px] sm:min-h-[150px] lg:min-h-[160px]
+                    transition-all duration-base
+                    hover:-translate-y-[4px]
+                    hover:shadow-shadow-md
+                    hover:border-[#F97316]">
+
+            <figure class="lg:order-1 w-[56px] h-[56px] flex items-center justify-center rounded-md bg-[#F97316] flex-shrink-0">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                <circle cx="12" cy="12" r="3" />
+                <path d="M19.4 15a7.9 7.9 0 0 0 .1-6" />
+                <path d="M4.6 9a7.9 7.9 0 0 0-.1 6" />
+                <path d="M7.5 4.5l1.5 2.5" />
+                <path d="M16.5 19.5l-1.5-2.5" />
+                <path d="M16.5 4.5l-1.5 2.5" />
+                <path d="M7.5 19.5l1.5-2.5" />
+                </svg>
+            </figure>
+
+            <div class="flex flex-col gap-1">
+                <h3 class="text-xl lg:text-2xl font-san text-gray-primary">
+                Automation & Integrations
+                </h3>
+                <p class="text-sm lg:text-[14px] font-inter text-text-primary leading-[20px] max-w-[420px]">
+                Process automation and system integrations to boost efficiency.
+                </p>
+            </div>
+            </article>
+
+        </article>
         </div>
+
     </main>
 
 </section>
-
-
 
 <!-- Script donde se llama directamente la lógica del carrusel infinito -->
 <script src="/js/Services/logicCarrusel_services.js" defer></script>

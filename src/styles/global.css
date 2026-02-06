@@ -224,8 +224,8 @@
   display: inline-block;
   white-space: nowrap;
   overflow: hidden;
-  border-right: 3px solid var(--accent-yellow);
-  padding-right: 6px;
+  border-right: 1px solid var(--accent-yellow);
+  padding-right: 1px;
 }
 
 .about-typewriter.is-typing {
@@ -256,8 +256,8 @@
   display: inline-block;
   white-space: nowrap;
   overflow: hidden;
-  border-right: 3px solid var(--branding-secondary);
-  padding-right: 6px;
+  border-right: 1px solid var(--branding-secondary);
+  padding-right: 2px;
 }
 
 .about-typewriter.is-typing {
