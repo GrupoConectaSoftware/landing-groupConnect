@@ -1,29 +1,33 @@
-function initPortfolioAnimations() {
+document.addEventListener('DOMContentLoaded', () => {
   const section = document.getElementById('portfolio');
   if (!section) return;
 
+  const items = section.querySelectorAll('.portfolio-anim');
   let played = false;
+
+  // Fallback: si ya está visible al cargar
+  const rect = section.getBoundingClientRect();
+  if (rect.top < window.innerHeight * 0.8) {
+    reveal();
+    return;
+  }
 
   const observer = new IntersectionObserver(entries => {
     entries.forEach(entry => {
       if (!entry.isIntersecting || played) return;
-
-      played = true;
-
-      const items = section.querySelectorAll('.portfolio-anim');
-      items.forEach((el, i) => {
-        setTimeout(() => {
-          el.classList.add('is-visible');
-        }, i * 180);
-      });
-
+      reveal();
       observer.disconnect();
     });
-  }, {
-    threshold: 0.25
-  });
+  }, { threshold: 0.25 });
 
   observer.observe(section);
-}
 
-document.addEventListener('DOMContentLoaded', initPortfolioAnimations);
+  function reveal() {
+    played = true;
+    items.forEach((el, i) => {
+      setTimeout(() => {
+        el.classList.add('is-visible');
+      }, i * 180);
+    });
+  }
+});
