@@ -1,5 +1,10 @@
-<!-- ================= SECCION ¿POR QUÉ NOSOTROS? ================= -->
+---
+import { Image } from 'astro:assets';
+import ImagesInvitation from '../../assets/Icon/ConnectIconClear.png';
+---
 
+
+<!-- ================= SECCION ¿POR QUÉ NOSOTROS? ================= -->
 <section
 id="adn"
 class="overflow-hidden w-screen min-h-screen
@@ -13,11 +18,7 @@ class="overflow-hidden w-screen min-h-screen
              h-[55vh] sm:h-[60vh] md:h-[70vh] lg:h-[80vh]
              adn-hero">
 
-        <img
-            class="relative object-cover w-full h-full rounded-md adn-image"
-            src="asset/Section/Invitation/ImagenInvitacion.png"
-            alt=""
-        >
+            <Image src={ImagesInvitation} alt="images of invitation techology - system" loading="lazy" decoding="async" class="relative object-cover w-full h-full rounded-md adn-image" format="webp" quality={80}/>  
 
         <!-- Badge flotante -->
         <article

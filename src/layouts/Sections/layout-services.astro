@@ -1,3 +1,8 @@
+---
+import { Image } from 'astro:assets';
+import ImagesServices from '../../assets/Icon/ConnectIconClear.png';
+---
+
 <section id="services" class="overflow-x-hidden w-[99vw] py-20 lg:px-5 p-5 grid grid-rows-[auto_1fr] xl:gap-10 gap-3">
 
     <!-- Carrusel / header -->
@@ -81,10 +86,7 @@
         <!-- Imagen fondo -->
         <figure class="hidden lg:flex absolute inset-0 m-auto lg:w-[65%] 2xl:h-[85%] lg:h-[75%] overflow-hidden rounded-md">
 
-            <img
-            src="asset/Section/Services/ImagesServices.png"
-            class="object-cover w-full h-full"
-            alt="services background">
+            <Image src={ImagesServices} alt="images of invitation techology - system" loading="lazy" decoding="async" class="object-cover w-full h-full" format="webp" quality={80}/>  
 
         </figure>
 

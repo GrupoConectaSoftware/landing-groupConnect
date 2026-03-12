@@ -1,3 +1,8 @@
+---
+import { Image } from 'astro:assets';
+import ImagesFooter from '../../assets/Icon/ConnectIconClear.png';
+---
+
 <!-- ================= FOOTER ================= -->
 <footer class="relative w-full bg-text-quinary">
 
@@ -18,11 +23,7 @@
 
         <!-- LOGO -->
         <div class="flex items-center gap-2">
-          <img
-            src="asset/Icon/ConnectIconClear.png"
-            alt="Connect Group"
-            class="w-[40px] h-auto"
-          />
+          <Image src={ImagesFooter} alt="Conecta Group Logo" loading="lazy" decoding="async" class="w-[40px] h-auto" format="webp" quality={80}/>  
 
           <span class="hidden text-4xl lg:flex font-san text-text-quinary">
             Connect

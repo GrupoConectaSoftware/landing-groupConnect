@@ -1,3 +1,19 @@
+---
+import { Image } from 'astro:assets';
+import ImagesTemplate1 from 'assets/Section/Introduction/projectCarrusel1.jpg';
+import ImagesTemplate2 from 'assets/Section/Introduction/projectCarrusel2.jpg';
+import ImagesTemplate3 from 'asset/Section/Introduction/projectCarrusel3.jpg';
+import ImagesTemplate4 from 'asset/Section/Introduction/projectCarrusel4.jpg';
+import ImagesTemplate5 from 'asset/Section/Introduction/projectCarrusel5.jpg';
+import ImagesTemplate6 from 'asset/Section/Introduction/projectCarrusel6.png';
+import ImagesTemplate7 from 'asset/Section/Introduction/projectCarrusel7.png';
+import ImagesTemplate8 from 'asset/Section/Introduction/projectCarrusel8.jpg';
+import ImagesTemplate9 from 'asset/Section/Introduction/projectCarrusel9.jpg';
+import ImagesTemplate10 from 'asset/Section/Introduction/projectCarrusel10.jpg';
+import ImagesTemplate11 from 'asset/Section/Introduction/projectCarrusel11.jpg';
+---
+
+
 <!-- LAYOUT DE LA SECCION DE INTRODUCCION -->
 <section id="home" class="relative top-0 flex items-end w-full min-h-screen overflow-hidden gc-intro-bg">
 
@@ -45,21 +61,49 @@
         <!-- CARRUSEL -->
         <div id="templates-carousel" class="flex items-center h-full gap-4 sm:gap-5 md:gap-4 xl:gap-4 w-max">
 
-          <figure class="project-card"><img src="asset/Section/Introduction/projectCarrusel1.jpg" class="object-cover w-full h-full" alt="Project 1"></figure>
-          <figure class="project-card"><img src="asset/Section/Introduction/projectCarrusel2.jpg" class="object-cover w-full h-full" alt="Project 2"></figure>
-          <figure class="project-card"><img src="asset/Section/Introduction/projectCarrusel3.jpg" class="object-cover w-full h-full" alt="Project 3"></figure>
-          <figure class="project-card"><img src="asset/Section/Introduction/projectCarrusel4.jpg" class="object-cover w-full h-full" alt="Project 4"></figure>
-          <figure class="project-card"><img src="asset/Section/Introduction/projectCarrusel5.jpg" class="object-cover w-full h-full" alt="Project 5"></figure>
-          <figure class="project-card"><img src="asset/Section/Introduction/projectCarrusel6.png" class="object-cover w-full h-full" alt="Project 6"></figure>
-          <figure class="project-card"><img src="asset/Section/Introduction/projectCarrusel7.png" class="object-cover w-full h-full" alt="Project 7"></figure>
-          <figure class="project-card"><img src="asset/Section/Introduction/projectCarrusel8.jpg" class="object-cover w-full h-full" alt="Project 8"></figure>
-          <figure class="project-card"><img src="asset/Section/Introduction/projectCarrusel9.jpg" class="object-cover w-full h-full" alt="Project 9"></figure>
-          <figure class="project-card"><img src="asset/Section/Introduction/projectCarrusel10.jpg" class="object-cover w-full h-full" alt="Project 10"></figure>
-          <figure class="project-card"><img src="asset/Section/Introduction/projectCarrusel11.jpg" class="object-cover w-full h-full" alt="Project 11"></figure>
-          <figure class="project-card"><img src="asset/Section/Introduction/projectCarrusel12.jpg" class="object-cover w-full h-full" alt="Project 12"></figure>
-          <figure class="project-card"><img src="asset/Section/Introduction/projectCarrusel13.jpg" class="object-cover w-full h-full" alt="Project 13"></figure>
-          <figure class="project-card"><img src="asset/Section/Introduction/projectCarrusel14.jpg" class="object-cover w-full h-full" alt="Project 14"></figure>
-          <figure class="project-card"><img src="asset/Section/Introduction/projectCarrusel15.jpg" class="object-cover w-full h-full" alt="Project 15"></figure>
+          <figure class="project-card">
+            <Image src={ImagesTemplate1} class="object-cover w-full h-full" alt="Project 1">
+          </figure>
+
+          <figure class="project-card">
+            <Image src={ImagesTemplate2}  class="object-cover w-full h-full" alt="Project 2">
+          </figure>
+
+          <figure class="project-card">
+            <Image src={ImagesTemplate3}  class="object-cover w-full h-full" alt="Project 3">
+          </figure>
+
+          <figure class="project-card">
+            <Image src={ImagesTemplate4}  class="object-cover w-full h-full" alt="Project 4">
+          </figure>
+
+          <figure class="project-card">
+            <Image src={ImagesTemplate5}  class="object-cover w-full h-full" alt="Project 5">
+          </figure>
+
+          <figure class="project-card">
+            <Image src={ImagesTemplate6}  class="object-cover w-full h-full" alt="Project 6">
+          </figure>
+
+          <figure class="project-card">
+            <Image src={ImagesTemplate7}  class="object-cover w-full h-full" alt="Project 7">
+          </figure>
+
+          <figure class="project-card">
+            <Image src={ImagesTemplate8}  class="object-cover w-full h-full" alt="Project 8">
+          </figure>
+
+          <figure class="project-card">
+            <Image src={ImagesTemplate9}  class="object-cover w-full h-full" alt="Project 9">
+          </figure>
+          
+          <figure class="project-card">
+            <Image src={ImagesTemplate10}  class="object-cover w-full h-full" alt="Project 10">
+          </figure>
+
+          <figure class="project-card">
+            <Image src={ImagesTemplate11}  class="object-cover w-full h-full" alt="Project 11">
+          </figure>
 
         </div>
       </div>
