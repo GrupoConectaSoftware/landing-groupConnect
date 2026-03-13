@@ -1,316 +1,305 @@
 ---
 import { Image } from 'astro:assets';
 import ImagesServices from '../../assets/Section/Services/ImagesServices.png';
+
+import iconOne from '../../assets/Section/Services/Technologys/IconHTML.png';
+import iconTwo from '../../assets/Section/Services/Technologys/IconCSS.png';
+import iconThree from '../../assets/Section/Services/Technologys/IconJS.png';
+import iconFour from '../../assets/Section/Services/Technologys/IconPHP.png';
+import iconFive from '../../assets/Section/Services/Technologys/IconLARAVEL.png';
+import iconSix from '../../assets/Section/Services/Technologys/IconVUE.png';
+import iconSeven from '../../assets/Section/Services/Technologys/IconTAILWIND.png';
+import iconEight from '../../assets/Section/Services/Technologys/IconBOOTSTRAP.png';
+import iconNine from '../../assets/Section/Services/Technologys/IconPYTHON.png';
+import iconTen from '../../assets/Section/Services/Technologys/iconDJANGO.png';
+import iconEleven from '../../assets/Section/Services/Technologys/iconJAVA.png';
+import iconTwelve from '../../assets/Section/Services/Technologys/iconORACLE.png';
+import iconThirteen from '../../assets/Section/Services/Technologys/iconMYSQL.png';
+import iconFourteen from '../../assets/Section/Services/Technologys/IconMARIADB.png';
+import iconFifteen from '../../assets/Section/Services/Technologys/IconPOWERBI.png';
+import iconSixteen from '../../assets/Section/Services/Technologys/IconCANVA.png';
+import iconSeventeen from '../../assets/Section/Services/Technologys/IconWORDPRESS.png';
+import iconEighteen from '../../assets/Section/Services/Technologys/iconWIX.png';
+
+// ================ ARREGLO CON LOS DATOS DE LAS CARDS DE SERVICIOS ================
+const servicesCardsData = [
+  {
+    id: 1,
+    title: "Software Consulting",
+    description: "Strategic advisory to optimize digital processes and help organizations make informed technology decisions.",
+    icon: `
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-blue-quaternary">
+        <path d="M9 18h6" />
+        <path d="M10 22h4" />
+        <path d="M12 2a7 7 0 0 0-4 12c.6.5 1 1.5 1 2h6c0-.5.4-1.5 1-2a7 7 0 0 0-4-12z" />
+      </svg>
+    `,
+    iconBg: "bg-yellow-400",
+    position: "service-left",
+    gradient: "from-yellow-400/20 to-orange-400/20"
+  },
+  {
+    id: 2,
+    title: "Web Development",
+    description: "High-performance websites and web applications built with modern technologies and best industry practices.",
+    icon: `
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+        <polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/>
+        <line x1="12" y1="2" x2="12" y2="22"/>
+      </svg>
+    `,
+    iconBg: "bg-blue-500",
+    position: "service-right",
+    textOrder: "order-2 md:order-1",
+    iconOrder: "order-1 xl:order-2",
+    gradient: "from-blue-500/20 to-cyan-400/20"
+  },
+  {
+    id: 3,
+    title: "Data & Analytics",
+    description: "Data-driven insights and analytics dashboards that transform raw information into strategic business decisions.",
+    icon: `
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+        <ellipse cx="12" cy="5" rx="9" ry="3" />
+        <path d="M3 5v6c0 1.7 4 3 9 3s9-1.3 9-3V5" />
+        <path d="M3 11v6c0 1.7 4 3 9 3s9-1.3 9-3v-6" />
+      </svg>
+    `,
+    iconBg: "bg-green-500",
+    position: "service-left",
+    gradient: "from-green-500/20 to-emerald-400/20"
+  },
+  {
+    id: 4,
+    title: "UX / UI Design",
+    description: "User-centered interface design focused on usability, clarity, and memorable digital experiences.",
+    icon: `
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-8 h-8">
+        <path d="M12 3a9 9 0 1 0 0 18h1a3 3 0 0 0 0-6h-1a1 1 0 0 1 0-2h1a5 5 0 0 1 0 10"/>
+        <circle cx="7.5" cy="10.5" r="1"/>
+        <circle cx="10.5" cy="7.5" r="1"/>
+        <circle cx="14.5" cy="7.5" r="1"/>
+      </svg>
+    `,
+    iconBg: "bg-pink-500",
+    position: "service-right",
+    textOrder: "order-2 md:order-1",
+    iconOrder: "order-1 lg:order-2",
+    gradient: "from-pink-500/20 to-rose-400/20"
+  },
+  {
+    id: 5,
+    title: "SaaS Platform Architecture",
+    description: "Architecture and development of scalable SaaS platforms designed for performance, growth, and long-term maintainability.",
+    icon: `
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6">
+        <rect x="3" y="4" width="18" height="12" rx="2"/>
+        <line x1="8" y1="20" x2="16" y2="20"/>
+        <line x1="12" y1="16" x2="12" y2="20"/>
+        <line x1="7" y1="8" x2="17" y2="8"/>
+        <line x1="7" y1="11" x2="13" y2="11"/>
+      </svg>
+    `,
+    iconBg: "bg-purple-500",
+    position: "service-left",
+    gradient: "from-purple-500/20 to-violet-400/20"
+  },
+  {
+    id: 6,
+    title: "Automation & Integrations",
+    description: "Process automation and seamless system integrations that improve efficiency and streamline business operations.",
+    icon: `
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6">
+        <circle cx="12" cy="12" r="3"/>
+        <line x1="12" y1="2" x2="12" y2="5"/>
+        <line x1="12" y1="19" x2="12" y2="22"/>
+        <line x1="2" y1="12" x2="5" y2="12"/>
+        <line x1="19" y1="12" x2="22" y2="12"/>
+        <line x1="4.2" y1="4.2" x2="6.5" y2="6.5"/>
+        <line x1="17.5" y1="17.5" x2="19.8" y2="19.8"/>
+        <line x1="17.5" y1="6.5" x2="19.8" y2="4.2"/>
+        <line x1="4.2" y1="19.8" x2="6.5" y2="17.5"/>
+      </svg>
+    `,
+    iconBg: "bg-orange-500",
+    position: "service-right",
+    textOrder: "order-2 xl:order-1",
+    iconOrder: "order-1 md:order-2",
+    gradient: "from-orange-500/20 to-amber-400/20"
+  }
+];
 ---
 
-<section id="services" class="overflow-x-hidden w-[99vw] py-20 lg:px-5 p-5 grid grid-rows-[auto_1fr] xl:gap-10 gap-3">
+<!-- ================ SECTION - LAYOUT CON EL CONTENIDO DE SERVICIOS ================ -->
+<section id="services" class="overflow-hidden w-full py-20 lg:px-5 p-5 grid grid-rows-[auto_1fr] xl:gap-10 gap-3 relative">
 
-    <!-- Carrusel / header -->
-    <span class="flex items-center justify-center w-full py-10 overflow-hidden">
+ 
 
-    <div class="relative w-full h-full">
+    <!-- ================ CARRUSEL / HEADER ================ -->
+    <span class="relative z-10 flex items-center justify-center w-full py-4 overflow-hidden">
 
-        <!-- Fade izquierdo -->
-        <div class="absolute top-0 left-0 z-10 w-16 h-full pointer-events-none md:w-24 bg-gradient-to-r from-white to-transparent"></div>
+        <div class="relative w-full h-full">
 
-        <!-- Fade derecho -->
-        <div class="absolute top-0 right-0 z-10 w-16 h-full pointer-events-none md:w-24 bg-gradient-to-l from-white to-transparent"></div>
+            <!-- ================ FADE IZQUIERDO ================ -->
+            <div class="absolute top-0 left-0 z-10 w-16 h-full pointer-events-none md:w-24 bg-gradient-to-r from-white to-transparent"></div>
 
-        <!-- Track carrusel -->
-        <div id="carousel" class="flex items-center gap-8 px-6 lg:gap-12 w-max">
+            <!-- ================ FADE DERECHO ================ -->
+            <div class="absolute top-0 right-0 z-10 w-16 h-full pointer-events-none md:w-24 bg-gradient-to-l from-white to-transparent"></div>
 
-        <!-- Primera copia de los íconos -->
-            <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" class="w-[80px] h-[80px] flex-shrink-0 rounded-md overflow-hidden flex items-center justify-center bg-white hover:scale-110   hover:shadow-md">
-                <img src="/asset/Section/Services/Technologys/IconHTML.png" alt="HTML" class="object-contain w-full h-full p-2" loading="lazy">
-            </a>
-            <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" class="w-[80px] h-[80px] flex-shrink-0 rounded-md overflow-hidden flex items-center justify-center bg-white hover:scale-110   hover:shadow-md">
-                <img src="/asset/Section/Services/Technologys/IconCSS.png" alt="CSS" class="object-contain w-full h-full p-2" loading="lazy">
-            </a>
-            <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" class="w-[80px] h-[80px] flex-shrink-0 rounded-md overflow-hidden flex items-center justify-center bg-white hover:scale-110   hover:shadow-md">
-                <img src="/asset/Section/Services/Technologys/IconJS.png" alt="JavaScript" class="object-contain w-full h-full p-2" loading="lazy">
-            </a>
-            <a href="https://www.php.net/docs.php" target="_blank" class="w-[80px] h-[80px] flex-shrink-0 rounded-md overflow-hidden flex items-center justify-center bg-white hover:scale-110   hover:shadow-md">
-                <img src="/asset/Section/Services/Technologys/IconPHP.png" alt="PHP" class="object-contain w-full h-full p-2" loading="lazy">
-            </a>
-            <a href="https://laravel.com/docs" target="_blank" class="w-[80px] h-[80px] flex-shrink-0 rounded-md overflow-hidden flex items-center justify-center bg-white hover:scale-110   hover:shadow-md">
-                <img src="/asset/Section/Services/Technologys/IconLARAVEL.png" alt="Laravel" class="object-contain w-full h-full p-2" loading="lazy">
-            </a>
-            <a href="https://vuejs.org/guide/" target="_blank" class="w-[80px] h-[80px] flex-shrink-0 rounded-md overflow-hidden flex items-center justify-center bg-white hover:scale-110   hover:shadow-md">
-                <img src="/asset/Section/Services/Technologys/IconVUE.png" alt="Vue.js" class="object-contain w-full h-full p-2" loading="lazy">
-            </a>
-            <a href="https://tailwindcss.com/docs" target="_blank" class="w-[80px] h-[80px] flex-shrink-0 rounded-md overflow-hidden flex items-center justify-center bg-white hover:scale-110   hover:shadow-md">
-                <img src="/asset/Section/Services/Technologys/IconTAILWIND.png" alt="Tailwind CSS" class="object-contain w-full h-full p-2" loading="lazy">
-            </a>
-            <a href="https://getbootstrap.com/docs/" target="_blank" class="w-[80px] h-[80px] flex-shrink-0 rounded-md overflow-hidden flex items-center justify-center bg-white hover:scale-110  hover:shadow-md">
-                <img src="/asset/Section/Services/Technologys/IconBOOTSTRAP.png" alt="Bootstrap" class="object-contain w-full h-full p-2" loading="lazy">
-            </a>
-            <a href="https://docs.python.org/3/" target="_blank" class="w-[80px] h-[80px] flex-shrink-0 rounded-md overflow-hidden flex items-center justify-center bg-white hover:scale-110   hover:shadow-md">
-                <img src="/asset/Section/Services/Technologys/IconPYTHON.png" alt="Python" class="object-contain w-full h-full p-2" loading="lazy">
-            </a>
-            <a href="https://docs.djangoproject.com/" target="_blank" class="w-[80px] h-[80px] flex-shrink-0 rounded-md overflow-hidden flex items-center justify-center bg-white hover:scale-110  hover:shadow-md">
-                <img src="/asset/Section/Services/Technologys/iconDJANGO.png" alt="Django" class="object-contain w-full h-full p-2" loading="lazy">
-            </a>
-            <a href="https://docs.oracle.com/javase/8/docs/" target="_blank" class="w-[80px] h-[80px] flex-shrink-0 rounded-md overflow-hidden flex items-center justify-center bg-white hover:scale-110   hover:shadow-md">
-                <img src="/asset/Section/Services/Technologys/iconJAVA.png" alt="Java" class="object-contain w-full h-full p-2" loading="lazy">
-            </a>
-            <a href="https://docs.oracle.com/en/database/" target="_blank" class="w-[80px] h-[80px] flex-shrink-0 rounded-md overflow-hidden flex items-center justify-center bg-white hover:scale-110  hover:shadow-md">
-                <img src="/asset/Section/Services/Technologys/iconORACLE.png" alt="Oracle" class="object-contain w-full h-full p-2" loading="lazy">
-            </a>
-            <a href="https://dev.mysql.com/doc/" target="_blank" class="w-[80px] h-[80px] flex-shrink-0 rounded-md overflow-hidden flex items-center justify-center bg-white hover:scale-110   hover:shadow-md">
-                <img src="/asset/Section/Services/Technologys/IconMYSQL.png" alt="MySQL" class="object-contain w-full h-full p-2" loading="lazy">
-            </a>
-            <a href="https://mariadb.com/kb/en/documentation/" target="_blank" class="w-[80px] h-[80px] flex-shrink-0 rounded-md overflow-hidden flex items-center justify-center bg-white hover:scale-110   hover:shadow-md">
-                <img src="/asset/Section/Services/Technologys/IconMARIADB.png" alt="MariaDB" class="object-contain w-full h-full p-2" loading="lazy">
-            </a>
-            <a href="https://learn.microsoft.com/power-bi/" target="_blank" class="w-[80px] h-[80px] flex-shrink-0 rounded-md overflow-hidden flex items-center justify-center bg-white hover:scale-110   hover:shadow-md">
-                <img src="/asset/Section/Services/Technologys/IconPOWERBI.png" alt="Power BI" class="object-contain w-full h-full p-2" loading="lazy">
-            </a>
-            <a href="https://www.canva.com/designschool/" target="_blank" class="w-[80px] h-[80px] flex-shrink-0 rounded-md overflow-hidden flex items-center justify-center bg-white hover:scale-110  hover:shadow-md">
-                <img src="/asset/Section/Services/Technologys/IconCANVA.png" alt="Canva" class="object-contain w-full h-full p-2" loading="lazy">
-            </a>
-            <a href="https://developer.wordpress.org/" target="_blank" class="w-[80px] h-[80px] flex-shrink-0 rounded-md overflow-hidden flex items-center justify-center bg-white hover:scale-110   hover:shadow-md">
-                <img src="/asset/Section/Services/Technologys/IconWORDPRESS.png" alt="WordPress" class="object-contain w-full h-full p-2" loading="lazy">
-            </a>
-            <a href="https://dev.wix.com/docs" target="_blank" class="w-[80px] h-[80px] flex-shrink-0 rounded-md overflow-hidden flex items-center justify-center bg-white hover:scale-110   hover:shadow-md">
-                <img src="/asset/Section/Services/Technologys/iconWIX.png" alt="Wix" class="object-contain w-full h-full p-2" loading="lazy">
-            </a>
+            <!-- ================ TRACK CARRUSEL ================ -->
+            <div id="carousel" class="flex items-center gap-8 px-6 py-4 lg:gap-12 w-max">
+
+                <!-- ================ PRIMERA COPIA DE LOS ÍCONOS ================ -->
+                <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" class="w-[80px] h-[80px] flex-shrink-0 rounded-xl overflow-hidden flex items-center justify-center bg-white hover:scale-110 hover:shadow-xl transition-all duration-300 group border border-gray-100">
+                    <Image src={iconOne} alt="HTML" class="object-contain w-full h-full p-2 transition-transform duration-300 group-hover:scale-110" loading="lazy" />
+                </a>
+                <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" class="w-[80px] h-[80px] flex-shrink-0 rounded-xl overflow-hidden flex items-center justify-center bg-white hover:scale-110 hover:shadow-xl transition-all duration-300 group border border-gray-100">
+                    <Image src={iconTwo} alt="CSS" class="object-contain w-full h-full p-2 transition-transform duration-300 group-hover:scale-110" loading="lazy" />
+                </a>
+                <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" class="w-[80px] h-[80px] flex-shrink-0 rounded-xl overflow-hidden flex items-center justify-center bg-white hover:scale-110 hover:shadow-xl transition-all duration-300 group border border-gray-100">
+                    <Image src={iconThree} alt="JavaScript" class="object-contain w-full h-full p-2 transition-transform duration-300 group-hover:scale-110" loading="lazy" />
+                </a>
+                <a href="https://www.php.net/docs.php" target="_blank" class="w-[80px] h-[80px] flex-shrink-0 rounded-xl overflow-hidden flex items-center justify-center bg-white hover:scale-110 hover:shadow-xl transition-all duration-300 group border border-gray-100">
+                    <Image src={iconFour} alt="PHP" class="object-contain w-full h-full p-2 transition-transform duration-300 group-hover:scale-110" loading="lazy" />
+                </a>
+                <a href="https://laravel.com/docs" target="_blank" class="w-[80px] h-[80px] flex-shrink-0 rounded-xl overflow-hidden flex items-center justify-center bg-white hover:scale-110 hover:shadow-xl transition-all duration-300 group border border-gray-100">
+                    <Image src={iconFive} alt="Laravel" class="object-contain w-full h-full p-2 transition-transform duration-300 group-hover:scale-110" loading="lazy" />
+                </a>
+                <a href="https://vuejs.org/guide/" target="_blank" class="w-[80px] h-[80px] flex-shrink-0 rounded-xl overflow-hidden flex items-center justify-center bg-white hover:scale-110 hover:shadow-xl transition-all duration-300 group border border-gray-100">
+                    <Image src={iconSix} alt="Vue.js" class="object-contain w-full h-full p-2 transition-transform duration-300 group-hover:scale-110" loading="lazy" />
+                </a>
+                <a href="https://tailwindcss.com/docs" target="_blank" class="w-[80px] h-[80px] flex-shrink-0 rounded-xl overflow-hidden flex items-center justify-center bg-white hover:scale-110 hover:shadow-xl transition-all duration-300 group border border-gray-100">
+                    <Image src={iconSeven} alt="Tailwind CSS" class="object-contain w-full h-full p-2 transition-transform duration-300 group-hover:scale-110" loading="lazy" />
+                </a>
+                <a href="https://getbootstrap.com/docs/" target="_blank" class="w-[80px] h-[80px] flex-shrink-0 rounded-xl overflow-hidden flex items-center justify-center bg-white hover:scale-110 hover:shadow-xl transition-all duration-300 group border border-gray-100">
+                    <Image src={iconEight} alt="Bootstrap" class="object-contain w-full h-full p-2 transition-transform duration-300 group-hover:scale-110" loading="lazy" />
+                </a>
+                <a href="https://docs.python.org/3/" target="_blank" class="w-[80px] h-[80px] flex-shrink-0 rounded-xl overflow-hidden flex items-center justify-center bg-white hover:scale-110 hover:shadow-xl transition-all duration-300 group border border-gray-100">
+                    <Image src={iconNine} alt="Python" class="object-contain w-full h-full p-2 transition-transform duration-300 group-hover:scale-110" loading="lazy" />
+                </a>
+                <a href="https://docs.djangoproject.com/" target="_blank" class="w-[80px] h-[80px] flex-shrink-0 rounded-xl overflow-hidden flex items-center justify-center bg-white hover:scale-110 hover:shadow-xl transition-all duration-300 group border border-gray-100">
+                    <Image src={iconTen} alt="Django" class="object-contain w-full h-full p-2 transition-transform duration-300 group-hover:scale-110" loading="lazy" />
+                </a>
+                <a href="https://docs.oracle.com/javase/8/docs/" target="_blank" class="w-[80px] h-[80px] flex-shrink-0 rounded-xl overflow-hidden flex items-center justify-center bg-white hover:scale-110 hover:shadow-xl transition-all duration-300 group border border-gray-100">
+                    <Image src={iconEleven} alt="Java" class="object-contain w-full h-full p-2 transition-transform duration-300 group-hover:scale-110" loading="lazy" />
+                </a>
+                <a href="https://docs.oracle.com/en/database/" target="_blank" class="w-[80px] h-[80px] flex-shrink-0 rounded-xl overflow-hidden flex items-center justify-center bg-white hover:scale-110 hover:shadow-xl transition-all duration-300 group border border-gray-100">
+                    <Image src={iconTwelve} alt="Oracle" class="object-contain w-full h-full p-2 transition-transform duration-300 group-hover:scale-110" loading="lazy" />
+                </a>
+                <a href="https://dev.mysql.com/doc/" target="_blank" class="w-[80px] h-[80px] flex-shrink-0 rounded-xl overflow-hidden flex items-center justify-center bg-white hover:scale-110 hover:shadow-xl transition-all duration-300 group border border-gray-100">
+                    <Image src={iconThirteen} alt="MySQL" class="object-contain w-full h-full p-2 transition-transform duration-300 group-hover:scale-110" loading="lazy" />
+                </a>
+                <a href="https://mariadb.com/kb/en/documentation/" target="_blank" class="w-[80px] h-[80px] flex-shrink-0 rounded-xl overflow-hidden flex items-center justify-center bg-white hover:scale-110 hover:shadow-xl transition-all duration-300 group border border-gray-100">
+                    <Image src={iconFourteen} alt="MariaDB" class="object-contain w-full h-full p-2 transition-transform duration-300 group-hover:scale-110" loading="lazy" />
+                </a>
+                <a href="https://learn.microsoft.com/power-bi/" target="_blank" class="w-[80px] h-[80px] flex-shrink-0 rounded-xl overflow-hidden flex items-center justify-center bg-white hover:scale-110 hover:shadow-xl transition-all duration-300 group border border-gray-100">
+                    <Image src={iconFifteen} alt="Power BI" class="object-contain w-full h-full p-2 transition-transform duration-300 group-hover:scale-110" loading="lazy" />
+                </a>
+                <a href="https://www.canva.com/designschool/" target="_blank" class="w-[80px] h-[80px] flex-shrink-0 rounded-xl overflow-hidden flex items-center justify-center bg-white hover:scale-110 hover:shadow-xl transition-all duration-300 group border border-gray-100">
+                    <Image src={iconSixteen} alt="Canva" class="object-contain w-full h-full p-2 transition-transform duration-300 group-hover:scale-110" loading="lazy" />
+                </a>
+                <a href="https://developer.wordpress.org/" target="_blank" class="w-[80px] h-[80px] flex-shrink-0 rounded-xl overflow-hidden flex items-center justify-center bg-white hover:scale-110 hover:shadow-xl transition-all duration-300 group border border-gray-100">
+                    <Image src={iconSeventeen} alt="WordPress" class="object-contain w-full h-full p-2 transition-transform duration-300 group-hover:scale-110" loading="lazy" />
+                </a>
+                <a href="https://dev.wix.com/docs" target="_blank" class="w-[80px] h-[80px] flex-shrink-0 rounded-xl overflow-hidden flex items-center justify-center bg-white hover:scale-110 hover:shadow-xl transition-all duration-300 group border border-gray-100">
+                    <Image src={iconEighteen} alt="Wix" class="object-contain w-full h-full p-2 transition-transform duration-300 group-hover:scale-110" loading="lazy" />
+                </a>
+
+            </div>
 
         </div>
-
-    </div>
 
     </span>
 
+    <!-- ================ CONTENEDOR PRINCIPAL DE SERVICIOS ================ -->
     <main class="relative flex items-center justify-center w-full 2xl:min-h-[1200px] xl:min-h-[1000px] min-h-[500px]">
 
-        <!-- Imagen fondo -->
-        <figure class="hidden lg:flex absolute inset-0 m-auto lg:w-[65%] 2xl:h-[85%] lg:h-[75%] overflow-hidden rounded-md">
-
-            <Image src={ImagesServices} alt="images of invitation techology - system" loading="lazy" decoding="async" class="object-cover w-full h-full" format="webp" quality={80}/>  
+        <!-- ================ IMAGEN FONDO CON EFECTOS ================ -->
+        <figure class="hidden lg:flex absolute inset-0 m-auto lg:w-[65%] 2xl:h-[85%] lg:h-[75%] overflow-hidden rounded-2xl shadow-2xl group">
+            
+            <!-- Imagen con overlay y efectos -->
+            <div class="relative w-full h-full">
+                <Image src={ImagesServices} alt="images of invitation techology - system" loading="lazy" decoding="async" class="object-cover w-full h-full transition-transform duration-700 group-hover:scale-110" format="webp" quality={80}/>
+                
+                <!-- Overlay degradado -->
+                <div class="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-black/20 opacity-60"></div>
+                
+                <!-- Efecto de brillo -->
+                <div class="absolute inset-0 transition-transform duration-1000 -translate-x-full bg-gradient-to-r from-transparent via-white/10 to-transparent group-hover:translate-x-full"></div>
+            </div>
 
         </figure>
 
-        <!-- Grid cards -->
-        <div class="services-animated-container relative z-10 grid w-full xl:max-w-[80%] 2xl:max-w-[1400px] 2xl:mx-auto max-w-full grid-cols-1 p-2 md:grid-cols-2 gap-y-6 md:gap-y-12 md:gap-x-10 xl:gap-x-24 2xl:gap-x-20">            <div class="flex items-center gap-5 p-6 transition-all duration-300 bg-white border border-gray-200 shadow-sm service-item service-left md:p-12 rounded-xl hover:shadow-lg hover:-translate-y-1">
+        <!-- ================ GRID CARDS ================ -->
+        <div class="services-animated-container relative z-10 grid w-full xl:max-w-[80%] 2xl:max-w-[1400px] 2xl:mx-auto max-w-full grid-cols-1 p-2 md:grid-cols-2 gap-y-6 md:gap-y-12 md:gap-x-10 xl:gap-x-24 2xl:gap-x-20">
+          
+          <!-- ================ ITERACION CON MAP SOBRE LAS CARDS DE SERVICIOS ================ -->
+          {servicesCardsData.map((card, index) => (
+            
+            <!-- ================ CARD DE SERVICIO INDIVIDUAL ================ -->
+            <div class={`flex items-center gap-5 p-6 transition-all duration-500 bg-white/90 backdrop-blur-sm border border-gray-200/50 shadow-xl service-item ${card.position} md:p-12 rounded-xl hover:shadow-2xl hover:-translate-y-2 group relative overflow-hidden`}>
 
-                <!-- Icon -->
-                <figure class="flex items-center justify-center flex-shrink-0 px-5 py-5 bg-yellow-400 rounded-lg">
+                <!-- ================ FONDO DEGRADADO EN HOVER ================ -->
+                <div class={`absolute inset-0 bg-gradient-to-br ${card.gradient} opacity-0 group-hover:opacity-100 transition-opacity duration-500`}></div>
+                
+                <!-- ================ CÍRCULOS DECORATIVOS ================ -->
+                <div class="absolute w-32 h-32 transition-transform duration-700 border rounded-full -top-10 -right-10 border-accent-yellow/20 group-hover:scale-150"></div>
+                <div class="absolute w-32 h-32 transition-transform duration-700 border rounded-full -bottom-10 -left-10 border-branding-secondary/20 group-hover:scale-150"></div>
+                
+                <!-- ================ LÍNEA DECORATIVA SUPERIOR ================ -->
+                <div class="absolute top-0 left-0 w-0 h-1 transition-all duration-700 bg-gradient-to-r from-accent-yellow to-branding-secondary group-hover:w-full"></div>
 
-                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-blue-quaternary">
-                        <path d="M9 18h6" />
-                        <path d="M10 22h4" />
-                        <path d="M12 2a7 7 0 0 0-4 12c.6.5 1 1.5 1 2h6c0-.5.4-1.5 1-2a7 7 0 0 0-4-12z" />
-                    </svg>
+                <!-- ================ CONDICIONAL PARA CARDS CON TEXTO A LA IZQUIERDA ================ -->
+                {card.position === "service-left" ? (
+                  <>
+                    <!-- ================ ICONO - IZQUIERDA ================ -->
+                    <figure class={`relative z-10 flex items-center justify-center flex-shrink-0 px-5 py-5 ${card.iconBg} rounded-xl shadow-lg group-hover:scale-110 group-hover:rotate-3 transition-all duration-300`} set:html={card.icon}>
+                    </figure>
 
-                </figure>
+                    <!-- ================ TEXTO - DERECHA ================ -->
+                    <div class="relative z-10 flex flex-col gap-2">
+                        <h3 class="text-lg font-semibold text-gray-800 transition-colors duration-300 font-inter lg:text-xl group-hover:text-branding-secondary">
+                          {card.title}
+                        </h3>
+                        <p class="max-w-[700px] font-inter text-sm leading-relaxed text-gray-500 lg:text-sm group-hover:text-gray-700 transition-colors duration-300">
+                          {card.description}
+                        </p>
+                    </div>
+                    
+                    <!-- ================ FLECHA DECORATIVA ================ -->
+                    <div class="absolute transition-opacity duration-300 opacity-0 bottom-4 right-4 group-hover:opacity-100"></div>
+                  </>
+                ) : (
+                  <>
+                    <!-- ================ TEXTO - IZQUIERDA (PARA SERVICE-RIGHT) ================ -->
+                    <div class={`relative z-10 flex flex-col gap-2 ${card.textOrder || "order-2"}`}>
+                        <h3 class="text-lg font-semibold text-gray-800 transition-colors duration-300 font-inter lg:text-xl group-hover:text-branding-secondary">
+                          {card.title}
+                        </h3>
+                        <p class="max-w-[700px] font-inter text-sm leading-relaxed text-gray-500 lg:text-sm group-hover:text-gray-700 transition-colors duration-300">
+                          {card.description}
+                        </p>
+                    </div>
 
-                <!-- Text -->
-                <div class="flex flex-col gap-2">
-
-                    <h3 class="text-lg font-semibold text-gray-800 font-inter lg:text-xl">
-                        Software Consulting
-                    </h3>
-
-                    <p class="max-w-[700px] font-inter text-sm leading-relaxed text-gray-500 lg:text-sm">
-                        Strategic advisory to optimize digital processes and help organizations make informed technology decisions.
-                    </p>
-
-                </div>
-
-        </div>
-
-            <div class="flex items-center gap-5 p-6 transition-all duration-300 bg-white border border-gray-200 shadow-sm service-item service-right md:p-12 rounded-xl hover:shadow-lg hover:-translate-y-1">
-
-                <!-- Text -->
-                <div class="flex flex-col order-2 gap-2 md:order-1">
-
-                    <h3 class="text-lg font-semibold text-gray-800 font-inter lg:text-xl">
-                        Web Development
-                    </h3>
-
-                    <p class="max-w-[700px] font-inter text-sm leading-relaxed text-gray-500 lg:text-sm">
-                        High-performance websites and web applications built with modern technologies and best industry practices.
-                    </p>
-
-                </div>
-
-                <!-- Icon -->
-                <figure class="flex items-center justify-center flex-shrink-0 order-1 px-5 py-5 bg-blue-500 rounded-lg xl:order-2">
-
-                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
-                            <polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/>
-                            <line x1="12" y1="2" x2="12" y2="22"/>
-                    </svg>
-
-                </figure>
-
-            </div>
-
-            <div class="flex items-center gap-5 p-6 transition-all duration-300 bg-white border border-gray-200 shadow-sm service-item service-left md:p-12 rounded-xl hover:shadow-lg hover:-translate-y-1">
-
-                <!-- Icon -->
-                <figure class="flex items-center justify-center flex-shrink-0 px-5 py-5 bg-green-500 rounded-lg">
-
-                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
-                    <ellipse cx="12" cy="5" rx="9" ry="3" />
-                    <path d="M3 5v6c0 1.7 4 3 9 3s9-1.3 9-3V5" />
-                    <path d="M3 11v6c0 1.7 4 3 9 3s9-1.3 9-3v-6" />
-                    </svg>
-
-                </figure>
-
-                <!-- Text -->
-                <div class="flex flex-col gap-2">
-
-                    <h3 class="text-lg font-semibold text-gray-800 font-inter lg:text-xl">
-                        Data & Analytics
-                    </h3>
-
-                    <p class="max-w-[700px] font-inter text-sm leading-relaxed text-gray-500 lg:text-sm">
-                        Data-driven insights and analytics dashboards that transform raw information into strategic business decisions.
-                    </p>
-
-                </div>
+                    <!-- ================ ICONO - DERECHA (PARA SERVICE-RIGHT) ================ -->
+                    <figure class={`relative z-10 flex items-center justify-center flex-shrink-0 px-5 py-5 ${card.iconBg} rounded-xl shadow-lg group-hover:scale-110 group-hover:-rotate-3 transition-all duration-300 ${card.iconOrder || "order-1"}`} set:html={card.icon}>
+                    </figure>
+                    
+                    <!-- ================ FLECHA DECORATIVA ================ -->
+                    <div class="absolute transition-opacity duration-300 opacity-0 bottom-4 left-4 group-hover:opacity-100"></div>
+                  </>
+                )}
 
             </div>
-
-            <div class="flex items-center gap-5 p-6 transition-all duration-300 bg-white border border-gray-200 shadow-sm service-item service-right md:p-12 rounded-xl hover:shadow-lg hover:-translate-y-1">
-
-                <!-- Text -->
-                <div class="flex flex-col order-2 gap-2 md:order-1">
-
-                    <h3 class="text-lg font-semibold text-gray-800 font-inter lg:text-xl">
-                        UX / UI Design
-                    </h3>
-
-                    <p class="max-w-[700px] font-inter text-sm leading-relaxed text-gray-500 lg:text-sm">
-                        User-centered interface design focused on usability, clarity, and memorable digital experiences.
-                    </p>
-
-                </div>
-
-                <!-- Icon -->
-                <figure class="flex items-center justify-center flex-shrink-0 order-1 px-5 py-5 bg-pink-500 rounded-lg lg:order-2">
-
-                <svg xmlns="http://www.w3.org/2000/svg"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="white"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    class="w-8 h-8">
-
-                    <!-- Palette shape -->
-                    <path d="M12 3a9 9 0 1 0 0 18h1a3 3 0 0 0 0-6h-1a1 1 0 0 1 0-2h1a5 5 0 0 1 0 10"/>
-
-                    <!-- Paint points -->
-                    <circle cx="7.5" cy="10.5" r="1"/>
-                    <circle cx="10.5" cy="7.5" r="1"/>
-                    <circle cx="14.5" cy="7.5" r="1"/>
-
-                    </svg>
-
-                </figure>
-
-            </div>
-
-            <div class="flex items-center gap-5 p-6 transition-all duration-300 bg-white border border-gray-200 shadow-sm service-item service-left md:p-12 rounded-xl hover:shadow-lg hover:-translate-y-1">
-
-                <!-- Icon -->
-                <figure class="flex items-center justify-center flex-shrink-0 px-5 py-5 bg-purple-500 rounded-lg">
-                    <svg xmlns="http://www.w3.org/2000/svg"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="white"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    class="w-6 h-6">
-
-                    <!-- Monitor -->
-                    <rect x="3" y="4" width="18" height="12" rx="2"/>
-
-                    <!-- Stand -->
-                    <line x1="8" y1="20" x2="16" y2="20"/>
-                    <line x1="12" y1="16" x2="12" y2="20"/>
-
-                    <!-- Interface lines -->
-                    <line x1="7" y1="8" x2="17" y2="8"/>
-                    <line x1="7" y1="11" x2="13" y2="11"/>
-
-                    </svg>
-                </figure>
-
-                <!-- Text -->
-                <div class="flex flex-col gap-2">
-
-                    <h3 class="text-lg font-semibold text-gray-800 font-inter lg:text-xl">
-                        SaaS Platform Architecture
-                    </h3>
-
-                    <p class="max-w-[700px] font-inter text-sm leading-relaxed text-gray-500 lg:text-sm">
-                        Architecture and development of scalable SaaS platforms designed for performance, growth, and long-term maintainability.
-                    </p>
-
-                </div>
-
-            </div>
-
-            <div class="flex items-center gap-5 p-6 transition-all duration-300 bg-white border border-gray-200 shadow-sm service-item service-right md:p-12 rounded-xl hover:shadow-lg hover:-translate-y-1">
-
-                <!-- Text -->
-                <div class="flex flex-col order-2 gap-2 xl:order-1">
-
-                    <h3 class="text-lg font-semibold text-gray-800 font-inter lg:text-xl">
-                        Automation & Integrations
-                    </h3>
-
-                    <p class="max-w-[700px] font-inter text-sm leading-relaxed text-gray-500 lg:text-sm">
-                        Process automation and seamless system integrations that improve efficiency and streamline business operations.
-                    </p>
-
-                </div>
-
-                <!-- Icon -->
-                <figure class="flex items-center justify-center flex-shrink-0 order-1 px-5 py-5 bg-orange-500 rounded-lg md:order-2">
-                    <svg xmlns="http://www.w3.org/2000/svg"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="white"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    class="w-6 h-6">
-
-                    <circle cx="12" cy="12" r="3"/>
-
-                    <line x1="12" y1="2" x2="12" y2="5"/>
-                    <line x1="12" y1="19" x2="12" y2="22"/>
-
-                    <line x1="2" y1="12" x2="5" y2="12"/>
-                    <line x1="19" y1="12" x2="22" y2="12"/>
-
-                    <line x1="4.2" y1="4.2" x2="6.5" y2="6.5"/>
-                    <line x1="17.5" y1="17.5" x2="19.8" y2="19.8"/>
-
-                    <line x1="17.5" y1="6.5" x2="19.8" y2="4.2"/>
-                    <line x1="4.2" y1="19.8" x2="6.5" y2="17.5"/>
-
-                    </svg>
-                </figure>
-
-                </figure>
-
-            </div>
-
+          ))}
+          
         </div>
 
     </main>
 </section>
 
-<!-- Script donde se llama directamente la lógica del carrusel infinito -->
+<!-- ================ SCRIPT DONDE SE LLAMA DIRECTAMENTE LA LÓGICA DEL CARRUSEL INFINITO ================ -->
 <script src="/js/Services/logicCarrusel_services.js" defer></script>
 
-<!-- Logica para animacion sobre el muestreo de contenido -->
+<!-- ================ LOGICA PARA ANIMACION SOBRE EL MUESTREO DE CONTENIDO ================ -->
 <script src="/js/Services/logicAnimation_services.js" defer></script>

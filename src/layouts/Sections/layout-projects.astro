@@ -9,246 +9,170 @@ import ImagesProjects6 from '../../assets/Section/Project/ImagesServiceSix.png';
 import ImagesProjects7 from '../../assets/Section/Project/ImagesServiceEigth.png';
 import ImagesProjects8 from '../../assets/Section/Project/ImagesServiceSeven.png';
 import ImagesProjects9 from '../../assets/Section/Project/ImagesServiceNine.png';
+
+// ================ ARREGLO CON LOS DATOS DE LAS CARDS DE PROYECTOS ================
+const projectsData = [
+  {
+    id: 1,
+    title: "E-commerce Platform",
+    description: "A modern e-commerce fashion platform built to showcase clothing collections with style and efficiency.",
+    image: ImagesProjects1,
+    link: "/projects/ecommerce-platform",
+    technologies: ["Laravel", "CSS", "SQL", "JavaScript"]
+  },
+  {
+    id: 2,
+    title: "Scheduling System",
+    description: "Wax It is a modern waxing studio built around comfort, trust, and professional care.",
+    image: ImagesProjects2,
+    link: "/projects/wax-it",
+    technologies: ["Wix", "Figma", "Canva"]
+  },
+  {
+    id: 3,
+    title: "Landing Pages",
+    description: "Corporate websites with image-driven design emphasizing quality and trust.",
+    image: ImagesProjects3,
+    link: "/projects/landing-pages",
+    technologies: ["Wix", "Figma", "Canva"]
+  },
+  {
+    id: 4,
+    title: "Scheduling System",
+    description: "Premium platform for managing beauty businesses and appointments.",
+    image: ImagesProjects4,
+    link: "/projects/beauty-platform",
+    technologies: ["Laravel", "SQL", "JavaScript"]
+  },
+  {
+    id: 5,
+    title: "Logistics Platform",
+    description: "Digital platform connecting cargo transport with verified drivers.",
+    image: ImagesProjects5,
+    link: "/projects/logistics",
+    technologies: ["Laravel", "Sass", "JavaScript"]
+  },
+  {
+    id: 6,
+    title: "Data Analysis Module",
+    description: "Analytics dashboards and KPIs for informed decision-making.",
+    image: ImagesProjects6,
+    link: "/projects/data-analysis",
+    technologies: ["Laravel", "Power BI", "Python"]
+  },
+  {
+    id: 7,
+    title: "Developer Portfolio",
+    description: "Personal portfolio showcasing skills and experience.",
+    image: ImagesProjects8,
+    link: "/projects/portfolio",
+    technologies: ["Astro", "Tailwind"]
+  },
+  {
+    id: 8,
+    title: "Landing Pages",
+    description: "Responsive landing page for software companies.",
+    image: ImagesProjects7,
+    link: "/projects/landing-saas",
+    technologies: ["Astro", "Tailwind"]
+  },
+  {
+    id: 9,
+    title: "Corporate Website",
+    description: "Corporate website for Marble Complete with modern design.",
+    image: ImagesProjects9,
+    link: "/projects/marble-complete",
+    technologies: ["WordPress", "PHP"]
+  }
+];
 ---
 
+<!-- ================ SECTION - LAYOUT CON EL CONTENIDO DE PORTAFOLIO ================ -->
+<section id="portfolio" class="block w-full min-h-screen py-24 bg-text-quinary">
 
-<section id="portfolio"
-  class="block w-full min-h-screen px-6 py-24 bg-text-quinary">
+  <div class="w-full h-full max-w-full p-4 mx-auto">
 
-  <div class="w-full h-full max-w-full p-8 mx-auto">
-
-    <!-- Encabezado de la seccion -->
-    <header class="w-full max-w-[760px] mb-16 portfolio-anim from-left">
+    <!-- ================ ENCABEZADO DE LA SECCION ================ -->
+    <header class="w-full max-w-[1500px] mb-16 portfolio-anim from-left">
 
       <h2 id="portfolio-title" class="mb-5 text-4xl md:text-5xl font-san text-branding-secondary">
         Our Portfolio
       </h2>
 
-      <p class="text-base leading-6 md:text-xl text-text-primary">
+      <p class="text-base leading-6 md:text-xl text-text-primar">
         A curated selection of software projects designed and developed to solve real business challenges through scalable architectures and modern technologies.
       </p>
     </header>
 
+    <!-- ================ GRID DE CARDS DE PROYECTOS ================ -->
     <section class="grid items-stretch w-full grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
 
-  <!-- CARD 1 -->
-  <a href="/projects/ecommerce-platform" class="block h-full portfolio-anim from-bottom">
-    <article class="flex flex-col h-full bg-white rounded-md border border-border-primary shadow-shadow-sm overflow-hidden transition-all duration-300 hover:-translate-y-1 hover:shadow-shadow-lg hover:scale-[1.02] hover:border-[#3B82F6]">
+      <!-- ================ ITERACION CON MAP SOBRE LAS CARDS DE PROYECTOS ================ -->
+      {projectsData.map((project) => (
+        <!-- ================ CARD DE PROYECTO INDIVIDUAL ================ -->
+        <a href={project.link} class="block h-full portfolio-anim from-bottom group">
+          <article class="flex flex-col h-full bg-white rounded-md border border-border-primary shadow-shadow-sm overflow-hidden transition-all duration-300 hover:-translate-y-1 hover:shadow-shadow-lg hover:scale-[1.02] hover:border-[#3B82F6]">
 
-      <figure class="w-full h-[220px] sm:h-[240px] lg:h-[260px] overflow-hidden">
-        <Image src={ImagesProjects1} class="object-cover w-full h-full" alt="">
-      </figure>
+            <!-- ================ IMAGEN DEL PROYECTO CON HOVER ================ -->
+            <figure class="relative w-full h-[220px] sm:h-[240px] lg:h-[260px] overflow-hidden">
+              
+              <!-- Imagen del proyecto -->
+              <Image src={project.image} class="object-cover w-full h-full transition-transform duration-500 group-hover:scale-110" alt="" />
+              
+              <!-- ================ OVERLAY CON ICONO Y TEXTO EN HOVER ================ -->
+              <div class="absolute inset-0 flex flex-col items-center justify-center transition-opacity duration-300 bg-black opacity-0 bg-opacity-60 group-hover:opacity-100">
+                
+                <!-- Contenedor blanco con padding para el icono -->
+                <div class="flex flex-col items-center justify-center p-6 mb-4 bg-white rounded-full">
+         
+          <!-- Icono de click transparente -->
+          <svg xmlns="http://www.w3.org/2000/svg"
+              width="32"
+              height="32"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="transparent">
 
-      <div class="flex flex-col flex-1 p-5">
-        <div class="flex-1">
-          <h3 class="mb-2 text-lg font-san text-gray-primary">E-commerce Platform</h3>
-          <p class="leading-5 text-md font-inter text-text-primary">
-            A modern e-commerce fashion platform built to showcase clothing collections with style and efficiency.
-          </p>
-        </div>
-        <ul class="flex flex-wrap gap-2 mt-4">
-          <li class="px-3 py-1 text-xs border rounded-full border-accent-yellow text-accent-yellow">Laravel</li>
-          <li class="px-3 py-1 text-xs border rounded-full border-accent-yellow text-accent-yellow">CSS</li>
-          <li class="px-3 py-1 text-xs border rounded-full border-accent-yellow text-accent-yellow">SQL</li>
-          <li class="px-3 py-1 text-xs border rounded-full border-accent-yellow text-accent-yellow">JavaScript</li>
-        </ul>
-      </div>
-    </article>
-  </a>
+            <!-- cursor -->
+            <path d="M4 3l7 16 2-6 6-2L4 3z"></path>
+          </svg>
+                </div>
+                
+                <!-- Texto Visit Website -->
+                <span class="text-lg font-semibold text-white font-inter">Visit Website</span>
+              </div>
+            </figure>
 
-  <!-- CARD 2 -->
-  <a href="/projects/wax-it" class="block h-full portfolio-anim from-bottom">
-    <article class="flex flex-col h-full bg-white rounded-md border border-border-primary shadow-shadow-sm overflow-hidden transition-all duration-300 hover:-translate-y-1 hover:shadow-shadow-lg hover:scale-[1.02] hover:border-[#3B82F6]">
+            <!-- ================ CONTENIDO DE LA CARD ================ -->
+            <div class="flex flex-col flex-1 p-5">
+              
+              <!-- ================ TEXTO PRINCIPAL ================ -->
+              <div class="flex-1">
+                <h3 class="mb-2 text-lg font-san text-gray-primary">{project.title}</h3>
+                <p class="leading-5 text-md font-inter text-text-primary">
+                  {project.description}
+                </p>
+              </div>
 
-      <figure class="w-full h-[220px] sm:h-[240px] lg:h-[260px] overflow-hidden">
-        <Image src={ImagesProjects2} class="object-cover w-full h-full" alt="">
-      </figure>
-
-      <div class="flex flex-col flex-1 p-5">
-        <div class="flex-1">
-          <h3 class="mb-2 text-lg font-san text-gray-primary">Scheduling System</h3>
-          <p class="leading-5 text-md font-inter text-text-primary">
-            Wax It is a modern waxing studio built around comfort, trust, and professional care.
-          </p>
-        </div>
-        <ul class="flex flex-wrap gap-2 mt-4">
-          <li class="px-3 py-1 text-xs border rounded-full border-accent-yellow text-accent-yellow">Wix</li>
-          <li class="px-3 py-1 text-xs border rounded-full border-accent-yellow text-accent-yellow">Figma</li>
-          <li class="px-3 py-1 text-xs border rounded-full border-accent-yellow text-accent-yellow">Canva</li>
-        </ul>
-      </div>
-    </article>
-  </a>
-
-  <!-- CARD 3 -->
-  <a href="/projects/landing-pages" class="block h-full portfolio-anim from-bottom">
-    <article class="flex flex-col h-full bg-white rounded-md border border-border-primary shadow-shadow-sm overflow-hidden transition-all duration-300 hover:-translate-y-1 hover:shadow-shadow-lg hover:scale-[1.02] hover:border-[#3B82F6]">
-
-      <figure class="w-full h-[220px] sm:h-[240px] lg:h-[260px] overflow-hidden">
-        <Image src={ImagesProjects3} class="object-cover w-full h-full" alt="">
-      </figure>
-
-      <div class="flex flex-col flex-1 p-5">
-        <div class="flex-1">
-          <h3 class="mb-2 text-lg font-san text-gray-primary">Landing Pages</h3>
-          <p class="leading-5 text-md font-inter text-text-primary">
-            Corporate websites with image-driven design emphasizing quality and trust.
-          </p>
-        </div>
-        <ul class="flex flex-wrap gap-2 mt-4">
-          <li class="px-3 py-1 text-xs border rounded-full border-accent-yellow text-accent-yellow">Wix</li>
-          <li class="px-3 py-1 text-xs border rounded-full border-accent-yellow text-accent-yellow">Figma</li>
-          <li class="px-3 py-1 text-xs border rounded-full border-accent-yellow text-accent-yellow">Canva</li>
-        </ul>
-      </div>
-    </article>
-  </a>
-
-  <!-- CARD 4 -->
-  <a href="/projects/beauty-platform" class="block h-full portfolio-anim from-bottom">
-    <article class="flex flex-col h-full bg-white rounded-md border border-border-primary shadow-shadow-sm overflow-hidden transition-all duration-300 hover:-translate-y-1 hover:shadow-shadow-lg hover:scale-[1.02] hover:border-[#3B82F6]">
-
-      <figure class="w-full h-[220px] sm:h-[240px] lg:h-[260px] overflow-hidden">
-        <Image src={ImagesProjects4} class="object-cover w-full h-full" alt="">
-      </figure>
-
-      <div class="flex flex-col flex-1 p-5">
-        <div class="flex-1">
-          <h3 class="mb-2 text-lg font-san text-gray-primary">Scheduling System</h3>
-          <p class="leading-5 text-md font-inter text-text-primary">
-            Premium platform for managing beauty businesses and appointments.
-          </p>
-        </div>
-        <ul class="flex flex-wrap gap-2 mt-4">
-          <li class="px-3 py-1 text-xs border rounded-full border-accent-yellow text-accent-yellow">Laravel</li>
-          <li class="px-3 py-1 text-xs border rounded-full border-accent-yellow text-accent-yellow">SQL</li>
-          <li class="px-3 py-1 text-xs border rounded-full border-accent-yellow text-accent-yellow">JavaScript</li>
-        </ul>
-      </div>
-    </article>
-  </a>
-
-  <!-- CARD 5 -->
-  <a href="/projects/logistics" class="block h-full portfolio-anim from-bottom">
-    <article class="flex flex-col h-full bg-white rounded-md border border-border-primary shadow-shadow-sm overflow-hidden transition-all duration-300 hover:-translate-y-1 hover:shadow-shadow-lg hover:scale-[1.02] hover:border-[#3B82F6]">
-
-      <figure class="w-full h-[220px] sm:h-[240px] lg:h-[260px] overflow-hidden">
-        <Image src={ImagesProjects5} class="object-cover w-full h-full" alt="">
-      </figure>
-
-      <div class="flex flex-col flex-1 p-5">
-        <div class="flex-1">
-          <h3 class="mb-2 text-lg font-san text-gray-primary">Logistics Platform</h3>
-          <p class="leading-5 text-md font-inter text-text-primary">
-            Digital platform connecting cargo transport with verified drivers.
-          </p>
-        </div>
-        <ul class="flex flex-wrap gap-2 mt-4">
-          <li class="px-3 py-1 text-xs border rounded-full border-accent-yellow text-accent-yellow">Laravel</li>
-          <li class="px-3 py-1 text-xs border rounded-full border-accent-yellow text-accent-yellow">Sass</li>
-          <li class="px-3 py-1 text-xs border rounded-full border-accent-yellow text-accent-yellow">JavaScript</li>
-        </ul>
-      </div>
-    </article>
-  </a>
-
-  <!-- CARD 6 -->
-  <a href="/projects/data-analysis" class="block h-full portfolio-anim from-bottom">
-    <article class="flex flex-col h-full bg-white rounded-md border border-border-primary shadow-shadow-sm overflow-hidden transition-all duration-300 hover:-translate-y-1 hover:shadow-shadow-lg hover:scale-[1.02] hover:border-[#3B82F6]">
-
-      <figure class="w-full h-[220px] sm:h-[240px] lg:h-[260px] overflow-hidden">
-        <Image src={ImagesProjects6} class="object-cover w-full h-full" alt="">
-      </figure>
-
-      <div class="flex flex-col flex-1 p-5">
-        <div class="flex-1">
-          <h3 class="mb-2 text-lg font-san text-gray-primary">Data Analysis Module</h3>
-          <p class="leading-5 text-md font-inter text-text-primary">
-            Analytics dashboards and KPIs for informed decision-making.
-          </p>
-        </div>
-        <ul class="flex flex-wrap gap-2 mt-4">
-          <li class="px-3 py-1 text-xs border rounded-full border-accent-yellow text-accent-yellow">Laravel</li>
-          <li class="px-3 py-1 text-xs border rounded-full border-accent-yellow text-accent-yellow">Power BI</li>
-          <li class="px-3 py-1 text-xs border rounded-full border-accent-yellow text-accent-yellow">Python</li>
-        </ul>
-      </div>
-    </article>
-  </a>
-
-  <!-- CARD 7 -->
-  <a href="/projects/portfolio" class="block h-full portfolio-anim from-bottom">
-    <article class="flex flex-col h-full bg-white rounded-md border border-border-primary shadow-shadow-sm overflow-hidden transition-all duration-300 hover:-translate-y-1 hover:shadow-shadow-lg hover:scale-[1.02] hover:border-[#3B82F6]">
-
-      <figure class="w-full h-[220px] sm:h-[240px] lg:h-[260px] overflow-hidden">
-        <Image src={ImagesProjects8} class="object-cover w-full h-full" alt="">
-      </figure>
-
-      <div class="flex flex-col flex-1 p-5">
-        <div class="flex-1">
-          <h3 class="mb-2 text-lg font-san text-gray-primary">Developer Portfolio</h3>
-          <p class="leading-5 text-md font-inter text-text-primary">
-            Personal portfolio showcasing skills and experience.
-          </p>
-        </div>
-        <ul class="flex flex-wrap gap-2 mt-4">
-          <li class="px-3 py-1 text-xs border rounded-full border-accent-yellow text-accent-yellow">Astro</li>
-          <li class="px-3 py-1 text-xs border rounded-full border-accent-yellow text-accent-yellow">Tailwind</li>
-        </ul>
-      </div>
-    </article>
-  </a>
-
-  <!-- CARD 8 -->
-  <a href="/projects/landing-saas" class="block h-full portfolio-anim from-bottom">
-    <article class="flex flex-col h-full bg-white rounded-md border border-border-primary shadow-shadow-sm overflow-hidden transition-all duration-300 hover:-translate-y-1 hover:shadow-shadow-lg hover:scale-[1.02] hover:border-[#3B82F6]">
-
-      <figure class="w-full h-[220px] sm:h-[240px] lg:h-[260px] overflow-hidden">
-        <Image src={ImagesProjects7} class="object-cover w-full h-full" alt="">
-      </figure>
-
-      <div class="flex flex-col flex-1 p-5">
-        <div class="flex-1">
-          <h3 class="mb-2 text-lg font-san text-gray-primary">Landing Pages</h3>
-          <p class="leading-5 text-md font-inter text-text-primary">
-            Responsive landing page for software companies.
-          </p>
-        </div>
-        <ul class="flex flex-wrap gap-2 mt-4">
-          <li class="px-3 py-1 text-xs border rounded-full border-accent-yellow text-accent-yellow">Astro</li>
-          <li class="px-3 py-1 text-xs border rounded-full border-accent-yellow text-accent-yellow">Tailwind</li>
-        </ul>
-      </div>
-    </article>
-  </a>
-
-  <!-- CARD 9 -->
-  <a href="/projects/marble-complete" class="block h-full portfolio-anim from-bottom">
-    <article class="flex flex-col h-full bg-white rounded-md border border-border-primary shadow-shadow-sm overflow-hidden transition-all duration-300 hover:-translate-y-1 hover:shadow-shadow-lg hover:scale-[1.02] hover:border-[#3B82F6]">
-
-      <figure class="w-full h-[220px] sm:h-[240px] lg:h-[260px] overflow-hidden">
-        <Image src={ImagesProjects9} class="object-cover w-full h-full" alt="">
-      </figure>
-
-      <div class="flex flex-col flex-1 p-5">
-        <div class="flex-1">
-          <h3 class="mb-2 text-lg font-san text-gray-primary">Corporate Website</h3>
-          <p class="leading-5 text-md font-inter text-text-primary">
-            Corporate website for Marble Complete with modern design.
-          </p>
-        </div>
-        <ul class="flex flex-wrap gap-2 mt-4">
-          <li class="px-3 py-1 text-xs border rounded-full border-accent-yellow text-accent-yellow">WordPress</li>
-          <li class="px-3 py-1 text-xs border rounded-full border-accent-yellow text-accent-yellow">PHP</li>
-        </ul>
-      </div>
-    </article>
-  </a>
-
-</section>
+              <!-- ================ LISTA DE TECNOLOGIAS ================ -->
+              <ul class="flex flex-wrap gap-2 mt-4">
+                {project.technologies.map((tech) => (
+                  <li class="px-3 py-1 text-xs border rounded-full border-accent-yellow text-accent-yellow">{tech}</li>
+                ))}
+              </ul>
+            </div>
+          </article>
+        </a>
+      ))}
+      
+    </section>
 
   </div>
 </section>
 
-<!-- Logica para animacion sobre el muestreo de contenido -->
+<!-- ================ LOGICA PARA ANIMACION SOBRE EL MUESTREO DE CONTENIDO ================ -->
 <script src="/js/Portfolio/logicAnimation_portfolio.js" defer></script>

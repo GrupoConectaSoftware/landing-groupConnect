@@ -1,147 +1,140 @@
 ---
 import { Image } from 'astro:assets';
 import ImagesInvitation from '../../assets/Section/Invitation/ImagenInvitacion.png';
+
+// ================ ARREGLO CON LOS DATOS DE LAS CARDS ================
+const cardsData = [
+  {
+    id: 1,
+    title: "Precise Strategy",
+    description: "Every project starts with a deep analysis of your business.",
+    icon: `
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-blue-quaternary">
+        <path d="M12 2l7 4v6c0 5-3.5 9-7 10-3.5-1-7-5-7-10V6l7-4z" />
+      </svg>
+    `,
+    gradient: "from-blue-500/10 to-purple-500/10"
+  },
+  {
+    id: 2,
+    title: "Constant Innovation",
+    description: "We leverage cutting-edge technologies to stay ahead.",
+    icon: `
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-blue-quaternary">
+        <path d="M9 18h6" />
+        <path d="M10 22h4" />
+        <path d="M12 2a7 7 0 0 0-4 12c.6.5 1 1.5 1 2h6c0-.5.4-1.5 1-2a7 7 0 0 0-4-12z" />
+      </svg>
+    `,
+    gradient: "from-purple-500/10 to-pink-500/10"
+  },
+  {
+    id: 3,
+    title: "Scalability",
+    description: "Architectures designed to grow with you.",
+    icon: `
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-blue-quaternary">
+        <path d="M3 17l6-6 4 4 7-7" />
+        <path d="M14 7h7v7" />
+      </svg>
+    `,
+    gradient: "from-green-500/10 to-blue-500/10"
+  }
+];
 ---
 
+<!-- ================ SECTION - LAYOUT CON EL CONTENIDO DE INVITACION A LA LANDING ================ -->
+<section id="adn" class="overflow-hidden w-screen min-h-screen grid grid-rows-[auto_1fr] adn-section relative">
 
-<!-- ================= SECCION ¿POR QUÉ NOSOTROS? ================= -->
-<section
-id="adn"
-class="overflow-hidden w-screen min-h-screen
-       grid grid-rows-[auto_1fr]
-       adn-section">
+    <!-- ================ DECORACIONES DE FONDO ================ -->
+    <div class="absolute top-0 left-0 w-[500px] h-[500px] bg-branding-secondary/5 rounded-full blur-3xl -translate-x-1/2 -translate-y-1/2"></div>
+    <div class="absolute bottom-0 right-0 w-[500px] h-[500px] bg-accent-yellow/5 rounded-full blur-3xl translate-x-1/2 translate-y-1/2"></div>
+    <div class="absolute w-full h-full transform -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2 bg-gradient-to-b from-transparent via-branding-secondary/5 to-transparent opacity-30"></div>
 
-    <!-- ================= HERO ================= -->
-    <figure
-      class="relative p-4 sm:p-6 md:p-8
-             w-full
-             h-[55vh] sm:h-[60vh] md:h-[70vh] lg:h-[80vh]
-             adn-hero">
+    <!-- ================ CONTENEDOR DE LA IMAGEN DE INVITACION ================ -->
+    <figure class="relative p-4 sm:p-6 md:p-8 w-full h-[55vh] sm:h-[60vh] md:h-[70vh] lg:h-[80vh] adn-hero group">
 
-            <Image src={ImagesInvitation} alt="images of invitation techology - system" loading="lazy" decoding="async" class="relative object-cover w-full h-full rounded-md adn-image" format="webp" quality={80}/>  
+        <!-- ================ IMAGEN DE INVITACION CON EFECTOS ================ -->
+        <div class="relative w-full h-full overflow-hidden shadow-2xl rounded-2xl">
+            <!-- Imagen -->
+            <Image src={ImagesInvitation} alt="images of invitation techology - system" loading="lazy" decoding="async" class="relative object-cover w-full h-full transition-transform duration-700 group-hover:scale-105" format="webp" quality={80}/>  
+            
+            <!-- Overlay degradado -->
+            <div class="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-black/20 opacity-60"></div>
+            
+            <!-- Efecto de brillo -->
+            <div class="absolute inset-0 transition-transform duration-1000 -translate-x-full bg-gradient-to-r from-transparent via-white/10 to-transparent group-hover:translate-x-full"></div>
+        </div>
 
-        <!-- Badge flotante -->
-        <article
-            class="absolute
-                   bottom-3 sm:bottom-4 md:bottom-6
-                   left-4 sm:left-6 md:left-auto md:right-6
-                   w-[70vw] sm:w-[55vw] md:w-[34vw] lg:w-[28vw] 2xl:w-[18vw]
-                   min-h-[64px] sm:min-h-[72px]
-                   flex items-center gap-[16px]
-                   bg-text-quinary rounded-lg px-[20px]
-                   shadow-shadow-md
-                   transition-all duration-base
-                   hover:-translate-y-[2px]
-                   adn-badge">
+        <!-- ================ CONTENEDOR CON EL ICONO DE REFERENCIA DE SOFTWARE ================ -->
+        <article class="absolute bottom-3 sm:bottom-4 md:bottom-6 left-4 sm:left-6 md:left-auto md:right-6 w-[70vw] sm:w-[55vw] md:w-[34vw] lg:w-[28vw] 2xl:w-[18vw] min-h-[64px] sm:min-h-[72px] flex items-center gap-[16px] bg-text-quinary/90 backdrop-blur-sm rounded-lg px-[20px] shadow-2xl transition-all duration-base hover:-translate-y-[2px] hover:shadow-xl adn-badge border border-white/10">
 
-            <!-- Icono -->
-            <figure class="w-[40px] h-[40px] flex items-center justify-center rounded-md bg-accent-yellow flex-shrink-0">
+            <!-- ================ ICONO DE REFERENCIA ================ -->
+            <figure class="w-[40px] h-[40px] flex items-center justify-center rounded-md bg-gradient-to-br from-accent-yellow to-yellow-600 flex-shrink-0 shadow-lg">
+
+                <!-- ================ SVG DE REFERENCIA DEL ICONO DE SOFTWARE ================ -->
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-blue-quaternary">
                     <circle cx="12" cy="12" r="9" />
                     <circle cx="12" cy="12" r="3" />
                 </svg>
             </figure>
 
-            <!-- Texto -->
+            <!-- ================ CONTENIDO DEL ICONO DE REFERENCIA DEL SOFTWARE ================ -->
             <div class="flex flex-col py-8 leading-tight px-15">
-                <span class="text-[18px] sm:text-[20px] font-san text-gray-primary">100%</span>
-                <span class="text-[11px] sm:text-[12px] font-inter text-gray-secondary">
-                  Dedication to software
-                </span>
+
+                <!-- ================ TEXTO PRINCIPAL DEL ICONO DE REFERENCIA DEL SOFTWARE CON MAS FONT-SIZE ================ -->
+                <span class="text-[18px] sm:text-[20px] font-san text-gray-primary font-bold">100%</span>
+
+                <!-- ================ EXPLICACIONES DEL TEXTO PRINCIPAL DEL ICONO DE REFERENCIA DEL SOFTWARE CON MENOS FONT-SIZE ================ -->
+                <span class="text-[11px] sm:text-[12px] font-inter text-gray-secondary tracking-wider">Dedication to software</span>
             </div>
         </article>
     </figure>
 
-    <!-- ================= CARDS ================= -->
-    <div
-      class="grid w-full grid-cols-1 gap-6 p-4 md:grid-cols-3 sm:gap-8 sm:p-6 md:p-8 place-items-stretch">
+    <!-- ================ CONTENEDOR CON LAS CARD DE LOS CONCEPTOS DE INVITACION ================ -->
+    <div class="relative z-10 grid w-full grid-cols-1 gap-6 p-4 md:grid-cols-3 sm:gap-8 sm:p-6 md:p-8 place-items-stretch">
+      
+      <!-- ================ ITERACION CON MAP SOBRE LAS CARDS DEL ARREGLO ================ -->
+      {
+        cardsData.map((card, index) => (
+          <article class={`adn-card adn-card-${card.id} group relative w-full min-h-[220px] bg-text-quinary/80 backdrop-blur-sm border border-white/10 rounded-xl shadow-xl p-[24px] flex flex-col transition-all duration-500 hover:-translate-y-2 hover:shadow-2xl overflow-hidden`}>
 
-        <!-- Card 1 -->
-        <article
-          class="adn-card adn-card-1
-                 w-full
-                 min-h-[220px]
-                 bg-text-quinary
-                 border border-accent-yellow
-                 rounded-lg
-                 shadow-shadow-sm
-                 p-[24px]
-                 flex flex-col">
+              <!-- ================ FONDO DEGRADADO EN HOVER ================ -->
+              <div class={`absolute inset-0 bg-gradient-to-br ${card.gradient} opacity-0 group-hover:opacity-100 transition-opacity duration-500`}></div>
+              
+              <!-- ================ CÍRCULOS DECORATIVOS ================ -->
+              <div class="absolute w-32 h-32 transition-transform duration-700 border rounded-full -top-10 -right-10 border-accent-yellow/20 group-hover:scale-150"></div>
+              <div class="absolute w-32 h-32 transition-transform duration-700 border rounded-full -bottom-10 -left-10 border-branding-secondary/20 group-hover:scale-150"></div>
+              
+              <!-- ================ LÍNEA DECORATIVA SUPERIOR ================ -->
+              <div class="absolute top-0 left-0 w-0 h-1 transition-all duration-700 bg-gradient-to-r from-accent-yellow to-branding-secondary group-hover:w-full"></div>
 
-            <figure class="w-[48px] h-[48px] mb-[20px] flex items-center justify-center rounded-md bg-accent-yellow">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-blue-quaternary">
-                    <path d="M12 2l7 4v6c0 5-3.5 9-7 10-3.5-1-7-5-7-10V6l7-4z" />
-                </svg>
-            </figure>
+              <!-- ================ CONTENEDOR CON EL ICONO DE LA CARD ================ -->
+              <figure class="relative z-10 w-[60px] h-[60px] mb-[20px] flex items-center justify-center rounded-xl bg-gradient-to-br from-accent-yellow to-yellow-600 shadow-lg group-hover:scale-110 group-hover:rotate-3 transition-all duration-300" set:html={card.icon}>
+              </figure>
 
-            <h3 class="font-san text-[18px] text-gray-quinary mb-[12px]">
-              Precise Strategy
-            </h3>
+              <!-- ================ TEXTO PRINCIPAL DE LA CARD ================ -->
+              <h3 class="relative z-10 font-san text-[20px] text-gray-quinary mb-[12px] group-hover:text-branding-secondary transition-colors duration-300">
+                {card.title}
+              </h3>
 
-            <p class="text-base sm:text-lg md:text-md font-inter text-text-primary leading-[22px]">
-                Every project starts with a deep analysis of your business.
-            </p>
-        </article>
-
-        <!-- Card 2 -->
-        <article
-          class="adn-card adn-card-2
-                 w-full
-                 min-h-[220px]
-                 bg-text-quinary
-                 border border-accent-yellow
-                 rounded-lg
-                 shadow-shadow-sm
-                 p-[24px]
-                 flex flex-col">
-
-            <figure class="w-[48px] h-[48px] mb-[20px] flex items-center justify-center rounded-md bg-accent-yellow">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-blue-quaternary">
-                    <path d="M9 18h6" />
-                    <path d="M10 22h4" />
-                    <path d="M12 2a7 7 0 0 0-4 12c.6.5 1 1.5 1 2h6c0-.5.4-1.5 1-2a7 7 0 0 0-4-12z" />
-                </svg>
-            </figure>
-
-            <h3 class="font-san text-[18px] text-gray-quinary mb-[12px]">
-              Constant Innovation
-            </h3>
-
-            <p class="text-base sm:text-lg md:text-md font-inter text-text-primary leading-[22px]">
-                We leverage cutting-edge technologies to stay ahead.
-            </p>
-        </article>
-
-        <!-- Card 3 -->
-        <article
-          class="adn-card adn-card-3
-                 w-full
-                 min-h-[220px]
-                 bg-text-quinary
-                 border border-accent-yellow
-                 rounded-lg
-                 shadow-shadow-sm
-                 p-[24px]
-                 flex flex-col">
-
-            <figure class="w-[48px] h-[48px] mb-[20px] flex items-center justify-center rounded-md bg-accent-yellow">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-blue-quaternary">
-                    <path d="M3 17l6-6 4 4 7-7" />
-                    <path d="M14 7h7v7" />
-                </svg>
-            </figure>
-
-            <h3 class="font-san text-[18px] text-gray-quinary mb-[12px]">
-              Scalability
-            </h3>
-
-            <p class="text-base sm:text-lg md:text-md font-inter text-text-primary leading-[22px]">
-                Architectures designed to grow with you.
-            </p>
-        </article>
-
+              <!-- ================ DESCRIPCION DEL TEXTO PRINCIPAL DE LA CARD ================ --> 
+              <p class="relative z-10 text-base sm:text-lg md:text-md font-inter text-text-primary leading-[22px] group-hover:text-gray-700 transition-colors duration-300">
+                  {card.description}
+              </p>
+              
+              <!-- ================ ICONO DE FLECHA DECORATIVA ================ -->
+              <div class="absolute transition-opacity duration-300 opacity-0 bottom-4 right-4 group-hover:opacity-100">
+                  <svg class="w-5 h-5 text-branding-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linecap="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                  </svg>
+              </div>
+          </article>
+        ))
+      }
+      
     </div>
 </section>
 
-<!-- ================= LOGICA DE ANIMACION ================= -->
+<!-- ================ LOGICA DE ANIMACION ================ -->
 <script src="/js/Invitation/logicAnimation_invitation.js" defer></script>
